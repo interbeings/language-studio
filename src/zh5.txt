@@ -1,0 +1,216 @@
+# 中文 — 관용 표현 플러스 (성어·관용어·유행어)
+@I2 눈에 거슬리는 상사 | 관용 표현 플러스 · 갈등
+A | 我真看不惯新来的主管，总跟我唱反调。 | wǒ zhēn kànbuguàn xīn lái de zhǔguǎn, zǒng gēn wǒ chàng fǎndiào. | 새로 온 팀장 진짜 눈꼴사나워. 맨날 나랑 반대로만 해.
+B | 小心点，别让他给你穿小鞋。 | xiǎoxīn diǎn, bié ràng tā gěi nǐ chuān xiǎoxié. | 조심해. 그 사람이 너 불이익 주게 하지 말고.
+A | 我打算找他有话直说。 | wǒ dǎsuàn zhǎo tā yǒu huà zhí shuō. | 찾아가서 할 말은 솔직하게 하려고.
+* 看不惯 | kànbuguàn | 눈꼴사납다, 못마땅하다 |
+* 唱反调 | chàng fǎndiào | 반대 의견만 내다 | 반대 곡조를 부르다
+* 穿小鞋 | chuān xiǎoxié | (권력으로) 몰래 불이익을 주다 | 작은 신발을 신기다
+* 有话直说 | yǒu huà zhí shuō | 할 말은 솔직히 하다 |
+
+@I2 압박감 최고조 | 관용 표현 플러스 · 스트레스
+A | 最近压力山大，忙得团团转。 | zuìjìn yālì shān dà, máng de tuántuán zhuàn. | 요즘 스트레스가 산더미야, 정신없이 바빠.
+B | 看你焦头烂额的样子，先喘口气吧。 | kàn nǐ jiāo tóu làn é de yàngzi, xiān chuǎn kǒu qì ba. | 쩔쩔매는 거 보니까 일단 숨 좀 돌려.
+* 压力山大 | yālì shān dà | 스트레스가 산처럼 크다 | 亚历山大(알렉산더)와 발음이 같은 유행어
+* 忙得团团转 | máng de tuántuán zhuàn | 정신없이 바쁘다 | 빙글빙글 돌 만큼
+* 焦头烂额 | jiāo tóu làn é | 쩔쩔매다, 곤경에 빠지다 | 성어
+* 喘口气 | chuǎn kǒu qì | 숨 돌리다 |
+
+@I3 대박과 쪽박 | 관용 표현 플러스 · 돈
+A | 老张炒股赚翻了，听说买了套新房。 | Lǎo Zhāng chǎogǔ zhuàn fān le, tīngshuō mǎi le tào xīn fáng. | 라오장이 주식으로 대박 났대. 새집도 샀다더라.
+B | 真羡慕。我的小店能保本就不错了，上个月还亏本。 | zhēn xiànmù. wǒ de xiǎo diàn néng bǎoběn jiù búcuò le, shàng ge yuè hái kuīběn. | 부럽다. 내 가게는 본전만 해도 다행이야. 지난달엔 적자였어.
+A | 现在房租都是天价，开店太难了。 | xiànzài fángzū dōu shì tiānjià, kāi diàn tài nán le. | 요즘 임대료가 다 하늘 높은 줄 모르니 가게 하기 너무 힘들지.
+* 赚翻了 | zhuàn fān le | 떼돈 벌다 |
+* 保本 | bǎoběn | 본전을 지키다 |
+* 亏本 | kuīběn | 밑지다, 적자 보다 |
+* 天价 | tiānjià | 엄청난 가격 |
+* 炒股 | chǎogǔ | 주식 투자하다 |
+
+@I2 결정 장애 | 관용 표현 플러스 · 결정
+A | 去不去上海工作，我一直犹豫不决。 | qù bu qù Shànghǎi gōngzuò, wǒ yìzhí yóuyù bù jué. | 상하이에 일하러 갈지 말지 계속 결정을 못 하겠어.
+B | 这么大的事要三思而后行，好好权衡利弊。 | zhème dà de shì yào sān sī ér hòu xíng, hǎohāo quánhéng lìbì. | 이런 큰일은 신중해야지. 이해득실을 잘 따져 봐.
+A | 想太多也没用，有时候就得跟着感觉走。 | xiǎng tài duō yě méi yòng, yǒu shíhou jiù děi gēnzhe gǎnjué zǒu. | 너무 생각해도 소용없어. 가끔은 느낌대로 가야지.
+* 犹豫不决 | yóuyù bù jué | 망설이며 결정을 못 하다 |
+* 三思而后行 | sān sī ér hòu xíng | 세 번 생각하고 행동하라 |
+* 权衡利弊 | quánhéng lìbì | 이해득실을 따지다 |
+* 跟着感觉走 | gēnzhe gǎnjué zǒu | 느낌대로 가다 |
+
+@I2 말실수 대참사 | 관용 표현 플러스 · 민망
+A | 我一不小心说漏嘴了，把惊喜派对的事告诉了她。 | wǒ yí bù xiǎoxīn shuō lòu zuǐ le, bǎ jīngxǐ pàiduì de shì gàosu le tā. | 실수로 입을 잘못 놀려서 깜짝 파티를 그 애한테 말해 버렸어.
+B | 天哪，太尴尬了！ | tiān na, tài gāngà le! | 세상에, 너무 민망하다!
+A | 我真想找个地缝钻进去。 | wǒ zhēn xiǎng zhǎo ge dìfèng zuān jìnqù. | 진짜 쥐구멍에라도 숨고 싶어.
+B | 算了，一笑了之吧，她不会怪你的。 | suàn le, yí xiào liǎo zhī ba, tā bú huì guài nǐ de. | 됐어, 웃어넘겨. 걔도 너 탓 안 할 거야.
+* 说漏嘴 | shuō lòu zuǐ | 말실수로 비밀을 흘리다 |
+* 尴尬 | gāngà | 민망하다, 어색하다 |
+* 找个地缝钻进去 | zhǎo ge dìfèng zuān jìnqù | 쥐구멍에라도 숨고 싶다 | 땅 틈으로 들어가다
+* 一笑了之 | yí xiào liǎo zhī | 웃어넘기다 |
+
+@I3 기대 이하의 맛집 | 관용 표현 플러스 · 실망
+A | 那家网红餐厅怎么样？ | nà jiā wǎnghóng cāntīng zěnmeyàng? | 그 SNS 핫플 식당 어땠어?
+B | 名不副实，排了两个小时，结果大失所望。 | míng bú fù shí, pái le liǎng ge xiǎoshí, jiéguǒ dà shī suǒ wàng. | 이름값을 못 해. 두 시간 줄 섰는데 완전 실망했어.
+A | 更惨的是我去的时候关门了，白跑一趟。 | gèng cǎn de shì wǒ qù de shíhou guānmén le, bái pǎo yí tàng. | 더 최악은 내가 갔을 땐 문 닫아서 헛걸음했어.
+B | 再加上下雨，真是雪上加霜。 | zài jiā shang xià yǔ, zhēn shì xuě shàng jiā shuāng. | 게다가 비까지, 진짜 설상가상이다.
+* 网红 | wǎnghóng | 인터넷 스타, SNS 핫플 |
+* 名不副实 | míng bú fù shí | 이름값을 못 하다 |
+* 大失所望 | dà shī suǒ wàng | 크게 실망하다 |
+* 白跑一趟 | bái pǎo yí tàng | 헛걸음하다 |
+* 雪上加霜 | xuě shàng jiā shuāng | 설상가상 |
+
+@I3 다시 원점으로 | 관용 표현 플러스 · 계획
+A | 客户突然要改方案，我们之前的工作前功尽弃了。 | kèhù tūrán yào gǎi fāng'àn, wǒmen zhīqián de gōngzuò qián gōng jìn qì le. | 고객이 갑자기 기획을 바꾸재. 그동안 한 일이 물거품이 됐어.
+B | 只能从头再来了。上线时间呢？ | zhǐ néng cóng tóu zài lái le. shàngxiàn shíjiān ne? | 처음부터 다시 할 수밖에. 오픈 일정은?
+A | 八字还没一撇呢，其他项目先放一放吧。 | bāzì hái méi yì piě ne, qítā xiàngmù xiān fàng yi fàng ba. | 아직 아무것도 정해진 게 없어. 다른 프로젝트는 일단 미뤄 두자.
+* 前功尽弃 | qián gōng jìn qì | 지금까지의 노력이 물거품이 되다 |
+* 从头再来 | cóng tóu zài lái | 처음부터 다시 하다 |
+* 八字还没一撇 | bāzì hái méi yì piě | 아직 시작도 안 됐다 | 八자의 첫 획도 안 그었다
+* 放一放 | fàng yi fàng | 잠시 미뤄 두다 |
+
+@I2 실패한 친구 위로 | 관용 표현 플러스 · 격려
+A | 这次考试又没过，我真没用。 | zhè cì kǎoshì yòu méi guò, wǒ zhēn méi yòng. | 이번 시험도 또 떨어졌어. 난 진짜 쓸모없어.
+B | 别泄气！失败是成功之母。 | bié xièqì! shībài shì chénggōng zhī mǔ. | 기죽지 마! 실패는 성공의 어머니야.
+A | 可是我已经考了三次了…… | kěshì wǒ yǐjīng kǎo le sān cì le…… | 그래도 벌써 세 번째인데…
+B | 车到山前必有路，你一定行的。 | chē dào shān qián bì yǒu lù, nǐ yídìng xíng de. | 산 앞에 가면 길은 있기 마련이야. 넌 꼭 할 수 있어.
+* 别泄气 | bié xièqì | 기죽지 마 | 바람 빠지지 마
+* 失败是成功之母 | shībài shì chénggōng zhī mǔ | 실패는 성공의 어머니 |
+* 车到山前必有路 | chē dào shān qián bì yǒu lù | 궁하면 통한다 |
+* 你一定行 | nǐ yídìng xíng | 넌 꼭 할 수 있어 |
+
+@I3 혼난 날 | 관용 표현 플러스 · 꾸중
+A | 今天开会被老板批了一顿，真倒霉。 | jīntiān kāihuì bèi lǎobǎn pī le yí dùn, zhēn dǎoméi. | 오늘 회의에서 사장한테 한바탕 깨졌어. 진짜 재수 없어.
+B | 我昨天去申请预算也碰了钉子。 | wǒ zuótiān qù shēnqǐng yùsuàn yě pèng le dīngzi. | 나도 어제 예산 신청하러 갔다가 퇴짜 맞았어.
+A | 唉，吃一堑长一智吧，下次准备得更充分。 | āi, chī yí qiàn zhǎng yí zhì ba, xià cì zhǔnbèi de gèng chōngfèn. | 에휴, 한 번 넘어지면 한 번 배우는 거지. 다음엔 더 철저히 준비하자.
+* 批了一顿 | pī le yí dùn | 한바탕 혼나다 | 批评의 구어
+* 倒霉 | dǎoméi | 재수 없다 |
+* 碰钉子 | pèng dīngzi | 퇴짜 맞다 | 못에 부딪히다
+* 吃一堑长一智 | chī yí qiàn zhǎng yí zhì | 실패에서 교훈을 얻다 |
+
+@I3 새어 나간 소문 | 관용 표현 플러스 · 소문
+A | 公司要裁员的事，谁走漏了风声？ | gōngsī yào cáiyuán de shì, shéi zǒulòu le fēngshēng? | 회사 구조조정 얘기 누가 흘렸어?
+B | 我也是听小道消息知道的。 | wǒ yě shì tīng xiǎodào xiāoxi zhīdào de. | 나도 카더라 통신으로 알았어.
+A | 唉，纸包不住火。以后重要的事我们得守口如瓶。 | āi, zhǐ bāo bu zhù huǒ. yǐhòu zhòngyào de shì wǒmen děi shǒu kǒu rú píng. | 에휴, 비밀은 숨길 수가 없네. 앞으로 중요한 건 입 꾹 다물자.
+* 走漏风声 | zǒulòu fēngshēng | 소식을 흘리다 |
+* 小道消息 | xiǎodào xiāoxi | 카더라 통신, 비공식 소문 |
+* 纸包不住火 | zhǐ bāo bu zhù huǒ | 비밀은 결국 드러난다 | 종이로 불을 쌀 수 없다
+* 守口如瓶 | shǒu kǒu rú píng | 입을 굳게 다물다 |
+
+@I2 칭찬 폭격 | 관용 표현 플러스 · 칭찬
+A | 你刚才那句话一针见血，客户马上就同意了。 | nǐ gāngcái nà jù huà yì zhēn jiàn xiě, kèhù mǎshàng jiù tóngyì le. | 아까 그 한마디 정곡을 찔렀어. 고객이 바로 동의했잖아.
+B | 哪里哪里，是小李的数据做得好。 | nǎli nǎli, shì Xiǎo Lǐ de shùjù zuò de hǎo. | 별말씀을. 샤오리가 데이터를 잘 만들었어.
+A | 小李确实有两下子，这次他功不可没。 | Xiǎo Lǐ quèshí yǒu liǎng xiàzi, zhè cì tā gōng bù kě mò. | 샤오리가 확실히 실력 있지. 이번엔 걔 공이 커.
+* 一针见血 | yì zhēn jiàn xiě | 정곡을 찌르다 |
+* 哪里哪里 | nǎli nǎli | 별말씀을요 | 칭찬에 겸손한 대답
+* 有两下子 | yǒu liǎng xiàzi | 실력이 있다 |
+* 功不可没 | gōng bù kě mò | 공로를 무시할 수 없다 |
+
+@I2 첫 만남부터 찰떡 | 관용 표현 플러스 · 관계
+A | 你跟新合伙人怎么认识的？ | nǐ gēn xīn héhuǒrén zěnme rènshi de? | 새 동업자랑 어떻게 알게 됐어?
+B | 在展会上，我们一见如故，特别合得来。 | zài zhǎnhuì shang, wǒmen yí jiàn rú gù, tèbié hé de lái. | 박람회에서. 처음 봤는데 오랜 친구 같았고 엄청 잘 맞아.
+A | 志同道合的伙伴最难得了。 | zhì tóng dào hé de huǒbàn zuì nándé le. | 뜻이 맞는 파트너가 제일 귀하지.
+* 一见如故 | yí jiàn rú gù | 처음 만났는데 오랜 친구 같다 |
+* 合得来 | hé de lái | 마음이 맞다 | 合不来 = 안 맞다
+* 志同道合 | zhì tóng dào hé | 뜻과 길이 같다 |
+* 难得 | nándé | 얻기 어렵다, 귀하다 |
+
+@I3 냉전 끝 | 관용 표현 플러스 · 화해
+A | 你和小王还在冷战吗？ | nǐ hé Xiǎo Wáng hái zài lěngzhàn ma? | 너 샤오왕이랑 아직 냉전 중이야?
+B | 昨天和好了。我们俩算是不打不相识。 | zuótiān héhǎo le. wǒmen liǎ suànshì bù dǎ bù xiāngshí. | 어제 화해했어. 싸우면서 정든 셈이야.
+A | 太好了，过去的就让它过去吧。 | tài hǎo le, guòqù de jiù ràng tā guòqù ba. | 잘됐다. 지난 일은 지난 일로 흘려보내.
+* 冷战 | lěngzhàn | 냉전 (말 안 하고 지냄) |
+* 和好 | héhǎo | 화해하다 |
+* 不打不相识 | bù dǎ bù xiāngshí | 싸우면서 친해진다 |
+* 过去的就让它过去吧 | guòqù de jiù ràng tā guòqù ba | 지난 일은 흘려보내자 |
+
+@I2 정중한 거절 | 관용 표현 플러스 · 거절
+A | 晚上一起去唱K吧！ | wǎnshang yìqǐ qù chàng K ba! | 저녁에 같이 노래방 가자!
+B | 我今天实在走不开，改天吧。 | wǒ jīntiān shízài zǒu bu kāi, gǎitiān ba. | 오늘은 정말 자리를 뜰 수가 없어. 다음에 하자.
+A | 你每次都这么说！ | nǐ měi cì dōu zhème shuō! | 너 맨날 그렇게 말하잖아!
+B | 你的好意我心领了，下次一定！ | nǐ de hǎoyì wǒ xīnlǐng le, xià cì yídìng! | 마음만 고맙게 받을게. 다음엔 꼭!
+* 唱K | chàng K | 노래방 가다 | KTV에서
+* 走不开 | zǒu bu kāi | (바빠서) 자리를 뜰 수 없다 |
+* 改天 | gǎitiān | 다른 날, 나중에 |
+* 心领了 | xīnlǐng le | 마음만 받겠다 | 정중한 거절
+* 下次一定 | xià cì yídìng | 다음엔 꼭 | 인터넷에선 '영원히 안 함'의 농담으로도
+
+@I3 마감 직전 | 관용 표현 플러스 · 업무
+A | 项目快收尾了，大家加把劲赶进度！ | xiàngmù kuài shōuwěi le, dàjiā jiā bǎ jìn gǎn jìndù! | 프로젝트 거의 마무리야. 다들 힘내서 진도 따라잡자!
+B | 设计部那边一直拖后腿，我去催一下。 | shèjì bù nàbiān yìzhí tuō hòutuǐ, wǒ qù cuī yíxià. | 디자인팀이 계속 발목을 잡아요. 제가 가서 재촉할게요.
+A | 好，这次一定要一步到位，别再返工了。 | hǎo, zhè cì yídìng yào yí bù dào wèi, bié zài fǎngōng le. | 좋아, 이번엔 한 번에 끝내자. 다시 작업하는 일 없게.
+* 收尾 | shōuwěi | 마무리하다 |
+* 赶进度 | gǎn jìndù | 진도를 따라잡다 |
+* 拖后腿 | tuō hòutuǐ | 발목을 잡다 |
+* 一步到位 | yí bù dào wèi | 한 번에 제대로 끝내다 |
+* 返工 | fǎngōng | 다시 작업하다 |
+
+@I2 녹초가 된 하루 | 관용 표현 플러스 · 일상
+A | 今天累成狗了，看我的黑眼圈。 | jīntiān lèi chéng gǒu le, kàn wǒ de hēiyǎnquān. | 오늘 개피곤해. 내 다크서클 봐.
+B | 周末好好睡个懒觉吧。 | zhōumò hǎohāo shuì ge lǎnjiào ba. | 주말엔 늦잠 푹 자.
+A | 我现在就想回家倒头就睡。 | wǒ xiànzài jiù xiǎng huíjiā dǎo tóu jiù shuì. | 지금 당장 집에 가서 눕자마자 자고 싶어.
+* 累成狗 | lèi chéng gǒu | 개처럼 지치다 | 유행어
+* 黑眼圈 | hēiyǎnquān | 다크서클 |
+* 睡懒觉 | shuì lǎnjiào | 늦잠 자다 |
+* 倒头就睡 | dǎo tóu jiù shuì | 눕자마자 자다 |
+
+@I3 쇼핑과 절약 | 관용 표현 플러스 · 돈
+A | 最近物价太高，我们得精打细算了。 | zuìjìn wùjià tài gāo, wǒmen děi jīng dǎ xì suàn le. | 요즘 물가가 너무 높아. 꼼꼼하게 아껴 써야겠어.
+B | 可我双十一又忍不住剁手了。 | kě wǒ Shuāng Shíyī yòu rěn bu zhù duòshǒu le. | 근데 나 광군제에 또 못 참고 질러 버렸어.
+A | 买到好东西了吗？ | mǎi dào hǎo dōngxi le ma? | 좋은 거 건졌어?
+B | 一件大衣半价，捡了个便宜！不像上次在景区被宰了。 | yí jiàn dàyī bànjià, jiǎn le ge piányi! bú xiàng shàng cì zài jǐngqū bèi zǎi le. | 코트를 반값에, 득템했어! 지난번 관광지에서 바가지 쓴 거랑 달라.
+* 精打细算 | jīng dǎ xì suàn | 꼼꼼히 계산하다, 알뜰하다 |
+* 剁手 | duòshǒu | (충동구매를) 지르다 | 손을 자르고 싶을 만큼 — 유행어
+* 捡了个便宜 | jiǎn le ge piányi | 득템하다 |
+* 被宰了 | bèi zǎi le | 바가지 썼다 |
+
+@I3 하늘에서 떨어진 기회 | 관용 표현 플러스 · 놀람
+A | 突如其来的好消息！总部让我去新加坡当负责人。 | tū rú qí lái de hǎo xiāoxi! zǒngbù ràng wǒ qù Xīnjiāpō dāng fùzérén. | 갑작스러운 좋은 소식! 본사가 날 싱가포르 책임자로 보낸대.
+B | 哇，天上掉馅饼啊！ | wā, tiān shàng diào xiànbǐng a! | 와, 하늘에서 떡이 떨어졌네!
+A | 我自己都惊呆了，做梦都没想到。 | wǒ zìjǐ dōu jīng dāi le, zuòmèng dōu méi xiǎngdào. | 나도 깜짝 놀랐어. 꿈에도 생각 못 했어.
+* 突如其来 | tū rú qí lái | 갑작스럽다 |
+* 天上掉馅饼 | tiān shàng diào xiànbǐng | 하늘에서 떡이 떨어지다 |
+* 惊呆了 | jīng dāi le | 놀라서 멍해지다 |
+* 做梦都没想到 | zuòmèng dōu méi xiǎngdào | 꿈에도 생각 못 했다 |
+
+@I4 놓친 기회 | 관용 표현 플러스 · 후회
+A | 早知道五年前就该买那套房子，现在后悔莫及。 | zǎo zhīdào wǔ nián qián jiù gāi mǎi nà tào fángzi, xiànzài hòuhuǐ mò jí. | 5년 전에 그 집을 샀어야 했는데. 이제 와서 후회해도 소용없네.
+B | 覆水难收，想也没用。但亡羊补牢，为时未晚，现在开始做规划吧。 | fù shuǐ nán shōu, xiǎng yě méi yòng. dàn wáng yáng bǔ láo, wéi shí wèi wǎn, xiànzài kāishǐ zuò guīhuà ba. | 엎질러진 물이야. 생각해도 소용없어. 그래도 지금 고쳐도 늦지 않아, 이제부터 계획을 세워.
+* 早知道 | zǎo zhīdào | 진작 알았더라면 |
+* 后悔莫及 | hòuhuǐ mò jí | 후회해도 소용없다 |
+* 覆水难收 | fù shuǐ nán shōu | 엎질러진 물 |
+* 亡羊补牢，为时未晚 | wáng yáng bǔ láo, wéi shí wèi wǎn | 늦게라도 고치면 늦지 않다 | 양 잃고 우리 고쳐도 늦지 않다
+
+@I3 시장 흥정 | 관용 표현 플러스 · 협상
+A | 老板，这个包要八百？你这是漫天要价啊！ | lǎobǎn, zhège bāo yào bābǎi? nǐ zhè shì màn tiān yào jià a! | 사장님, 이 가방이 800위안이요? 완전 바가지 부르시네요!
+B | 那你就地还钱嘛，说个价。 | nà nǐ jiù dì huán qián ma, shuō ge jià. | 그럼 깎아 보세요, 가격 말해 봐요.
+A | 三百，一口价！不卖我就走了。 | sānbǎi, yì kǒu jià! bú mài wǒ jiù zǒu le. | 300, 딱 그 가격! 안 파시면 그냥 갈게요.
+B | 别别别，讨价还价嘛，四百拿走！ | bié bié bié, tǎo jià huán jià ma, sìbǎi ná zǒu! | 아니 아니, 흥정은 해야죠. 400에 가져가요!
+* 漫天要价 | màn tiān yào jià | 터무니없는 값을 부르다 |
+* 就地还钱 | jiù dì huán qián | 그 자리에서 값을 깎다 | 漫天要价와 짝
+* 一口价 | yì kǒu jià | 정찰가, 더는 안 깎음 |
+* 讨价还价 | tǎo jià huán jià | 흥정하다 |
+
+@I2 폭발 직전 | 관용 표현 플러스 · 짜증
+A | 楼上天天装修，烦死了，我受够了！ | lóushàng tiāntiān zhuāngxiū, fán sǐ le, wǒ shòu gòu le! | 위층이 매일 공사해. 짜증 나 죽겠어, 질렸어!
+B | 你先消消气，别冲上去发火。 | nǐ xiān xiāoxiao qì, bié chōng shàngqù fāhuǒ. | 일단 화 좀 가라앉혀. 올라가서 화내지 말고.
+* 烦死了 | fán sǐ le | 짜증 나 죽겠다 |
+* 受够了 | shòu gòu le | 질렸다, 지긋지긋하다 |
+* 消消气 | xiāoxiao qì | 화를 가라앉히다 |
+* 发火 | fāhuǒ | 화내다 |
+
+@I3 너무 좋은 조건 | 관용 표현 플러스 · 의심
+A | 有人说投一万块，一个月就能翻倍。 | yǒu rén shuō tóu yíwàn kuài, yí ge yuè jiù néng fānbèi. | 누가 만 위안 넣으면 한 달 만에 두 배 된대.
+B | 天下没有免费的午餐，小心被忽悠。 | tiānxià méiyǒu miǎnfèi de wǔcān, xiǎoxīn bèi hūyou. | 세상에 공짜는 없어. 속지 않게 조심해.
+A | 我也半信半疑……其实我是逗你玩的！ | wǒ yě bàn xìn bàn yí…… qíshí wǒ shì dòu nǐ wán de! | 나도 반신반의… 사실 너 놀린 거야!
+* 翻倍 | fānbèi | 두 배가 되다 |
+* 天下没有免费的午餐 | tiānxià méiyǒu miǎnfèi de wǔcān | 세상에 공짜 점심은 없다 |
+* 忽悠 | hūyou | 속이다, 구슬리다 | 동북 방언에서 퍼진 말
+* 半信半疑 | bàn xìn bàn yí | 반신반의 |
+* 逗你玩 | dòu nǐ wán | 장난이야, 놀린 거야 |
+
+@I3 중드·SNS 유행어 | 관용 표현 플러스 · 유행어
+A | 今天在电梯里放了个屁，全是同事，我社死了。 | jīntiān zài diàntī li fàng le ge pì, quán shì tóngshì, wǒ shè sǐ le. | 오늘 엘리베이터에서 방귀 뀌었는데 다 동료였어. 나 사회적으로 죽었어.
+B | 哈哈，我太难了的感觉吧？ | hāhā, wǒ tài nán le de gǎnjué ba? | 하하, '나 너무 힘들어' 그런 느낌이지?
+A | 别笑了，我真的破防了。 | bié xiào le, wǒ zhēn de pòfáng le. | 웃지 마, 나 진짜 멘탈 무너졌어.
+B | 好啦，晚上请你吃火锅，绝绝子的那家！ | hǎo la, wǎnshang qǐng nǐ chī huǒguō, jué jué zǐ de nà jiā! | 알았어, 저녁에 훠궈 살게. 완전 최고인 그 집으로!
+* 社死 | shè sǐ | 사회적 죽음 (창피해서) | 社会性死亡의 줄임말
+* 我太难了 | wǒ tài nán le | 나 너무 힘들어 | 유행어
+* 破防了 | pòfáng le | 멘탈이 무너졌다, 감동받았다 | 방어가 뚫렸다
+* 绝绝子 | jué jué zǐ | 완전 최고 | SNS 유행어
