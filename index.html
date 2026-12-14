@@ -157,6 +157,16 @@ canvas.wave{width:100%;height:64px;display:block;border-radius:12px;background:#
 button.busy{animation:busy 1s ease-in-out infinite}
 @keyframes busy{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 25%,transparent);transform:scale(1.06)}}
 button:active{transform:scale(.95)}
+.prac{background:#fff;border:1.5px solid color-mix(in srgb,var(--acc) 35%,#fff);border-radius:18px;padding:12px;margin:4px 0 10px}
+.pstep{font-size:14.5px;padding:8px 10px;border-radius:12px;background:#f8f7fd}
+.pstep.rec{background:#fff5f5;color:#c92a2a;animation:pulse 1s infinite}
+.meter{height:6px;border-radius:9px;background:#ecebf5;overflow:hidden;margin-top:8px}.meter i{display:block;height:100%;width:0;transition:width .1s}
+.subs{flex:1;display:flex;flex-direction:column;gap:6px}
+.sub{display:grid;grid-template-columns:22px 1fr 34px;grid-template-rows:auto 5px;column-gap:6px;align-items:center;font-size:13px}
+.sub .si2{grid-row:span 2}.sub .sv{font-weight:800;text-align:right}.sub .sb{grid-column:2/4;height:5px;background:#ecebf5;border-radius:9px;overflow:hidden}.sub .sb i{display:block;height:100%}
+canvas.pros{width:100%;height:150px;display:block;border-radius:14px;margin-top:10px;border:1px solid var(--line)}
+.line.tap{cursor:pointer}.line.tap:active{background:color-mix(in srgb,var(--acc) 7%,#fff)}
+.mini{font-size:11px;color:var(--sub);font-weight:700}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#16172b;color:#fff;padding:11px 18px;border-radius:14px;font-size:14px;opacity:0;transition:all .25s;pointer-events:none;z-index:20;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .empty{text-align:center;padding:30px 10px;color:var(--sub)}
@@ -431,14 +441,16 @@ function whoCls(x,i){return x.s==="♪"?"who song":"who "+(i%2?"b":"");}
 
 function Listen(u){
   const song=u.cat==="S";
-  return `<div class="ctrl"><button class="btn" id="playAll">▶ 전체 재생</button>
+  return `<div class="tip" style="border-left-color:#f76707">👆 <b>문장을 누르면</b> 원어민 발음 → 내 발음 녹음 → 억양·강세 그래프와 점수까지 바로 나와요. ▶는 듣기만 해요.</div>
+  <div class="ctrl"><button class="btn" id="playAll">▶ 전체 재생</button>
   <button class="btn ghost sm" onclick="S.blur=!S.blur;save();go({keepScroll:true})">${S.blur?"👀 자막 보기":"🙈 자막 가리기"}</button>
   <button class="btn ghost sm" onclick="S.repeat=!S.repeat;save();go({keepScroll:true})">🔁 문장 반복 ${S.repeat?"ON":"OFF"}</button></div>
   ${song?`<div class="tip" style="border-left-color:#f59f00">🎵 노래는 기계 음성으로 '낭독'돼요. 가사의 운율과 발음을 익히는 용도로 활용하세요.</div>`:""}
   <div class="card ${S.blur?"blur":""}" style="padding:8px">${u.lines.map((x,i)=>`
-   <div class="line" id="ln${i}"><div class="${whoCls(x,i)}">${x.s==="♪"?"♪":esc(x.s)}</div>
+   <div class="line tap" id="ln${i}" data-pl="${i}"><div class="${whoCls(x,i)}">${x.s==="♪"?"♪":esc(x.s)}</div>
    <div class="txt"><div class="t">${esc(x.t)}</div>${rdHtml(x)}<div class="ko">${esc(x.ko)}</div></div>
-   <button class="play" data-i="${i}">▶</button></div>`).join("")}</div>
+   <div style="display:flex;flex-direction:column;gap:6px;align-items:center"><button class="play" data-i="${i}" title="듣기만">▶</button>${S.best[u.id+"|"+i]?`<span class="mini">${S.best[u.id+"|"+i]}점</span>`:`<span class="mini">🎤</span>`}</div></div>
+   <div class="pbox" id="pb${i}"></div>`).join("")}</div>
   <button class="btn wide" onclick="mark('${u.id}','listen');go({tab:'dict'})">다 들었어요 → 받아쓰기 ✍️</button>`;
 }
 function Dict(u){
@@ -537,111 +549,221 @@ function Speak(u){
 }
 function drawSpk(){
   const u=curUnit(),x=u.lines[si];
-  $("#spk").innerHTML=`<div style="display:flex;justify-content:space-between"><span class="qtype">문장 ${si+1} / ${u.lines.length}</span><span class="muted" id="bestsc">${S.best[u.id+"|"+si]?`최고 ${S.best[u.id+"|"+si]}점`:""}</span></div>
+  $("#spk").innerHTML=`<div style="display:flex;justify-content:space-between"><span class="qtype">문장 ${si+1} / ${u.lines.length}</span><span class="muted">${S.best[u.id+"|"+si]?`최고 ${S.best[u.id+"|"+si]}점`:""}</span></div>
    <div class="t" style="font-size:20px;margin-top:10px">${esc(x.t)}</div>${rdHtml(x)}<div class="ko">${esc(x.ko)}</div>
-   <div class="steps"><button class="step" id="s1"><span class="si">🔊</span>① 원어민 듣기</button><button class="step" id="s2"><span class="si">🎤</span>② 따라 말하기</button><button class="step" id="s3" disabled><span class="si">🔁</span>③ 비교 듣기</button></div>
-   <div class="ctrl" style="justify-content:center;margin:0"><button class="btn sm ghost" id="sslow">🐢 천천히 듣기</button></div>
-   <div id="sres"></div>`;
-  $("#s1").onclick=async()=>{stopSpeak();$("#s1").classList.add("on");await speak(x.t,META[R.lang].tts);};
-  $("#sslow").onclick=()=>{stopSpeak();speak(x.t,META[R.lang].tts,.55);};
-  $("#s2").onclick=()=>record(x);
+   <button class="btn wide" style="margin-top:12px" id="sgo">▶ 원어민 듣고 따라 말하기</button><div id="prac_s"></div>`;
+  $("#sgo").onclick=()=>runPractice($("#prac_s"),si);
 }
-
-/* --- 녹음 + 인식 --- */
-let recState=null;
-function stopRec(){if(!recState)return;try{recState.sr&&recState.sr.abort();}catch(e){}try{recState.mr&&recState.mr.state!=="inactive"&&recState.mr.stop();}catch(e){}try{recState.stream&&recState.stream.getTracks().forEach(t=>t.stop());}catch(e){}clearTimeout(recState.timer);recState=null;}
-async function record(x){
-  if(recState){finishRec();return;}
-  stopSpeak();
-  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  const st={x,transcripts:[],chunks:[],t0:performance.now()};recState=st;
-  $("#s2").classList.add("rec");$("#s2").innerHTML=`<span class="si">⏹️</span>말하는 중… (탭하면 종료)`;
-  bubble("잘 듣고 있어요! 다 말하면 버튼을 한 번 더 눌러 주세요.");
-  try{
-    st.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});
-    const mime=["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/aac"].find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(t))||"";
-    st.mr=new MediaRecorder(st.stream,mime?{mimeType:mime}:undefined);
-    st.mr.ondataavailable=e=>{if(e.data&&e.data.size)st.chunks.push(e.data);};
-    st.mr.onstop=()=>analyse(st);
-    st.mr.start();
-  }catch(e){bubble("마이크를 쓸 수 없어요. 브라우저 주소창의 🔒 아이콘에서 마이크를 허용해 주세요.");resetMic();recState=null;return;}
-  if(SR){
-    try{const sr=new SR();sr.lang=META[R.lang].tts;sr.interimResults=false;sr.maxAlternatives=3;sr.continuous=true;
-      sr.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++){if(e.results[i].isFinal){st.transcripts.push([...e.results[i]].map(a=>a.transcript));}}};
-      sr.onerror=()=>{};sr.onend=()=>{st.srDone=true;};
-      sr.start();st.sr=sr;}catch(e){}
-  }
-  st.timer=setTimeout(finishRec,Math.min(25000,6000+x.t.length*(R.lang==="en"?120:350)));
-}
-function finishRec(){const st=recState;if(!st)return;clearTimeout(st.timer);try{st.sr&&st.sr.stop();}catch(e){}
-  setTimeout(()=>{try{st.mr&&st.mr.state!=="inactive"&&st.mr.stop();}catch(e){analyse(st);}try{st.stream.getTracks().forEach(t=>t.stop());}catch(e){}},450);
-  resetMic();recState=null;}
-function resetMic(){const b=$("#s2");if(b){b.classList.remove("rec");b.innerHTML=`<span class="si">🎤</span>② 다시 말하기`;}}
 function bubble(msg){const b=$("#tbub");if(b)b.innerHTML=`<b class="nm">${META[R.lang].teacher.name}</b>${msg}`;}
 
-async function analyse(st){
-  if(st.analysed)return;st.analysed=true;
-  await new Promise(r=>setTimeout(r,500)); // 인식 결과 도착 대기
-  const blob=new Blob(st.chunks,{type:(st.mr&&st.mr.mimeType)||"audio/webm"});
-  const x=st.x,l=R.lang,u=curUnit();
-  let audio={dur:0,voiced:0,rms:0,peaks:[]};
-  try{audio=await audioStats(blob);}catch(e){}
-  // 인식 후보 중 가장 비슷한 것 선택
-  const heardOpts=st.transcripts.length?combos(st.transcripts):[];
-  let best={text:"",score:0,al:null};
-  const tgtTokens=tokens(x.t,l);
-  heardOpts.forEach(h=>{const al=align(tgtTokens,tokens(h,l));const s=Math.round(al.ratio*.75+sim(norm(x.t,l),norm(h,l))*.25);if(s>=best.score)best={text:h,score:s,al};});
-  if(!best.al)best.al={ok:new Array(tgtTokens.length).fill(false),subs:{},ratio:0};
-  const fb=teacherFeedback(x,l,tgtTokens,best,audio);
-  const score=heardOpts.length?best.score:0;
-  const url=blob.size?URL.createObjectURL(blob):null;
-  const key=u.id+"|"+si;
-  if(heardOpts.length){S.best[key]=Math.max(S.best[key]||0,score);
-    if(score>=70&&u.lines.every((_,i)=>(S.best[u.id+"|"+i]||0)>=70))mark(u.id,"speak");save();}
-  if(blob.size)saveRec({key,lang:l,uid:u.id,li:si,text:x.t,score,heard:best.text,date:Date.now(),blob});
-  const col=score>=85?"var(--good)":score>=70?"#37b24d":score>=50?"var(--warn)":"var(--bad)";
-  $("#s3").disabled=!url;
-  $("#s3").onclick=async()=>{stopSpeak();await speak(x.t,META[l].tts);if(url){const a=new Audio(url);a.play();}};
-  $("#sres").innerHTML=`<div style="margin-top:14px" class="score"><div class="sring" style="--p:${score};--c:${col}"><b>${heardOpts.length?score:"–"}</b></div>
-   <div style="flex:1"><div style="font-weight:800;font-size:16px">${fb.title}</div><div class="muted">${heardOpts.length?`인식된 말: “${esc(best.text)}”`:"음성 인식 결과가 없어 녹음만 분석했어요."}</div></div></div>
-   <div class="tokens">${tgtTokens.map((t,i)=>`<span class="${best.al.ok[i]?"tk-ok":"tk-no"}">${esc(t)}</span>`).join(l==="en"?" ":"")}</div>
-   <canvas class="wave" id="wave"></canvas>
-   <div class="ctrl" style="margin:10px 0 0">${url?`<button class="btn sm" id="pmine">▶ 내 발음</button>`:""}<button class="btn sm ghost" id="pnat">▶ 원어민</button><button class="btn sm ghost" id="pboth">🔁 원어민→나</button></div>
-   <div style="margin-top:10px">${fb.items.map(f=>`<div class="fb"><div class="i">${f.i}</div><div><span class="ft">${f.t}</span>${f.d}</div></div>`).join("")}</div>`;
-  drawWave(audio.peaks);
-  bubble(fb.bubble);
-  $("#pnat").onclick=()=>{stopSpeak();speak(x.t,META[l].tts);};
-  $("#pboth").onclick=$("#s3").onclick;
-  if(url)$("#pmine").onclick=()=>{new Audio(url).play();};
-  const bs=$("#bestsc");if(bs&&S.best[key])bs.textContent=`최고 ${S.best[key]}점`;
-}
-function combos(tr){ // 여러 인식 구간의 후보를 이어 붙인 조합(최대 9개)
-  let out=[""];tr.forEach(alts=>{const n=[];out.forEach(o=>alts.slice(0,3).forEach(a=>n.push((o+" "+a).trim())));out=n.slice(0,9);});return out;}
-function tokens(s,l){if(l==="en")return norm(s,"en").split(" ").filter(Boolean);return [...norm(s,l)];}
-async function audioStats(blob){
+/* ================= 마이크·녹음 ================= */
+let mic=null,cur=null; // cur = 진행 중인 연습 {cancel}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function getMic(){
+  if(mic&&mic.stream.active)return mic;
+  const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}});
   const AC=window.AudioContext||window.webkitAudioContext;const ac=new AC();
-  const buf=await ac.decodeAudioData(await blob.arrayBuffer());const d=buf.getChannelData(0),sr=buf.sampleRate;
-  const N=120,step=Math.floor(d.length/N)||1,peaks=[];let sum=0,voicedFrames=0;const fr=Math.floor(sr*.02);let first=-1,last=-1;
-  for(let i=0;i<N;i++){let m=0;for(let j=i*step;j<(i+1)*step&&j<d.length;j++){const a=Math.abs(d[j]);if(a>m)m=a;}peaks.push(m);}
-  for(let i=0;i<d.length;i+=fr){let e=0;for(let j=i;j<i+fr&&j<d.length;j++)e+=d[j]*d[j];e=Math.sqrt(e/fr);sum+=e;if(e>.02){voicedFrames++;if(first<0)first=i;last=i;}}
-  try{ac.close();}catch(e){}
-  return {dur:buf.duration,voiced:first<0?0:(last-first)/sr,rms:sum/Math.ceil(d.length/fr),peaks};
+  const src=ac.createMediaStreamSource(stream);const an=ac.createAnalyser();an.fftSize=1024;src.connect(an);
+  mic={stream,ac,an};return mic;
 }
-function drawWave(peaks){
-  const c=$("#wave");if(!c)return;const w=c.clientWidth*2,h=128;c.width=w;c.height=h;const g=c.getContext("2d");
-  const mx=Math.max(.05,...(peaks.length?peaks:[0]));const grad=g.createLinearGradient(0,0,w,0);grad.addColorStop(0,getComputedStyle(document.documentElement).getPropertyValue("--acc"));grad.addColorStop(1,getComputedStyle(document.documentElement).getPropertyValue("--acc2"));g.fillStyle=grad;
-  if(!peaks.length){g.fillStyle="#adb5bd";g.font="24px sans-serif";g.fillText("녹음 파형 없음",20,70);return;}
-  const bw=w/peaks.length;peaks.forEach((p,i)=>{const bh=Math.max(4,p/mx*(h-16));g.beginPath();g.roundRect?g.roundRect(i*bw+2,(h-bh)/2,bw-4,bh,4):g.rect(i*bw+2,(h-bh)/2,bw-4,bh);g.fill();});
+function releaseMic(){if(!mic)return;try{mic.stream.getTracks().forEach(t=>t.stop());mic.ac.close();}catch(e){}mic=null;}
+function micLevel(){if(!mic)return 0;const a=new Float32Array(mic.an.fftSize);mic.an.getFloatTimeDomainData(a);let s=0;for(let i=0;i<a.length;i++)s+=a[i]*a[i];return Math.sqrt(s/a.length);}
+function startRecorder(stream){
+  const mime=["audio/webm;codecs=opus","audio/webm","audio/mp4","audio/aac"].find(t=>window.MediaRecorder&&MediaRecorder.isTypeSupported&&MediaRecorder.isTypeSupported(t))||"";
+  const mr=new MediaRecorder(stream,mime?{mimeType:mime}:undefined);const chunks=[];
+  mr.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
+  const done=new Promise(r=>{mr.onstop=()=>r(new Blob(chunks,{type:mr.mimeType||"audio/webm"}));});
+  mr.start(100);
+  return {done,stop:()=>{try{if(mr.state!=="inactive")mr.stop();}catch(e){}}};
 }
+function stopRec(){if(cur){cur.cancel=true;cur.stopNow&&cur.stopNow();}cur=null;releaseMic();}
+
+/* 원어민 재생 + (스피커 소리를 마이크로) 함께 녹음 → 원어민 파형 */
+async function captureNative(text,lang,ctx){
+  const p=speak(text,lang);let rec=null;
+  getMic().then(m=>{if(m.ac.state==="suspended")m.ac.resume();if(!ctx.cancel)rec=startRecorder(m.stream);}).catch(()=>{});
+  await p;await sleep(250);
+  if(!rec)return null;rec.stop();return await rec.done;
+}
+/* 내 발음 녹음: 말이 끝나고 1.3초 조용하면 자동 종료 + 동시에 음성 인식 */
+async function recordUser(x,ctx,onLevel){
+  const m=await getMic();if(m.ac.state==="suspended")await m.ac.resume();
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;const transcripts=[];let sr=null;
+  if(SR){try{sr=new SR();sr.lang=META[R.lang].tts;sr.interimResults=false;sr.maxAlternatives=3;sr.continuous=true;
+    sr.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)transcripts.push([...e.results[i]].map(a=>a.transcript));};
+    sr.onerror=()=>{};sr.start();}catch(e){sr=null;}}
+  const rec=startRecorder(m.stream);
+  const maxMs=Math.min(25000,5000+x.t.length*(R.lang==="en"?110:330));
+  let floor=0,n=0,heard=false,quiet=0;const t0=performance.now();
+  await new Promise(res=>{
+    const finish=()=>{clearInterval(iv);res();};ctx.stopNow=finish;
+    const iv=setInterval(()=>{
+      if(ctx.cancel)return finish();
+      const l=micLevel(),el=performance.now()-t0;onLevel&&onLevel(l,heard);
+      if(el<300){floor+=l;n++;return;}
+      const thr=Math.max(.015,(floor/(n||1))*3);
+      if(l>thr){heard=true;quiet=0;}else if(heard)quiet+=100;
+      if((heard&&quiet>=1300)||el>maxMs)finish();
+    },100);
+  });
+  rec.stop();try{sr&&sr.stop();}catch(e){}
+  const blob=await rec.done;await sleep(600); // 인식 결과 도착 대기
+  return {blob,transcripts};
+}
+
+/* ================= 음향 분석 (억양·강세) ================= */
+async function decodeBlob(blob){
+  if(!blob||!blob.size)return null;
+  const AC=window.AudioContext||window.webkitAudioContext;const ac=mic?mic.ac:new AC();
+  const buf=await ac.decodeAudioData(await blob.arrayBuffer());
+  const d=buf.getChannelData(0),sr=buf.sampleRate,step=Math.max(1,Math.round(sr/16000)),out=new Float32Array(Math.floor(d.length/step));
+  for(let i=0;i<out.length;i++){let s=0;for(let j=0;j<step;j++)s+=d[i*step+j];out[i]=s/step;}
+  return {x:out,sr:sr/step};
+}
+function features(au){
+  if(!au)return null;const {x,sr}=au,hop=Math.round(sr*.01),win=Math.round(sr*.04);
+  const rms=[],f0=[];let mx=0;
+  for(let p=0;p+win<x.length;p+=hop){let e=0;for(let i=0;i<win;i++)e+=x[p+i]*x[p+i];e=Math.sqrt(e/win);rms.push(e);if(e>mx)mx=e;}
+  if(mx<.003)return null;
+  let a=rms.findIndex(v=>v>mx*.12),b=rms.length-1;while(b>a&&rms[b]<mx*.12)b--;
+  if(a<0||b-a<8)return null;
+  const lo=Math.floor(sr/450),hi=Math.ceil(sr/70);
+  for(let k=a;k<=b;k++){
+    const p=k*hop;if(rms[k]<mx*.15){f0.push(NaN);continue;}
+    let best=0,lag=0;
+    for(let L=lo;L<=hi;L++){let s=0,e1=0,e2=0;for(let i=0;i<win;i+=2){const u=x[p+i],v=x[p+i+L]||0;s+=u*v;e1+=u*u;e2+=v*v;}const r=s/Math.sqrt(e1*e2+1e-9);if(r>best){best=r;lag=L;}}
+    f0.push(best>.55?sr/lag:NaN);
+  }
+  // 반음(semitone) 변환 후 화자 중앙값 기준 → 남녀·기계음 차이 제거
+  const v=f0.filter(z=>!isNaN(z)).sort((p,q)=>p-q);const med=v.length?v[Math.floor(v.length/2)]:0;
+  let st=f0.map(z=>isNaN(z)||!med?NaN:12*Math.log2(z/med));
+  st=st.map((z,i)=>{if(isNaN(z))return NaN;const w=st.slice(Math.max(0,i-2),i+3).filter(q=>!isNaN(q)).sort((p,q)=>p-q);return w[Math.floor(w.length/2)];}); // 중앙값 필터
+  st=st.map(z=>Math.abs(z)>9?NaN:z); // 옥타브 오류 제거
+  const en=rms.slice(a,b+1).map(e=>{const db=20*Math.log10(e/mx+1e-6);return Math.max(0,(db+40)/40);});
+  return {st,en,dur:(b-a)*hop/sr,voiced:v.length};
+}
+function resample(arr,N){const out=[];for(let i=0;i<N;i++){const p=i*(arr.length-1)/(N-1),j=Math.floor(p),f=p-j;const a=arr[j],b=arr[Math.min(arr.length-1,j+1)];out.push(isNaN(a)?b:isNaN(b)?a:a*(1-f)+b*f);}return out;}
+function fillGaps(a){const o=a.slice();let last=NaN;for(let i=0;i<o.length;i++){if(!isNaN(o[i]))last=o[i];else o[i]=last;}last=NaN;for(let i=o.length-1;i>=0;i--){if(!isNaN(o[i]))last=o[i];else o[i]=last;}return o.map(z=>isNaN(z)?0:z);}
+function dtwDist(a,b){const n=a.length,m=b.length,w=Math.ceil(Math.max(n,m)*.2),INF=1e9;let prev=new Array(m+1).fill(INF);prev[0]=0;let len=0;
+  const D=Array.from({length:n+1},()=>new Array(m+1).fill(INF));D[0][0]=0;
+  for(let i=1;i<=n;i++)for(let j=Math.max(1,i-w);j<=Math.min(m,i+w);j++){const c=Math.abs(a[i-1]-b[j-1]);D[i][j]=c+Math.min(D[i-1][j],D[i][j-1],D[i-1][j-1]);}
+  return D[n][m]/(n+m);}
+function compareProsody(nat,me){
+  if(!nat||!me)return null;const N=100;
+  const np=resample(nat.st,N),mp=resample(me.st,N),ne=resample(nat.en,N),mee=resample(me.en,N);
+  let pitch=null;
+  if(nat.voiced>8&&me.voiced>8){const d=dtwDist(fillGaps(np),fillGaps(mp))*2;pitch=Math.round(Math.max(0,Math.min(100,100-d*14)));}
+  const e=dtwDist(ne,mee)*2;let rhythm=Math.max(0,Math.min(100,100-e*170));
+  const ratio=me.dur/nat.dur;if(ratio>1.5)rhythm-=Math.min(25,(ratio-1.5)*40);if(ratio<.6)rhythm-=Math.min(20,(.6-ratio)*60);
+  rhythm=Math.round(Math.max(0,rhythm));
+  // 억양 특징: 끝 방향, 높낮이 폭, 강세 위치
+  const tail=a=>{const f=fillGaps(a);const k=Math.floor(f.length*.8);const s=f.slice(k),h=f.slice(Math.floor(f.length*.55),k);const m1=h.reduce((p,q)=>p+q,0)/(h.length||1),m2=s.reduce((p,q)=>p+q,0)/(s.length||1);return m2-m1;};
+  const range=a=>{const f=a.filter(z=>!isNaN(z)).sort((p,q)=>p-q);return f.length?f[Math.floor(f.length*.9)]-f[Math.floor(f.length*.1)]:0;};
+  const peaks=a=>a.map((v,i)=>[v,i]).filter(([v,i])=>i>0&&i<a.length-1&&v>=a[i-1]&&v>=a[i+1]).sort((p,q)=>q[0]-p[0]).slice(0,3).map(z=>z[1]/a.length).sort();
+  return {pitch,rhythm,np,mp,ne,me:mee,ratio,tailN:tail(np),tailM:tail(mp),rangeN:range(np),rangeM:range(mp),pkN:peaks(ne),pkM:peaks(mee)};
+}
+function drawProsody(cv,cmp,meF,natF){
+  const W=cv.clientWidth*2,H=300;cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  const css=getComputedStyle(document.documentElement),acc=css.getPropertyValue("--acc").trim()||"#4263eb",me="#f76707";
+  g.fillStyle="#f8f7fd";g.fillRect(0,0,W,H);g.font="22px sans-serif";
+  const lane=(y0,h,label)=>{g.fillStyle="#868e96";g.fillText(label,14,y0+24);g.strokeStyle="#e9ecef";g.lineWidth=2;g.beginPath();g.moveTo(0,y0+h);g.lineTo(W,y0+h);g.stroke();};
+  lane(0,165,"억양 (음높이)");lane(170,125,"강세·리듬 (소리 크기)");
+  const N=100,X=i=>20+i*(W-40)/(N-1);
+  const line=(arr,y0,h,lo,hi,col,width,dash)=>{g.strokeStyle=col;g.lineWidth=width;g.setLineDash(dash||[]);g.beginPath();let pen=false;
+    arr.forEach((v,i)=>{if(isNaN(v)){pen=false;return;}const y=y0+h-((v-lo)/(hi-lo))*h;if(!pen){g.moveTo(X(i),y);pen=true;}else g.lineTo(X(i),y);});g.stroke();g.setLineDash([]);};
+  const area=(arr,y0,h,col)=>{g.fillStyle=col;g.beginPath();g.moveTo(X(0),y0+h);arr.forEach((v,i)=>g.lineTo(X(i),y0+h-Math.max(0,Math.min(1,v))*h));g.lineTo(X(N-1),y0+h);g.closePath();g.fill();};
+  const np=cmp?cmp.np:null,mp=cmp?cmp.mp:(meF?resample(meF.st,N):null),ne=cmp?cmp.ne:null,mee=cmp?cmp.me:(meF?resample(meF.en,N):null);
+  const all=[...(np||[]),...(mp||[])].filter(z=>!isNaN(z));const lo=Math.min(-4,...all)-1,hi=Math.max(4,...all)+1;
+  if(np)line(np,40,115,lo,hi,acc,6);
+  if(mp)line(mp,40,115,lo,hi,me,5,[10,6]);
+  if(ne)area(ne,200,90,acc+"55");
+  if(mee)line(mee,200,90,0,1,me,4);
+  // 범례
+  g.font="bold 22px sans-serif";g.fillStyle=acc;g.fillRect(W-330,12,26,8);g.fillText("원어민",W-296,24);g.fillStyle=me;g.fillRect(W-180,12,26,8);g.fillText("나",W-146,24);
+  if(!np){g.fillStyle="#adb5bd";g.font="20px sans-serif";g.fillText("원어민 파형 없음 (이어폰 사용 시 스피커로 바꿔 주세요)",160,24+140);}
+}
+
+/* ================= 연습 흐름: 원어민 → 나 → 비교·점수 ================= */
+async function runPractice(box,li){
+  stopSpeak();if(cur)cur.cancel=true;
+  const ctx={cancel:false};cur=ctx;
+  const u=curUnit(),x=u.lines[li],l=R.lang,L=META[l];
+  box.innerHTML=`<div class="prac"><div class="pstep" id="pst">🔊 원어민 발음을 들어 보세요…</div>
+   <div class="meter"><i id="pmeter"></i></div>
+   <div class="ctrl" style="margin:8px 0 0"><button class="btn sm ghost" id="pstop" style="display:none">⏹ 녹음 끝내기</button><button class="btn sm ghost" id="pcancel">✕ 닫기</button></div><div id="pres"></div></div>`;
+  box.querySelector("#pcancel").onclick=()=>{ctx.cancel=true;ctx.stopNow&&ctx.stopNow();stopSpeak();box.innerHTML="";};
+  const st=box.querySelector("#pst"),meter=box.querySelector("#pmeter");
+  let natBlob=null;
+  try{natBlob=await captureNative(x.t,L.tts,ctx);}catch(e){}
+  if(ctx.cancel)return;
+  st.innerHTML="🎤 <b>이제 따라 말해 보세요!</b> 말이 끝나면 자동으로 멈춰요";st.classList.add("rec");
+  const stopBtn=box.querySelector("#pstop");stopBtn.style.display="";stopBtn.onclick=()=>ctx.stopNow&&ctx.stopNow();
+  let res;
+  try{res=await recordUser(x,ctx,(lv,heard)=>{meter.style.width=Math.min(100,lv*900)+"%";meter.style.background=heard?"var(--bad)":"#adb5bd";});}
+  catch(e){st.classList.remove("rec");st.innerHTML="🎤 마이크를 쓸 수 없어요. 주소창 🔒에서 마이크를 허용해 주세요.";return;}
+  if(ctx.cancel)return;
+  st.classList.remove("rec");stopBtn.style.display="none";meter.style.width="0";st.innerHTML="🧠 원어민과 비교 분석 중…";
+  let natF=null,meF=null;
+  try{natF=features(await decodeBlob(natBlob));}catch(e){}
+  try{meF=features(await decodeBlob(res.blob));}catch(e){}
+  const cmp=compareProsody(natF,meF);
+  // 발음 정확도 (음성 인식)
+  const tgt=tokens(x.t,l);const opts=res.transcripts.length?combos(res.transcripts):[];
+  let best={text:"",score:0,al:{ok:new Array(tgt.length).fill(false),subs:{},ratio:0}};
+  opts.forEach(h=>{const al=align(tgt,tokens(h,l));const s=Math.round(al.ratio*.75+sim(norm(x.t,l),norm(h,l))*.25);if(s>=best.score)best={text:h,score:s,al};});
+  const acc=opts.length?best.score:null,pitch=cmp?cmp.pitch:null,rhythm=cmp?cmp.rhythm:null;
+  const parts=[[acc,.5],[pitch,.25],[rhythm,.25]].filter(p=>p[0]!==null);const wsum=parts.reduce((a,p)=>a+p[1],0);
+  const total=parts.length?Math.round(parts.reduce((a,p)=>a+p[0]*p[1],0)/wsum):0;
+  const audio={voiced:meF?meF.dur:0,rms:meF?.05:0};
+  const fb=teacherFeedback(x,l,tgt,best,audio);
+  prosodyTips(fb,cmp,l,tgt);
+  const key=u.id+"|"+li;
+  if(parts.length){S.best[key]=Math.max(S.best[key]||0,total);if(total>=70&&u.lines.every((_,i)=>(S.best[u.id+"|"+i]||0)>=70))mark(u.id,"speak");save();}
+  if(res.blob&&res.blob.size)saveRec({key,lang:l,uid:u.id,li,text:x.t,score:total,heard:best.text,date:Date.now(),blob:res.blob});
+  const myUrl=res.blob&&res.blob.size?URL.createObjectURL(res.blob):null,natUrl=natBlob&&natBlob.size&&natF?URL.createObjectURL(natBlob):null;
+  const col=v=>v===null?"#adb5bd":v>=85?"var(--good)":v>=70?"#37b24d":v>=50?"var(--warn)":"var(--bad)";
+  const sub=(lab,v,ic)=>`<div class="sub"><div class="si2">${ic}</div><div class="sl">${lab}</div><div class="sv" style="color:${col(v)}">${v===null?"–":v}</div><div class="sb"><i style="width:${v||0}%;background:${col(v)}"></i></div></div>`;
+  st.innerHTML=`📊 <b>${fb.title}</b>`;
+  box.querySelector("#pres").innerHTML=`
+   <div class="score" style="margin-top:10px"><div class="sring" style="--p:${total};--c:${col(total)}"><b>${parts.length?total:"–"}</b></div>
+    <div class="subs">${sub("발음 정확도",acc,"🗣️")}${sub("억양",pitch,"〰️")}${sub("강세·리듬",rhythm,"🥁")}</div></div>
+   <div class="tokens">${tgt.map((t,i)=>`<span class="${!opts.length?"":best.al.ok[i]?"tk-ok":"tk-no"}">${esc(t)}</span>`).join(l==="en"?" ":"")}</div>
+   <div class="muted" style="font-size:12.5px">${opts.length?`인식된 말: “${esc(best.text)}”`:"음성 인식 결과가 없어 억양·리듬만 비교했어요."}</div>
+   <canvas class="pros" id="pcv"></canvas>
+   <div class="ctrl" style="margin:10px 0 0"><button class="btn sm ghost" id="pn">▶ 원어민</button>${myUrl?`<button class="btn sm ghost" id="pm">▶ 내 발음</button>`:""}<button class="btn sm ghost" id="pb">🔁 번갈아 듣기</button><button class="btn sm" id="pa">🎤 다시 하기</button></div>
+   <div style="margin-top:6px">${fb.items.map(f=>`<div class="fb"><div class="i">${f.i}</div><div><span class="ft">${f.t}</span>${f.d}</div></div>`).join("")}</div>`;
+  drawProsody(box.querySelector("#pcv"),cmp,meF,natF);
+  const playUrl=u2=>new Promise(r=>{const a=new Audio(u2);a.onended=r;a.onerror=r;a.play().catch(r);});
+  const playNat=()=>natUrl?playUrl(natUrl):speak(x.t,L.tts);
+  box.querySelector("#pn").onclick=()=>{stopSpeak();playNat();};
+  if(myUrl)box.querySelector("#pm").onclick=()=>playUrl(myUrl);
+  box.querySelector("#pb").onclick=async()=>{stopSpeak();await playNat();await sleep(300);if(myUrl)await playUrl(myUrl);};
+  box.querySelector("#pa").onclick=()=>runPractice(box,li);
+  bubble(fb.bubble);
+  if(cur===ctx)cur=null;
+}
+function prosodyTips(fb,c,l,tgt){
+  if(!c)return;const add=(i,t,d)=>{if(fb.items.length<6)fb.items.unshift({i,t,d:`<div class="muted" style="margin-top:2px">${d}</div>`});};
+  const dir=v=>v>1?"올라가요 ↗":v<-1?"내려가요 ↘":"평평해요 →";
+  if(c.pitch!==null&&dir(c.tailN)!==dir(c.tailM))add("🎢","문장 끝 억양이 달라요",`원어민은 끝이 ${dir(c.tailN)}, 내 발음은 ${dir(c.tailM)} ${l==="en"&&/\?$/.test(tgt.join(""))?"":""}그래프 위쪽 선의 끝부분을 비교해 보세요.`);
+  if(c.pitch!==null&&c.rangeN>2&&c.rangeM<c.rangeN*.6)add("📏","억양이 단조로워요",`원어민의 높낮이 폭은 약 ${c.rangeN.toFixed(1)}반음, 내 발음은 ${c.rangeM.toFixed(1)}반음이에요. ${l==="zh"?"성조 곡선을 더 크게 과장해 보세요.":l==="ja"?"높낮이 악센트를 조금 더 살려 보세요.":"강조할 단어에서 음을 확 올려 보세요."}`);
+  if(c.pkN.length&&c.pkM.length){const d=c.pkN.reduce((a,p)=>a+Math.min(...c.pkM.map(q=>Math.abs(q-p))),0)/c.pkN.length;
+    if(d>.12){const w=tgt[Math.min(tgt.length-1,Math.floor(c.pkN[0]*tgt.length))];add("🥁","강세 위치가 달라요",`원어민은 대략 '${esc(w)}' 근처를 가장 세게 말해요. 아래쪽 그래프에서 파란 봉우리 위치에 맞춰 힘을 주세요.`);}}
+  if(c.ratio>1.5)add("🐢","조금 느려요",`원어민보다 약 ${c.ratio.toFixed(1)}배 길어요. 단어를 끊지 말고 의미 단위로 이어 말해 보세요.`);
+  else if(c.ratio<.65)add("🐇","조금 빨라요","원어민 속도에 맞춰 또박또박 말해 보세요.");
+  if(c.pitch!==null&&c.pitch>=80&&c.rhythm>=75)add("🌟","억양과 리듬이 원어민과 비슷해요","그래프의 두 선이 잘 겹쳐요. 이 느낌 그대로!");
+}
+function combos(tr){let out=[""];tr.forEach(alts=>{const n=[];out.forEach(o=>alts.slice(0,3).forEach(a=>n.push((o+" "+a).trim())));out=n.slice(0,9);});return out;}
+function tokens(s,l){if(l==="en")return norm(s,"en").split(" ").filter(Boolean);return [...norm(s,l)];}
 
 /* --- AI 선생님 피드백 규칙 --- */
 const EN_WEAK={to:"터",for:"퍼",and:"은/앤",of:"어브",can:"큰",the:"더",a:"어",you:"야",at:"엣",your:"여",them:"엄",him:"임",her:"허",have:"해브→어브",was:"워즈",are:"어",an:"언",or:"어",but:"벗",that:"댓",some:"썸"};
 function teacherFeedback(x,l,tk,best,audio){
   const items=[],add=(i,t,d)=>{if(items.length<5&&!items.some(z=>z.t===t))items.push({i,t,d:`<div class="muted" style="margin-top:2px">${d}</div>`});};
-  const missed=tk.map((t,i)=>({t,i})).filter(o=>!best.al.ok[o.i]);
+  const missed=best.text?tk.map((t,i)=>({t,i})).filter(o=>!best.al.ok[o.i]):[];
   const sc=best.score;
   if(!best.text){
-    add("🎙️","음성이 인식되지 않았어요","마이크 가까이에서 또렷하게 말해 보세요. 크롬 브라우저에서 가장 잘 동작해요.");
+    add("🎙️","말한 내용은 인식되지 않았어요","그래서 이번엔 억양·리듬만 채점했어요. 조용한 곳에서 또렷하게 말하면 발음 정확도도 함께 채점돼요.");
   }
   if(l==="en"){
     missed.slice(0,6).forEach(({t,i})=>{
@@ -673,7 +795,7 @@ function teacherFeedback(x,l,tk,best,audio){
         else if(/n$/.test(b))d+="<br>-n: 혀끝을 윗잇몸에 붙이며 끝내요 (‘은’ 받침).";
         const nx=map?syl[i+1]:null;if(tone===3&&nx&&toneOf(nx)===3)d+="<br>3성+3성 → 앞 글자는 2성으로 바뀌어요!";
       }
-      add("🎼",`'${t}'${heard?` → '${heard}'로 들렸어요`:" 이 잘 안 들렸어요"}`,d);
+      add("🎼",`'${t}' ${heard?`→ '${heard}'로 들렸어요`:"부분이 잘 안 들렸어요"}`,d);
     });
     if(missed.length>4)add("📏","성조 리듬",`틀린 글자가 ${missed.length}개예요. 🐢 천천히 듣기로 성조 곡선을 손으로 그리며 따라 해 보세요.`);
   }
@@ -693,17 +815,10 @@ function teacherFeedback(x,l,tk,best,audio){
     if(missed.length)add("👂",`잘 안 들린 부분: ${esc(miss.slice(0,20))}`,"🐢로 들으며 한 글자 = 한 박자 리듬으로 손뼉을 치듯 따라 해 보세요.");
     if(/ます。?$|です。?$|ました。?$/.test(x.t))add("📉","문장 끝 억양","です・ます로 끝나는 평서문은 끝을 살짝 내려 차분하게 마무리해요.");
   }
-  // 속도·음량
-  const nd=nativeDur[x.t];
-  if(audio.voiced&&nd){const ratio=audio.voiced*1000/nd;
-    if(ratio>1.9)add("🐢","말하기 속도",`원어민보다 약 ${ratio.toFixed(1)}배 느려요. 단어를 끊지 말고 의미 단위로 묶어서 이어 말해 보세요.`);
-    else if(ratio<.6)add("🐇","말하기 속도","조금 급해요. 원어민 속도에 맞춰 또박또박 말해 보세요.");
-    else add("⏱️","말하기 속도 좋아요",`원어민 대비 ${Math.round(ratio*100)}% 속도 — 자연스러운 템포예요.`);}
-  if(audio.rms&&audio.rms<.01)add("🔈","목소리가 작아요","마이크에 조금 더 가까이, 자신 있게 크게 말하면 인식률이 올라가요.");
   const title=!best.text?"녹음 완료":sc>=90?"원어민 수준이에요! 👏":sc>=75?"아주 좋아요! 😊":sc>=55?"좋아요, 조금만 더! 💪":"다시 한번 해 봐요 🙌";
   const bubbleMsg=!best.text?"녹음은 저장됐어요. 인식이 안 될 땐 조용한 곳에서 다시 해 볼까요?":
     sc>=90?"Perfect! 거의 완벽해요. 다음 문장으로 가 볼까요?":
-    items.length?`${missed.length?`빨간 글자 ${missed.length}곳`:"전체"}을 중심으로 아래 팁을 확인해 보세요. ③ 비교 듣기로 원어민과 내 소리를 번갈아 들어 보면 차이가 확 느껴져요!`:"좋아요! 원어민 소리와 번갈아 들으며 리듬을 맞춰 보세요.";
+    items.length?`${missed.length?`빨간 글자 ${missed.length}곳`:"전체"}을 중심으로 아래 팁을 확인해 보세요. 🔁 번갈아 듣기와 아래 그래프로 원어민과 비교해 보세요!`:"좋아요! 원어민 소리와 번갈아 들으며 리듬을 맞춰 보세요.";
   if(!items.length&&best.text)add("✨","잘했어요","모든 단어가 정확히 인식됐어요. 이번엔 속도를 1.0x로 올려서 도전!");
   return {title,items,bubble:bubbleMsg};
 }
@@ -757,7 +872,9 @@ async function loadHistory(){
 function bindUnit(){
   const L=META[R.lang],u=curUnit(),pane=$("#pane");
   pane.onclick=async e=>{
-    const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+    const b=e.target.closest("button");
+    if(!b){const ln=e.target.closest(".line[data-pl]");if(ln){const i=+ln.dataset.pl;document.querySelectorAll(".pbox").forEach(p=>{if(p.id!=="pb"+i)p.innerHTML="";});runPractice($("#pb"+i),i);}return;}
+    const d=b.dataset;
     if(d.i!==undefined){stopSpeak();hl(+d.i);await speak(u.lines[+d.i].t,L.tts);hl(-1);}
     if(d.k!==undefined){stopSpeak();speak(clean(u.keys[+d.k].e),L.tts);}
     if(d.dplay!==undefined){stopSpeak();speak(u.lines[+d.dplay].t,L.tts);}
