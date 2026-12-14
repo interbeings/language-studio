@@ -2,7 +2,7 @@
 import json, re, sys, pathlib, hashlib
 
 ROOT = pathlib.Path(__file__).parent
-CAT_OK = set("DTBMSN")
+CAT_OK = set("DTBMSNI")
 
 def parse(lang):
     units = []
