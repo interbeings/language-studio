@@ -167,6 +167,12 @@ button:active{transform:scale(.95)}
 canvas.pros{width:100%;height:150px;display:block;border-radius:14px;margin-top:10px;border:1px solid var(--line)}
 .line.tap{cursor:pointer}.line.tap:active{background:color-mix(in srgb,var(--acc) 7%,#fff)}
 .mini{font-size:11px;color:var(--sub);font-weight:700}
+.waves{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.wv{flex:0 0 calc(33.33% - 6px);min-width:150px}
+@media (max-width:520px){.wv{flex:1 1 calc(50% - 6px)}}
+.wv canvas{width:100%;height:84px;display:block;border-radius:12px;border:1px solid var(--line)}
+.wl{font-size:12px;font-weight:700;color:var(--sub);margin-bottom:3px;display:flex;align-items:center;gap:5px}
+.wl i{width:10px;height:10px;border-radius:3px;display:inline-block}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#16172b;color:#fff;padding:11px 18px;border-radius:14px;font-size:14px;opacity:0;transition:all .25s;pointer-events:none;z-index:20;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .empty{text-align:center;padding:30px 10px;color:var(--sub)}
@@ -662,25 +668,43 @@ function compareProsody(nat,me){
   const peaks=a=>a.map((v,i)=>[v,i]).filter(([v,i])=>i>0&&i<a.length-1&&v>=a[i-1]&&v>=a[i+1]).sort((p,q)=>q[0]-p[0]).slice(0,3).map(z=>z[1]/a.length).sort();
   return {pitch,rhythm,np,mp,ne,me:mee,ratio,tailN:tail(np),tailM:tail(mp),rangeN:range(np),rangeM:range(mp),pkN:peaks(ne),pkM:peaks(mee)};
 }
+/* 물결(파형) 미니 그래프: 소리 크기를 위아래 대칭 물결로, 음높이를 선으로 */
+function drawWaveMini(cv,feat,col,opt){
+  opt=opt||{};const W=Math.max(200,cv.clientWidth*2),H=Math.max(120,cv.clientHeight*2);cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  g.fillStyle="#f8f7fd";g.fillRect(0,0,W,H);const mid=H/2;
+  g.strokeStyle="#e9ecef";g.lineWidth=2;g.beginPath();g.moveTo(0,mid);g.lineTo(W,mid);g.stroke();
+  const en=opt.live||(feat?resample(feat.en,90):null);
+  if(!en||!en.length){g.fillStyle="#adb5bd";g.font="22px sans-serif";g.textAlign="center";g.fillText(opt.empty||"파형 없음",W/2,mid+8);return;}
+  const n=opt.live?Math.max(en.length,90):en.length,X=i=>8+i*(W-16)/(n-1);
+  const grad=g.createLinearGradient(0,0,0,H);grad.addColorStop(0,col+"cc");grad.addColorStop(.5,col);grad.addColorStop(1,col+"cc");
+  g.fillStyle=grad;g.beginPath();g.moveTo(X(0),mid);
+  en.forEach((v,i)=>g.lineTo(X(i),mid-Math.max(.02,Math.min(1,v))*(mid-10)));
+  for(let i=en.length-1;i>=0;i--)g.lineTo(X(i),mid+Math.max(.02,Math.min(1,en[i]))*(mid-10));
+  g.closePath();g.fill();
+  if(feat&&!opt.live&&feat.voiced>5){ // 음높이 선
+    const st=resample(feat.st,90),v=st.filter(z=>!isNaN(z)),lo=Math.min(-4,...v)-1,hi=Math.max(4,...v)+1;
+    g.strokeStyle="#16172b";g.lineWidth=4;g.lineCap="round";g.beginPath();let pen=false;
+    st.forEach((z,i)=>{if(isNaN(z)){pen=false;return;}const y=H-12-((z-lo)/(hi-lo))*(H-24);if(!pen){g.moveTo(X(i),y);pen=true;}else g.lineTo(X(i),y);});g.stroke();
+  }
+  if(opt.progress!==undefined){g.fillStyle="rgba(22,23,43,.55)";g.fillRect(X(0)+opt.progress*(W-16)-2,0,4,H);}
+}
 function drawProsody(cv,cmp,meF,natF){
-  const W=cv.clientWidth*2,H=300;cv.width=W;cv.height=H;const g=cv.getContext("2d");
+  const W=Math.max(200,cv.clientWidth*2),H=Math.max(160,cv.clientHeight*2);cv.width=W;cv.height=H;const g=cv.getContext("2d");
   const css=getComputedStyle(document.documentElement),acc=css.getPropertyValue("--acc").trim()||"#4263eb",me="#f76707";
-  g.fillStyle="#f8f7fd";g.fillRect(0,0,W,H);g.font="22px sans-serif";
+  g.fillStyle="#f8f7fd";g.fillRect(0,0,W,H);g.font="18px sans-serif";const T=H*.55,B=H-T-6;
   const lane=(y0,h,label)=>{g.fillStyle="#868e96";g.fillText(label,14,y0+24);g.strokeStyle="#e9ecef";g.lineWidth=2;g.beginPath();g.moveTo(0,y0+h);g.lineTo(W,y0+h);g.stroke();};
-  lane(0,165,"억양 (음높이)");lane(170,125,"강세·리듬 (소리 크기)");
+  lane(0,T,"억양");lane(T+4,B,"강세");
   const N=100,X=i=>20+i*(W-40)/(N-1);
   const line=(arr,y0,h,lo,hi,col,width,dash)=>{g.strokeStyle=col;g.lineWidth=width;g.setLineDash(dash||[]);g.beginPath();let pen=false;
     arr.forEach((v,i)=>{if(isNaN(v)){pen=false;return;}const y=y0+h-((v-lo)/(hi-lo))*h;if(!pen){g.moveTo(X(i),y);pen=true;}else g.lineTo(X(i),y);});g.stroke();g.setLineDash([]);};
   const area=(arr,y0,h,col)=>{g.fillStyle=col;g.beginPath();g.moveTo(X(0),y0+h);arr.forEach((v,i)=>g.lineTo(X(i),y0+h-Math.max(0,Math.min(1,v))*h));g.lineTo(X(N-1),y0+h);g.closePath();g.fill();};
   const np=cmp?cmp.np:null,mp=cmp?cmp.mp:(meF?resample(meF.st,N):null),ne=cmp?cmp.ne:null,mee=cmp?cmp.me:(meF?resample(meF.en,N):null);
   const all=[...(np||[]),...(mp||[])].filter(z=>!isNaN(z));const lo=Math.min(-4,...all)-1,hi=Math.max(4,...all)+1;
-  if(np)line(np,40,115,lo,hi,acc,6);
-  if(mp)line(mp,40,115,lo,hi,me,5,[10,6]);
-  if(ne)area(ne,200,90,acc+"55");
-  if(mee)line(mee,200,90,0,1,me,4);
-  // 범례
-  g.font="bold 22px sans-serif";g.fillStyle=acc;g.fillRect(W-330,12,26,8);g.fillText("원어민",W-296,24);g.fillStyle=me;g.fillRect(W-180,12,26,8);g.fillText("나",W-146,24);
-  if(!np){g.fillStyle="#adb5bd";g.font="20px sans-serif";g.fillText("원어민 파형 없음 (이어폰 사용 시 스피커로 바꿔 주세요)",160,24+140);}
+  if(np)line(np,24,T-30,lo,hi,acc,5);
+  if(mp)line(mp,24,T-30,lo,hi,me,4,[9,6]);
+  if(ne)area(ne,T+22,B-24,acc+"55");
+  if(mee)line(mee,T+22,B-24,0,1,me,3);
+  if(!np){g.fillStyle="#adb5bd";g.font="17px sans-serif";g.fillText("원어민 파형 없음",W/2-60,T/2+6);}
 }
 
 /* ================= 연습 흐름: 원어민 → 나 → 비교·점수 ================= */
@@ -689,23 +713,37 @@ async function runPractice(box,li){
   const ctx={cancel:false};cur=ctx;
   const u=curUnit(),x=u.lines[li],l=R.lang,L=META[l];
   box.innerHTML=`<div class="prac"><div class="pstep" id="pst">🔊 원어민 발음을 들어 보세요…</div>
+   <div class="waves"><div class="wv"><div class="wl"><i style="background:var(--acc)"></i>원어민 물결</div><canvas id="wn"></canvas></div>
+   <div class="wv"><div class="wl"><i style="background:#f76707"></i>내 물결</div><canvas id="wm"></canvas></div>
+   <div class="wv" id="wcmpBox" style="display:none"><div class="wl">겹쳐 보기 <span class="muted" style="font-size:11px">진한 선 원어민 · 점선 나</span></div><canvas id="wc"></canvas></div></div>
    <div class="meter"><i id="pmeter"></i></div>
    <div class="ctrl" style="margin:8px 0 0"><button class="btn sm ghost" id="pstop" style="display:none">⏹ 녹음 끝내기</button><button class="btn sm ghost" id="pcancel">✕ 닫기</button></div><div id="pres"></div></div>`;
   box.querySelector("#pcancel").onclick=()=>{ctx.cancel=true;ctx.stopNow&&ctx.stopNow();stopSpeak();box.innerHTML="";};
   const st=box.querySelector("#pst"),meter=box.querySelector("#pmeter");
-  let natBlob=null;
+  const cvN=box.querySelector("#wn"),cvM=box.querySelector("#wm"),accCol=getComputedStyle(document.documentElement).getPropertyValue("--acc").trim()||"#4263eb";
+  drawWaveMini(cvN,null,accCol,{empty:"재생 중…"});drawWaveMini(cvM,null,"#f76707",{empty:"원어민 다음 차례"});
+  let natBlob=null,natF=null;
   try{natBlob=await captureNative(x.t,L.tts,ctx);}catch(e){}
   if(ctx.cancel)return;
-  st.innerHTML="🎤 <b>이제 따라 말해 보세요!</b> 말이 끝나면 자동으로 멈춰요";st.classList.add("rec");
+  // 원어민 물결을 바로 보여 주기
+  try{natF=features(await decodeBlob(natBlob));}catch(e){}
+  drawWaveMini(cvN,natF,accCol,{empty:"이어폰이면 스피커로 바꿔 주세요"});
+  if(ctx.cancel)return;
+  st.innerHTML="🎤 <b>물결을 보며 따라 말해 보세요!</b> 말이 끝나면 자동으로 멈춰요";st.classList.add("rec");
   const stopBtn=box.querySelector("#pstop");stopBtn.style.display="";stopBtn.onclick=()=>ctx.stopNow&&ctx.stopNow();
+  const live=[],expect=natF?Math.max(1.5,natF.dur*1.3):4;let t0=performance.now();
   let res;
-  try{res=await recordUser(x,ctx,(lv,heard)=>{meter.style.width=Math.min(100,lv*900)+"%";meter.style.background=heard?"var(--bad)":"#adb5bd";});}
+  try{res=await recordUser(x,ctx,(lv,heard)=>{meter.style.width=Math.min(100,lv*900)+"%";meter.style.background=heard?"var(--bad)":"#adb5bd";
+    if(heard||live.length){live.push(Math.min(1,Math.max(0,(20*Math.log10(lv+1e-5)+50)/40)));}
+    const prog=Math.min(1,(performance.now()-t0)/1000/expect);
+    drawWaveMini(cvM,null,"#f76707",{live:live.length?live:null,empty:"말하면 물결이 그려져요"});
+    if(natF)drawWaveMini(cvN,natF,accCol,{progress:prog});});}
   catch(e){st.classList.remove("rec");st.innerHTML="🎤 마이크를 쓸 수 없어요. 주소창 🔒에서 마이크를 허용해 주세요.";return;}
   if(ctx.cancel)return;
   st.classList.remove("rec");stopBtn.style.display="none";meter.style.width="0";st.innerHTML="🧠 원어민과 비교 분석 중…";
-  let natF=null,meF=null;
-  try{natF=features(await decodeBlob(natBlob));}catch(e){}
+  let meF=null;
   try{meF=features(await decodeBlob(res.blob));}catch(e){}
+  drawWaveMini(cvN,natF,accCol,{empty:"원어민 파형 없음"});drawWaveMini(cvM,meF,"#f76707",{empty:"녹음 파형 없음"});
   const cmp=compareProsody(natF,meF);
   // 발음 정확도 (음성 인식)
   const tgt=tokens(x.t,l);const opts=res.transcripts.length?combos(res.transcripts):[];
@@ -729,10 +767,9 @@ async function runPractice(box,li){
     <div class="subs">${sub("발음 정확도",acc,"🗣️")}${sub("억양",pitch,"〰️")}${sub("강세·리듬",rhythm,"🥁")}</div></div>
    <div class="tokens">${tgt.map((t,i)=>`<span class="${!opts.length?"":best.al.ok[i]?"tk-ok":"tk-no"}">${esc(t)}</span>`).join(l==="en"?" ":"")}</div>
    <div class="muted" style="font-size:12.5px">${opts.length?`인식된 말: “${esc(best.text)}”`:"음성 인식 결과가 없어 억양·리듬만 비교했어요."}</div>
-   <canvas class="pros" id="pcv"></canvas>
    <div class="ctrl" style="margin:10px 0 0"><button class="btn sm ghost" id="pn">▶ 원어민</button>${myUrl?`<button class="btn sm ghost" id="pm">▶ 내 발음</button>`:""}<button class="btn sm ghost" id="pb">🔁 번갈아 듣기</button><button class="btn sm" id="pa">🎤 다시 하기</button></div>
    <div style="margin-top:6px">${fb.items.map(f=>`<div class="fb"><div class="i">${f.i}</div><div><span class="ft">${f.t}</span>${f.d}</div></div>`).join("")}</div>`;
-  drawProsody(box.querySelector("#pcv"),cmp,meF,natF);
+  box.querySelector("#wcmpBox").style.display="";drawProsody(box.querySelector("#wc"),cmp,meF,natF);
   const playUrl=u2=>new Promise(r=>{const a=new Audio(u2);a.onended=r;a.onerror=r;a.play().catch(r);});
   const playNat=()=>natUrl?playUrl(natUrl):speak(x.t,L.tts);
   box.querySelector("#pn").onclick=()=>{stopSpeak();playNat();};
