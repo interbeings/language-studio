@@ -257,28 +257,46 @@ function nextUnit(l){return DATA[l].find(u=>stars(u.id)<MODES.length)||DATA[l][0
 /* ================= 음성 합성 ================= */
 let voices=[];function loadVoices(){try{voices=speechSynthesis.getVoices();}catch(e){}}
 if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
-function pickVoice(lang){const lc=lang.toLowerCase(),pre=lc.slice(0,2);const a=voices.filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase()===lc);const b=a.length?a:voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(pre));return b.find(v=>/Google|Samantha|Siri|Natural|Premium|Enhanced|Kyoko|Ting|Microsoft/i.test(v.name))||b[0]||null;}
+function voiceList(lang){ // 기기 내장(오프라인) 음성 우선, 실패했던 음성은 뒤로
+  const lc=lang.toLowerCase(),pre=lc.slice(0,2),bad=S.badVoices||{};
+  const same=voices.filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase()===lc);
+  const near=voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(pre)&&!same.includes(v));
+  const score=v=>(bad[v.name]?100:0)+(v.localService?0:10)+(/Samantha|Kyoko|Ting|Siri|Enhanced|Premium|Natural/i.test(v.name)?0:1);
+  return [...same,...near].sort((a,b)=>score(a)-score(b));
+}
+function pickVoice(lang){return voiceList(lang)[0]||null;}
 const nativeDur={};let playing=false;const keepAlive=[];let ttsWarned=false;
 function ttsTip(msg){if(ttsWarned)return;ttsWarned=true;toast(msg);setTimeout(()=>ttsWarned=false,8000);}
 function speak(text,lang,rate){
   return new Promise(res=>{
     const SS=window.speechSynthesis;
     if(!SS||!window.SpeechSynthesisUtterance){ttsTip("이 브라우저는 음성 재생을 지원하지 않아요. 크롬이나 사파리로 열어 주세요.");return res();}
-    const r=rate||S.rate;const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=r;
-    if(!voices.length)loadVoices();const v=pickVoice(lang);if(v)u.voice=v;
-    if(voices.length&&!v)ttsTip(`이 기기에 ${lang} 음성이 없어요. 기기 설정 > 텍스트 음성 변환(TTS)에서 해당 언어 음성을 추가해 주세요.`);
-    keepAlive.push(u);if(keepAlive.length>20)keepAlive.shift(); // 크롬: 참조가 없으면 onend가 사라지는 버그 방지
-    let t0=0,done=false;const fin=()=>{if(done)return;done=true;clearTimeout(w1);clearTimeout(w2);setBtnBusy(false);res();};
-    u.onstart=()=>{t0=performance.now();clearTimeout(w1);};
-    u.onend=()=>{if(t0)nativeDur[text]=(performance.now()-t0)*r;fin();};
-    u.onerror=e=>{if(e&&e.error&&!/interrupted|canceled/.test(e.error))ttsTip("음성 재생 오류: "+e.error+" — 잠시 후 다시 눌러 주세요.");fin();};
-    // 시작이 안 되면 안내 (무음 모드, 음성 엔진 멈춤 등)
-    const w1=setTimeout(()=>{if(!t0){try{SS.cancel();SS.resume();}catch(e){}ttsTip("소리가 안 나면: 📱 무음 모드 해제 · 볼륨 확인 · 다른 앱 소리 종료 후 다시 눌러 주세요.");fin();}},3500);
-    const w2=setTimeout(fin,4000+text.length*(lang==="en-US"?140:420)/r);
+    const r=rate||S.rate;if(!voices.length)loadVoices();
+    const vl=voiceList(lang);
+    if(voices.length&&!vl.length)ttsTip(`이 기기에 ${lang} 음성이 없어요. 기기 설정 > 텍스트 음성 변환(TTS)에서 해당 언어 음성을 추가해 주세요.`);
+    // 시도 순서: 1) 내장 음성 2) 음성 지정 없이(브라우저 기본) 3) 나머지 음성들
+    let attempts=[...(vl[0]?[vl[0]]:[]),"default",...vl.slice(1,4)];
+    const ok=(S.okVoice||{})[lang]; // 지난번에 성공한 방식을 먼저
+    if(ok){const i=attempts.findIndex(x=>(x==="default"?"default":x.name)===ok);if(i>0)attempts=[attempts[i],...attempts.filter((_,j)=>j!==i)];}
+    let done=false,w2=null;const fin=()=>{if(done)return;done=true;clearTimeout(w2);setBtnBusy(false);res();};
+    w2=setTimeout(fin,6000+text.length*(lang==="en-US"?140:420)/r);
     setBtnBusy(true);
-    const go=()=>{try{SS.resume();SS.speak(u);}catch(e){fin();}};
-    // 크롬: cancel 직후 바로 speak하면 소리가 사라지는 버그 → 잠깐 쉬었다 재생
-    if(performance.now()-lastCancel<150)setTimeout(go,150);else go();
+    const tryAt=k=>{
+      if(done)return;
+      if(k>=attempts.length){ttsTip("음성 엔진이 재생에 실패했어요. 기기 설정 > 텍스트 음성 변환에서 기본 엔진(Google/삼성)을 바꾸거나 언어 데이터를 내려받아 주세요.");return fin();}
+      const a=attempts[k];const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=r;if(a!=="default"){try{u.voice=a;}catch(e){}}
+      keepAlive.push(u);if(keepAlive.length>20)keepAlive.shift();
+      let t0=0,failed=false;
+      const w1=setTimeout(()=>{if(!t0&&!failed){failed=true;try{SS.cancel();SS.resume();}catch(e){}if(k+1<attempts.length)return tryAt(k+1);ttsTip("소리가 안 나면: 📱 무음 모드 해제 · 볼륨 확인 · 다른 앱 소리 종료 후 다시 눌러 주세요.");fin();}},3000);
+      u.onstart=()=>{t0=performance.now();clearTimeout(w1);};
+      u.onend=()=>{clearTimeout(w1);if(failed)return;if(t0)nativeDur[text]=(performance.now()-t0)*r;const nm=a==="default"?"default":a.name;if((S.okVoice||{})[lang]!==nm){S.okVoice=S.okVoice||{};S.okVoice[lang]=nm;save();}fin();};
+      u.onerror=e=>{clearTimeout(w1);if(failed)return;failed=true;const err=e&&e.error||"";
+        if(/interrupted|canceled/.test(err))return fin();
+        if(a!=="default"){S.badVoices=S.badVoices||{};S.badVoices[a.name]=1;save();}
+        setTimeout(()=>tryAt(k+1),60);};
+      try{SS.resume();SS.speak(u);}catch(e){failed=true;tryAt(k+1);}
+    };
+    if(performance.now()-lastCancel<150)setTimeout(()=>tryAt(0),150);else tryAt(0);
   });
 }
 function stopSpeak(){try{const SS=window.speechSynthesis;if(SS&&(SS.speaking||SS.pending)){SS.cancel();lastCancel=performance.now();}}catch(e){}playing=false;}
