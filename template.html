@@ -194,7 +194,8 @@ const CATS={
  T:{ko:"여행",ic:"✈️",g:"linear-gradient(135deg,#339af0,#1c7ed6)",s:"rgba(28,126,214,.6)"},
  B:{ko:"비즈니스",ic:"💼",g:"linear-gradient(135deg,#845ef7,#5f3dc4)",s:"rgba(95,61,196,.6)"},
  M:{ko:"드라마&영화",ic:"🎬",g:"linear-gradient(135deg,#f06595,#c2255c)",s:"rgba(194,37,92,.6)"},
- S:{ko:"노래 가사",ic:"🎵",g:"linear-gradient(135deg,#fcc419,#f76707)",s:"rgba(247,103,7,.6)"}
+ S:{ko:"노래 가사",ic:"🎵",g:"linear-gradient(135deg,#fcc419,#f76707)",s:"rgba(247,103,7,.6)"},
+ N:{ko:"내 표현 노트",ic:"📒",g:"linear-gradient(135deg,#15aabf,#0b7285)",s:"rgba(11,114,133,.6)"}
 };
 const LV={1:{ko:"입문",ic:"🌱",d:"짧은 문장 · 기본 표현"},2:{ko:"초급",ic:"🌿",d:"관용 표현 · 3~5문장 대화"},3:{ko:"중급",ic:"🌳",d:"상황 대처 · 긴 문장"},4:{ko:"고급",ic:"🏆",d:"긴 문장 · 설득·연설·뉘앙스"}};
 const MODES=["listen","dict","keys","test","speak"];
@@ -326,7 +327,7 @@ function Lang(){
   <div class="banner">${sceneSVG(l,160)}${l==="ja"?petals(6):""}<div class="in"><h2>${M.ko} <span style="font-weight:500;font-size:16px;opacity:.85">${M.name}</span></h2><div style="font-size:13px;opacity:.9">${M.goal}</div>
   <div class="stat"><span class="pill">📚 ${us.length}개 장면</span><span class="pill">📈 진도 ${langPct(l)}%</span><button class="pill" style="cursor:pointer;color:#fff" onclick="go({view:'quiz'})">🎯 종합 퀴즈</button></div></div></div>
   <div class="tip">${M.tip}</div>
-  <div class="cats">${["ALL","D","T","B","M","S"].filter(c=>cnt[c]).map(c=>{const C=CATS[c];return `<button class="cat ${R.cat===c?"on":""}" style="${C?`--cc:${C.g};--ccs:${C.s}`:""}" onclick="go({cat:'${c}',keepScroll:true})">${C?C.ic:"✨"} ${C?C.ko:"전체"} <span class="n">${cnt[c]}</span></button>`;}).join("")}</div>`;
+  <div class="cats">${["ALL","N","D","T","B","M","S"].filter(c=>cnt[c]).map(c=>{const C=CATS[c];return `<button class="cat ${R.cat===c?"on":""}" style="${C?`--cc:${C.g};--ccs:${C.s}`:""}" onclick="go({cat:'${c}',keepScroll:true})">${C?C.ic:"✨"} ${C?C.ko:"전체"} <span class="n">${cnt[c]}</span></button>`;}).join("")}</div>`;
   for(const lv of [1,2,3,4]){
     const list=us.map((u,i)=>({u,i})).filter(o=>o.u.lv===lv&&(R.cat==="ALL"||o.u.cat===R.cat));
     if(!list.length)continue;

@@ -1,8 +1,8 @@
 """src/*.txt 콘텐츠를 파싱해 template.html에 넣어 index.html을 만든다."""
-import json, re, sys, pathlib
+import json, re, sys, pathlib, hashlib
 
 ROOT = pathlib.Path(__file__).parent
-CAT_OK = set("DTBMS")
+CAT_OK = set("DTBMSN")
 
 def parse(lang):
     units = []
@@ -42,7 +42,9 @@ def parse(lang):
     # 수준 순으로 정렬(같은 수준 안에서는 작성 순서 유지)
     units.sort(key=lambda u: u["lv"])
     for i, u in enumerate(units):
-        u["id"] = f"{lang}{i+1:03d}"
+        u["id"] = lang + hashlib.md5(u["title"].encode()).hexdigest()[:8]  # 제목 기반 고정 ID (장면을 추가해도 진도 유지)
+    if len({u["id"] for u in units}) != len(units):
+        sys.exit(f"duplicate titles in {lang}")
     return units
 
 data = {lang: parse(lang) for lang in ("en", "zh", "ja")}
