@@ -365,8 +365,27 @@ function Home(){
     <div class="foot"><div class="ring" style="--p:${p}"><b>${p}%</b></div><div style="font-size:12.5px;line-height:1.35"><b>${DATA[l].length}개 장면</b><br><span style="opacity:.85">다음: ${esc(nx.title)}</span></div>
     <button class="cont" data-cl="${l}" data-cu="${nx.id}">이어서 ▶</button></div></div></div>`;
   }
+  h+=`<div class="card" id="vcheck"><div style="display:flex;align-items:center;gap:10px"><div style="font-size:28px">🔊</div><div style="flex:1"><b>음성 점검</b><div class="muted" style="font-size:13px">영어·중국어·일본어 음성이 나오는지 한 번에 확인해요</div></div><button class="btn sm" id="vbtn" onclick="voiceCheck()">점검 시작</button></div><div id="vres"></div></div>`;
   h+=`<div class="tip" style="border-left-color:#7950f2">🎧 음성은 기기 내장 원어민 음성을 사용해요. 🎤 발음 코칭은 크롬(안드로이드·PC)과 최신 사파리에서 동작하며, 처음 한 번 마이크 허용이 필요해요.</div>`;
   return h;
+}
+
+async function voiceCheck(){
+  const box=$("#vres"),btn=$("#vbtn");if(!box)return;btn.disabled=true;loadVoices();
+  const tests=[["en","en-US","Hello! This is a voice test."],["zh","zh-CN","你好！这是声音测试。"],["ja","ja-JP","こんにちは。音声テストです。"]];
+  box.innerHTML=tests.map(([l])=>`<div class="hist" id="vc_${l}"><span class="badge" style="background:#adb5bd">…</span><div style="flex:1"><b>${META[l].ko}</b><div class="muted" style="font-size:12px">대기 중</div></div></div>`).join("");
+  for(const [l,lang,txt] of tests){
+    const row=$("#vc_"+l);row.querySelector(".muted").textContent="재생 중… 소리가 들리나요?";
+    const before=performance.now();let started=false;
+    const v0=nativeDur[txt];delete nativeDur[txt];
+    await speak(txt,lang,1);
+    started=nativeDur[txt]!==undefined;if(!started&&v0)nativeDur[txt]=v0;
+    const ok=(S.okVoice||{})[lang];const cnt=voiceList(lang).length;
+    row.querySelector(".badge").style.background=started?"#12b886":"#f03e3e";row.querySelector(".badge").textContent=started?"성공":"실패";
+    row.querySelector(".muted").textContent=started?`사용한 음성: ${ok==="default"?"기기 기본 음성":ok||"기본"} · 설치된 ${META[l].ko} 음성 ${cnt}개`:`재생 실패 · 설치된 ${META[l].ko} 음성 ${cnt}개 — TTS 언어 데이터를 확인해 주세요`;
+    await new Promise(r=>setTimeout(r,300));
+  }
+  btn.disabled=false;btn.textContent="다시 점검";
 }
 
 /* ---------- 언어 화면 ---------- */
