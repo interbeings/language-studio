@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>나의 3개국어 회화 스튜디오</title>
+<style>
+:root{
+  --bg:#f6f4ef; --card:#fff; --ink:#1d1d1f; --sub:#6b6b70; --line:#e6e2da;
+  --en:#2f5bd3; --zh:#c8372d; --ja:#2a8c6a; --acc:var(--en);
+  --good:#1f9d55; --bad:#d64545; --r:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK SC","Hiragino Sans","PingFang SC",sans-serif;line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 96px}
+header.top{display:flex;align-items:center;gap:10px;margin:4px 0 16px}
+header.top h1{font-size:20px;margin:0;flex:1;letter-spacing:-.3px}
+.back{border:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:15px;cursor:pointer}
+.muted{color:var(--sub);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px}
+.lang-card{display:flex;gap:14px;align-items:center;cursor:pointer;transition:transform .1s}
+.lang-card:active{transform:scale(.98)}
+.flag{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;font-size:24px;font-weight:800;color:#fff;flex:none}
+.lang-card h2{margin:0;font-size:18px}
+.bar{height:6px;background:#eee;border-radius:9px;overflow:hidden;margin-top:8px}
+.bar>i{display:block;height:100%;background:var(--acc);border-radius:9px}
+.goal{font-size:13px;color:var(--sub);margin-top:2px}
+.unit{display:flex;align-items:center;gap:12px;cursor:pointer}
+.unit .num{width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--acc) 12%,#fff);color:var(--acc);display:grid;place-items:center;font-weight:800;flex:none}
+.unit h3{margin:0;font-size:16px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--acc) 10%,#fff);color:var(--acc);margin-top:2px}
+.stars{margin-left:auto;font-size:13px;color:#e0a100;white-space:nowrap}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;padding-bottom:2px}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--card);padding:9px 14px;border-radius:99px;font-size:14px;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.btn{border:0;background:var(--acc);color:#fff;padding:10px 16px;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer}
+.btn.ghost{background:var(--card);color:var(--acc);border:1px solid var(--acc)}
+.btn.sm{padding:6px 10px;font-size:13px;border-radius:10px}
+.btn:disabled{opacity:.4}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;padding:6px 10px;font-size:13px;cursor:pointer}
+.seg button.on{background:var(--acc);color:#fff}
+.line{display:flex;gap:10px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.line:last-child{border-bottom:0}
+.who{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:#eee}
+.who.b{background:color-mix(in srgb,var(--acc) 16%,#fff);color:var(--acc)}
+.txt{flex:1;min-width:0}
+.t{font-size:17px;font-weight:500}
+.rd{font-size:13px;color:var(--acc);margin-top:1px}
+.ko{font-size:14px;color:var(--sub);margin-top:2px}
+.blur .t,.blur .rd{filter:blur(6px);user-select:none}
+.line.playing{background:color-mix(in srgb,var(--acc) 7%,#fff);border-radius:10px}
+.play{flex:none;border:0;background:none;font-size:20px;cursor:pointer;padding:0 4px;color:var(--acc)}
+.key{padding:14px 0;border-bottom:1px solid var(--line)}
+.key:last-child{border-bottom:0}
+.key .e{font-size:18px;font-weight:700}
+.key .m{font-size:15px;margin-top:2px}
+.key .n{font-size:13px;color:var(--sub);margin-top:4px;background:#faf8f3;padding:8px 10px;border-radius:10px}
+.fav{border:0;background:none;font-size:20px;cursor:pointer;float:right}
+.flash{min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;cursor:pointer;user-select:none}
+.flash .e{font-size:26px;font-weight:800}
+.flash .hint{font-size:13px;color:var(--sub);margin-top:14px}
+input.in,textarea.in{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:16px;font-family:inherit;background:#fff}
+.res{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:14px}
+.res.ok{background:#e9f7ef;color:#16663a}
+.res.no{background:#fdecec;color:#8f2626}
+.w-ok{color:var(--good);font-weight:600}
+.w-no{color:var(--bad);font-weight:600;text-decoration:underline}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;padding:12px 14px;border-radius:12px;margin-top:8px;font-size:15px;cursor:pointer}
+.opt.ok{border-color:var(--good);background:#e9f7ef}
+.opt.no{border-color:var(--bad);background:#fdecec}
+.mic{width:72px;height:72px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:28px;cursor:pointer;display:block;margin:14px auto 6px}
+.mic.rec{animation:pulse 1s infinite;background:var(--bad)}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(214,69,69,.15)}}
+.score{font-size:32px;font-weight:800;text-align:center}
+.tip{font-size:13px;background:#fff8e6;border:1px solid #f1e2b5;border-radius:12px;padding:10px 12px;margin-bottom:12px;color:#6b5512}
+.row{display:flex;gap:8px;align-items:center}
+.grow{flex:1}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d1d1f;color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+.homebtns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.homebtns .btn{width:100%}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   콘텐츠 데이터
+   - 대사는 드라마 '분위기'를 살린 오리지널 장면입니다.
+   - s: 화자, t: 원문, rd: 발음(병음/히라가나), ko: 해석
+   - keys: e 표현, rd 발음, m 뜻, n 사용 팁
+   ========================================================= */
+const DATA = {
+en:{
+  name:"English", ko:"영어", mark:"EN", color:"#2f5bd3", tts:"en-US", recog:"en-US",
+  goal:"미드 장면 · 구동사 · 은유 표현 · 리스닝 집중",
+  tip:"리스닝 약점 보완: ① 자막 가리고 듣기 → ② 받아쓰기 → ③ 자막 보고 확인 → ④ 따라 말하기 순서를 추천해요. 속도는 0.8배로 시작해 1.0배로 올리세요.",
+  units:[
+  {id:"cafe",title:"카페에서 근황 토크",tag:"Friends 스타일 · 일상",
+   lines:[
+    ["A","Hey! I can't believe I ran into you here.","여기서 널 우연히 만나다니!"],
+    ["B","I know! It's been forever. We need to catch up.","그러니까! 진짜 오랜만이다. 밀린 얘기 좀 하자."],
+    ["A","So what have you been up to?","그래서 요즘 뭐 하고 지냈어?"],
+    ["B","Honestly? I'm still trying to figure out my life.","솔직히? 아직 내 인생 정리 중이야."],
+    ["A","Join the club. Wanna grab a coffee and hang out for a bit?","나도 마찬가지야. 커피 한잔하면서 좀 놀다 갈래?"],
+    ["B","I'd love to, but I have to bail at three.","좋지, 근데 3시엔 빠져야 해."]],
+   keys:[
+    ["run into","우연히 마주치다","bump into도 같은 뜻. 연음: 러닌투"],
+    ["catch up","밀린 근황을 나누다 / 따라잡다","Let's catch up soon! = 조만간 얼굴 보자"],
+    ["What have you been up to?","요즘 어떻게 지냈어?","실제 발음: 와래뷰빈업투 — 리스닝 단골"],
+    ["figure out","알아내다, 해결하다","I can't figure it out. = 도저히 모르겠어"],
+    ["Join the club.","나도 같은 처지야 (은유)","'같은 클럽 회원'이라는 농담식 공감"],
+    ["bail","(약속에서) 빠지다, 도망가다","원래 '보석금'/'물 퍼내다' → 구어로 '빠지다'"],
+    ["hang out","어울려 놀다","hang out with friends"]]},
+  {id:"suits",title:"로펌 회의실의 협상 전략",tag:"Suits 스타일 · 비즈니스",
+   lines:[
+    ["A","The client wants an answer by Friday. Can you handle it?","고객이 금요일까지 답을 원해. 처리할 수 있겠어?"],
+    ["B","I'm on it. But they're playing hardball on the price.","바로 할게요. 근데 가격에서 강하게 나오고 있어요."],
+    ["A","Then we don't back down. We call the shots here.","그럼 물러서지 마. 여기선 우리가 결정권자야."],
+    ["B","Got it. I'll go over the numbers again tonight.","알겠습니다. 오늘 밤 숫자 다시 검토할게요."],
+    ["A","Don't cut corners. If this falls through, it's on us.","대충 하지 마. 이거 무산되면 우리 책임이야."],
+    ["B","Understood. The ball's in their court now.","알겠습니다. 이제 공은 저쪽으로 넘어갔어요."]],
+   keys:[
+    ["I'm on it.","지금 바로 할게요 / 맡겠습니다","업무 지시에 가장 자연스러운 대답"],
+    ["play hardball","강경하게 나오다 (은유)","야구의 '딱딱한 공' → 봐주지 않는 협상"],
+    ["back down","물러서다, 주장을 굽히다","We won't back down."],
+    ["call the shots","결정권을 쥐다 (은유)","당구에서 칠 공을 지정하는 사람 → 지휘자"],
+    ["go over","검토하다, 훑어보다","Let's go over the contract."],
+    ["cut corners","대충 하다, 절차를 생략하다","모퉁이를 가로질러 지름길 → 편법"],
+    ["fall through","(계획·거래가) 무산되다","The deal fell through."],
+    ["The ball is in your court.","이제 당신이 결정할 차례 (은유)","테니스에서 공이 상대 코트에 있다"]]},
+  {id:"breakup",title:"이별 후 친구의 위로",tag:"로맨스 드라마 · 감정 표현",
+   lines:[
+    ["A","You look terrible. What happened?","얼굴이 말이 아니네. 무슨 일이야?"],
+    ["B","Mark and I broke up. He said he needed space.","마크랑 헤어졌어. 혼자 있을 시간이 필요하대."],
+    ["A","Oh, honey. You'll get over him. Trust me.","아이고. 금방 잊을 거야. 내 말 믿어."],
+    ["B","I keep replaying everything in my head. Did I mess it up?","머릿속에서 계속 되감기 해. 내가 망친 걸까?"],
+    ["A","Stop beating yourself up. It takes two.","자책 그만해. 둘 다 책임이 있는 거야."],
+    ["B","You're right. I just need to move on.","맞아. 이제 털고 일어나야지."]],
+   keys:[
+    ["break up (with)","헤어지다","We broke up last month."],
+    ["need space","혼자만의 시간이 필요하다","'공간'이 필요 = 거리두기"],
+    ["get over","극복하다, 잊다","get over a cold(감기 낫다)에도 씀"],
+    ["mess up","망치다","I messed up. = 내가 망쳤어"],
+    ["beat yourself up","자책하다 (은유)","스스로를 때린다 → 지나치게 자책"],
+    ["It takes two (to tango).","양쪽 다 책임이 있다","탱고는 혼자 못 춘다는 비유"],
+    ["move on","(과거를) 털고 나아가다","It's time to move on."]]},
+  {id:"pitch",title:"스타트업 투자 피칭",tag:"Silicon Valley 스타일 · 비즈니스",
+   lines:[
+    ["A","Thanks for squeezing us in. Let me cut to the chase.","시간 내주셔서 감사합니다. 본론부터 말씀드릴게요."],
+    ["B","Please. We've heard a lot of pitches this week.","그러세요. 이번 주에 피칭을 많이 들었거든요."],
+    ["A","We're burning through cash, but our users doubled last quarter.","현금 소진이 빠르지만 지난 분기 사용자가 두 배가 됐습니다."],
+    ["B","Impressive. What's your plan if growth levels off?","인상적이네요. 성장이 정체되면 계획이 뭐죠?"],
+    ["A","We'd pivot to enterprise. That's the low-hanging fruit.","기업 고객으로 전환할 겁니다. 그게 가장 쉬운 기회죠."],
+    ["B","Okay. Let's touch base next week and circle back on the terms.","좋아요. 다음 주에 연락해서 조건 다시 얘기하죠."]],
+   keys:[
+    ["squeeze (someone) in","바쁜 일정에 끼워 넣다","Can you squeeze me in at 3?"],
+    ["cut to the chase","본론으로 들어가다 (은유)","옛 영화에서 지루한 장면 건너뛰고 추격신으로"],
+    ["burn through (cash)","(돈을) 빠르게 써 버리다","burn rate = 현금 소진율"],
+    ["level off","(상승 후) 정체되다, 평탄해지다","Sales leveled off in Q3."],
+    ["pivot","사업 방향을 전환하다","농구의 피벗 동작에서 유래"],
+    ["low-hanging fruit","손쉬운 성과 (은유)","낮게 달린 과일 = 쉽게 딸 수 있는 것"],
+    ["touch base","간단히 연락하다 (은유)","야구에서 베이스를 찍고 가는 것"],
+    ["circle back","나중에 다시 논의하다","Let's circle back on this tomorrow."]]},
+  {id:"family",title:"가족 저녁 식탁의 신경전",tag:"Modern Family 스타일 · 일상",
+   lines:[
+    ["A","Can we please not bring up work at dinner?","저녁 먹을 때 일 얘기 좀 꺼내지 말자."],
+    ["B","Fine. But someone has to address the elephant in the room.","알았어. 근데 누군가는 모두 모른 척하는 문제를 꺼내야지."],
+    ["A","Which is?","그게 뭔데?"],
+    ["B","Dad's been walking on eggshells around Mom all week.","아빠가 일주일 내내 엄마 눈치만 보고 있잖아."],
+    ["C","I can't put up with this anymore. Can we just let it go?","더는 못 참겠다. 그냥 넘어가면 안 될까?"],
+    ["B","Okay, okay. Pass the salad and let's call it a truce.","알았어, 알았어. 샐러드 좀 주고 휴전하자."]],
+   keys:[
+    ["bring up","(화제를) 꺼내다","Don't bring that up again."],
+    ["the elephant in the room","다들 알지만 말 안 하는 문제 (은유)","방 안의 코끼리 — 너무 커서 모를 수 없는데 무시"],
+    ["walk on eggshells","눈치를 보다, 조심조심하다 (은유)","달걀 껍데기 위를 걷듯"],
+    ["put up with","참다, 견디다","= tolerate"],
+    ["let it go","그냥 넘어가다, 잊어버리다","집착을 놓아버리다"],
+    ["call it a truce","휴전하다, 싸움을 그만두다","call it a day(그만하다)와 같은 구조"],
+    ["address","(문제를) 다루다, 해결하다","address the issue — 비즈니스 필수"]]},
+  {id:"office",title:"마감 전날 밤의 사무실",tag:"The Office 스타일 · 직장",
+   lines:[
+    ["A","Who dropped the ball on the report?","보고서 누가 펑크 낸 거야?"],
+    ["B","Don't look at me. I'm not throwing anyone under the bus.","날 보지 마. 난 누구한테 덮어씌우진 않을 거야."],
+    ["A","Fine. Looks like we're pulling an all-nighter.","알았어. 밤새야 할 것 같네."],
+    ["B","I'll cover for you at the morning meeting if you need some sleep.","잠 좀 자야 하면 아침 회의는 내가 대신 커버해 줄게."],
+    ["A","You're a lifesaver. Hang in there, we're almost done.","넌 구세주야. 조금만 버텨, 거의 다 했어."],
+    ["B","Let's just wrap this up and call it a day.","이것만 마무리하고 오늘은 끝내자."]],
+   keys:[
+    ["drop the ball","실수로 일을 망치다 (은유)","공을 떨어뜨림 = 맡은 일 놓침"],
+    ["throw (someone) under the bus","남에게 책임을 떠넘기다 (은유)","버스 밑으로 밀어 넣다"],
+    ["pull an all-nighter","밤을 새우다","시험·마감 전날 단골 표현"],
+    ["cover for","대신 일을 맡아 주다 / 감싸 주다","Can you cover for me?"],
+    ["lifesaver","구세주, 큰 도움","You're a lifesaver! = 덕분에 살았어"],
+    ["hang in there","조금만 버텨","격려할 때 자주 씀"],
+    ["wrap up","마무리하다","Let's wrap up the meeting."],
+    ["call it a day","오늘은 그만하다","하루라고 부르자 = 끝내자"]]},
+  {id:"network",title:"MBA 네트워킹 파티",tag:"네트워킹 · 스몰토크",
+   lines:[
+    ["A","Mind if I join you? I'm terrible at breaking the ice.","합류해도 될까요? 제가 어색함 깨는 걸 잘 못해서요."],
+    ["B","Not at all. So, what brings you here?","물론이죠. 그래서, 여긴 어떻게 오셨어요?"],
+    ["A","A friend dragged me along. I'm in consulting, mostly fintech.","친구가 끌고 왔어요. 컨설팅 하는데 주로 핀테크예요."],
+    ["B","Small world! I used to work with a fintech startup in Seoul.","세상 좁네요! 저도 서울 핀테크 스타트업이랑 일했었어요."],
+    ["A","No way. We should definitely keep in touch.","말도 안 돼. 꼭 계속 연락하고 지내요."],
+    ["B","Absolutely. I'd grab a drink now, but can I take a rain check?","물론이죠. 지금 한잔하고 싶은데, 다음으로 미뤄도 될까요?"]],
+   keys:[
+    ["Mind if I join you?","합류해도 될까요?","대답은 Not at all(괜찮아요) — 반대로 들리니 주의!"],
+    ["break the ice","어색함을 깨다 (은유)","얼음을 깨서 배가 지나가게 하다"],
+    ["What brings you here?","여긴 어쩐 일로 오셨어요?","Why are you here?보다 훨씬 공손"],
+    ["drag (someone) along","억지로 데려가다","He dragged me along to the party."],
+    ["Small world!","세상 참 좁네요!","공통 지인·경험 발견 시"],
+    ["keep in touch","계속 연락하다","Let's keep in touch."],
+    ["take a rain check","다음 기회로 미루다 (은유)","우천 취소 경기 교환권에서 유래"]]}
+  ]},
+zh:{
+  name:"中文", ko:"중국어", mark:"中", color:"#c8372d", tts:"zh-CN", recog:"zh-CN",
+  goal:"일상 회화 + 비즈니스 + 중드 표현",
+  tip:"HSK 4급 → 비즈니스: 직장 용어(对接·落实·汇报)와 饭局 표현이 핵심이에요. 병음을 가리고 듣기 → 따라 말하기로 성조까지 잡아 보세요.",
+  units:[
+  {id:"morning",title:"아침 출근길 수다",tag:"일상 회화",
+   lines:[
+    ["A","早啊！吃早饭了吗？","zǎo a! chī zǎofàn le ma?","좋은 아침! 아침 먹었어?"],
+    ["B","还没呢，今天差点儿迟到。","hái méi ne, jīntiān chàdiǎnr chídào.","아직. 오늘 하마터면 지각할 뻔했어."],
+    ["A","又熬夜了吧？","yòu áoyè le ba?","또 밤샜지?"],
+    ["B","别提了，昨天追剧追到两点。","bié tí le, zuótiān zhuījù zhuī dào liǎng diǎn.","말도 마. 어제 드라마 정주행하다 2시까지 봤어."],
+    ["A","哈哈，那我请你喝杯咖啡吧。","hāhā, nà wǒ qǐng nǐ hē bēi kāfēi ba.","하하, 그럼 내가 커피 한 잔 살게."],
+    ["B","太够意思了！","tài gòu yìsi le!","역시 의리 있다!"]],
+   keys:[
+    ["差点儿","chàdiǎnr","하마터면 ~할 뻔하다","差点儿忘了 = 하마터면 잊을 뻔"],
+    ["熬夜","áoyè","밤새다","熬 = 오래 끓이다/버티다"],
+    ["别提了","bié tí le","말도 마","안 좋은 일 얘기할 때 첫마디"],
+    ["追剧","zhuījù","드라마 정주행하다","追 = 쫓다 → 따라가며 보다"],
+    ["我请你","wǒ qǐng nǐ","내가 살게","请客 = 한턱내다"],
+    ["够意思","gòu yìsi","의리 있다, 고맙다","친구가 챙겨줄 때"]]},
+  {id:"meeting",title:"팀 회의 보고",tag:"직장 드라마 스타일 · 비즈니스",
+   lines:[
+    ["A","大家都到齐了吧？我们开始吧。","dàjiā dōu dàoqí le ba? wǒmen kāishǐ ba.","다들 모였죠? 시작합시다."],
+    ["B","王总，上周的方案我已经跟客户对接过了。","Wáng zǒng, shàngzhōu de fāng'àn wǒ yǐjīng gēn kèhù duìjiē guò le.","왕 대표님, 지난주 방안은 고객과 이미 협의했습니다."],
+    ["A","客户那边什么反馈？","kèhù nàbiān shénme fǎnkuì?","고객 쪽 피드백은요?"],
+    ["B","他们原则上同意，但预算还需要再落实一下。","tāmen yuánzé shang tóngyì, dàn yùsuàn hái xūyào zài luòshí yíxià.","원칙적으로 동의했지만 예산은 좀 더 확정해야 합니다."],
+    ["A","好，这件事你全权负责，有问题随时跟我汇报。","hǎo, zhè jiàn shì nǐ quánquán fùzé, yǒu wèntí suíshí gēn wǒ huìbào.","좋아요, 이 건은 전권을 줄 테니 문제 있으면 수시로 보고하세요."],
+    ["B","明白，我尽快推进，周五前给您答复。","míngbai, wǒ jǐnkuài tuījìn, zhōuwǔ qián gěi nín dáfù.","알겠습니다. 빨리 진행해서 금요일 전에 답변드리겠습니다."]],
+   keys:[
+    ["到齐","dàoqí","(전원) 다 모이다","人都到齐了吗？"],
+    ["~总","zǒng","~대표님/사장님 (호칭)","王总, 李总 — 직급 호칭 필수"],
+    ["对接","duìjiē","(담당자끼리) 연결·협의하다","직장 핵심 단어. 跟客户对接"],
+    ["反馈","fǎnkuì","피드백","给我反馈一下"],
+    ["原则上","yuánzé shang","원칙적으로","완곡한 동의 표현"],
+    ["落实","luòshí","확정하다, 실행에 옮기다","落实到位 = 제대로 실행하다"],
+    ["全权负责","quánquán fùzé","전적으로 책임지다","위임할 때"],
+    ["汇报","huìbào","(윗사람에게) 보고하다","向领导汇报工作"],
+    ["推进","tuījìn","추진하다","推进项目"]]},
+  {id:"dinner",title:"비즈니스 식사 자리(饭局)",tag:"饭局 · 비즈니스",
+   lines:[
+    ["A","李总，我敬您一杯，感谢这次的合作！","Lǐ zǒng, wǒ jìng nín yì bēi, gǎnxiè zhè cì de hézuò!","리 대표님, 한 잔 올리겠습니다. 이번 협력 감사합니다!"],
+    ["B","客气客气，以后还要多多关照。","kèqi kèqi, yǐhòu hái yào duōduō guānzhào.","별말씀을요. 앞으로도 잘 부탁드립니다."],
+    ["A","我干了，您随意。","wǒ gān le, nín suíyì.","저는 원샷하겠습니다. 편하게 드세요."],
+    ["B","那不行，你这么给面子，我也得干了！","nà bù xíng, nǐ zhème gěi miànzi, wǒ yě děi gān le!","그럴 순 없죠. 이렇게 체면 세워 주시는데 저도 원샷해야죠!"],
+    ["A","来，祝我们合作愉快！","lái, zhù wǒmen hézuò yúkuài!","자, 우리의 협력이 순조롭기를!"],
+    ["B","合作愉快！下次我做东。","hézuò yúkuài! xià cì wǒ zuò dōng.","순조로운 협력을! 다음엔 제가 대접하겠습니다."]],
+   keys:[
+    ["敬您一杯","jìng nín yì bēi","한 잔 올리겠습니다","건배 제의의 정석"],
+    ["客气","kèqi","별말씀을요 / 사양하다","别客气 = 사양 마세요"],
+    ["多多关照","duōduō guānzhào","잘 부탁드립니다","첫 만남·마무리 인사"],
+    ["我干了，您随意","wǒ gān le, nín suíyì","저는 다 마실 테니 편하게 드세요","饭局 최고 매너 표현"],
+    ["给面子","gěi miànzi","체면을 세워 주다","不给面子 = 체면 안 세워줌"],
+    ["合作愉快","hézuò yúkuài","즐거운 협력 되길","계약·건배 시 단골"],
+    ["做东","zuò dōng","(식사를) 대접하다, 한턱내다","주인 자리(东)에 앉다"]]},
+  {id:"nego",title:"가격 협상 테이블",tag:"협상 · 비즈니스",
+   lines:[
+    ["A","这个价格我们实在接受不了。","zhège jiàgé wǒmen shízài jiēshòu bùliǎo.","이 가격은 정말 받아들이기 어렵습니다."],
+    ["B","我们已经让步很多了，这是我们的底线。","wǒmen yǐjīng ràngbù hěn duō le, zhè shì wǒmen de dǐxiàn.","이미 많이 양보했습니다. 이게 저희 마지노선입니다."],
+    ["A","如果我们把订单量提高一倍呢？","rúguǒ wǒmen bǎ dìngdān liàng tígāo yí bèi ne?","만약 주문량을 두 배로 늘리면요?"],
+    ["B","那可以商量。我回去跟领导请示一下。","nà kěyǐ shāngliang. wǒ huíqù gēn lǐngdǎo qǐngshì yíxià.","그럼 논의해 볼 수 있죠. 돌아가서 윗분께 여쭤보겠습니다."],
+    ["A","好，我们都希望实现双赢。","hǎo, wǒmen dōu xīwàng shíxiàn shuāngyíng.","좋습니다. 우리 모두 윈윈을 원하니까요."],
+    ["B","没错，那这事儿就先这么定了。","méicuò, nà zhè shìr jiù xiān zhème dìng le.","맞습니다. 그럼 일단 이렇게 정하죠."]],
+   keys:[
+    ["接受不了","jiēshòu bùliǎo","받아들일 수 없다","가능보어 부정형"],
+    ["让步","ràngbù","양보하다","做出让步"],
+    ["底线","dǐxiàn","마지노선, 최저선","这是我的底线"],
+    ["提高一倍","tígāo yí bèi","두 배로 늘리다","倍 = 배"],
+    ["可以商量","kěyǐ shāngliang","논의해 볼 수 있다","협상 여지를 열 때"],
+    ["请示","qǐngshì","(상사에게) 지시를 구하다","즉답 피할 때 유용"],
+    ["双赢","shuāngyíng","윈윈","实现双赢"],
+    ["就这么定了","jiù zhème dìng le","이렇게 정합시다","결론 낼 때"]]},
+  {id:"vent",title:"친구와 회사 뒷담화",tag:"도시 드라마 · 유행어",
+   lines:[
+    ["A","我们老板又让周末加班，太离谱了！","wǒmen lǎobǎn yòu ràng zhōumò jiābān, tài lípǔ le!","우리 사장 또 주말 출근하래. 진짜 어이없어!"],
+    ["B","现在哪个公司不内卷啊。","xiànzài nǎge gōngsī bú nèijuǎn a.","요즘 경쟁 안 빡센 회사가 어디 있어."],
+    ["A","我真想辞职躺平。","wǒ zhēn xiǎng cízhí tǎngpíng.","진짜 그만두고 다 내려놓고 싶다."],
+    ["B","先别冲动，找个靠谱的下家再说。","xiān bié chōngdòng, zhǎo ge kàopǔ de xiàjiā zài shuō.","충동적으로 굴지 말고 괜찮은 다음 직장 찾고 나서 얘기해."],
+    ["A","你说得对，我就是想吐槽一下。","nǐ shuō de duì, wǒ jiù shì xiǎng tǔcáo yíxià.","네 말이 맞아. 그냥 하소연 좀 하고 싶었어."],
+    ["B","走，吃火锅去，我请客！","zǒu, chī huǒguō qù, wǒ qǐngkè!","가자, 훠궈 먹으러. 내가 쏠게!"]],
+   keys:[
+    ["离谱","lípǔ","어이없다, 터무니없다","太离谱了! 드라마 단골"],
+    ["内卷","nèijuǎn","과잉 경쟁","신조어. 한국의 '무한경쟁'"],
+    ["躺平","tǎngpíng","다 내려놓다, 포기하고 눕다","신조어"],
+    ["别冲动","bié chōngdòng","충동적으로 굴지 마","드라마에서 말릴 때"],
+    ["靠谱","kàopǔ","믿을 만하다","不靠谱 = 못 미덥다"],
+    ["下家","xiàjiā","다음 직장/거래처","找下家 = 이직처 찾다"],
+    ["吐槽","tǔcáo","불평하다, 디스하다","吐槽一下"],
+    ["~再说","zài shuō","~한 다음에 얘기하자","미룰 때 만능 패턴"]]},
+  {id:"love",title:"질투하는 연인",tag:"로맨스 중드 · 감정",
+   lines:[
+    ["A","你今天怎么一直不理我？","nǐ jīntiān zěnme yìzhí bù lǐ wǒ?","너 오늘 왜 계속 나 모른 척해?"],
+    ["B","没什么。就是看到你跟她聊得挺开心的。","méi shénme. jiùshì kàndào nǐ gēn tā liáo de tǐng kāixīn de.","별거 아니야. 그냥 네가 그 여자랑 즐겁게 얘기하는 거 봤어."],
+    ["A","你是不是吃醋了？","nǐ shì bu shì chīcù le?","너 혹시 질투해?"],
+    ["B","谁吃醋了？你想多了。","shéi chīcù le? nǐ xiǎng duō le.","누가 질투를 해? 너 생각이 너무 많다."],
+    ["A","傻瓜，我心里只有你一个。","shǎguā, wǒ xīnli zhǐ yǒu nǐ yí ge.","바보야, 내 마음엔 너 하나뿐이야."],
+    ["B","哼，这还差不多。","hng, zhè hái chàbuduō.","흥, 그럼 됐어."]],
+   keys:[
+    ["不理","bù lǐ","무시하다, 상대 안 하다","别不理我"],
+    ["吃醋","chīcù","질투하다","식초를 먹다 — 중드 최다 등장"],
+    ["你想多了","nǐ xiǎng duō le","생각이 지나치다, 오버다","일상에서도 매우 자주"],
+    ["傻瓜","shǎguā","바보 (애칭)","연인 사이 애정 표현"],
+    ["心里只有你","xīnli zhǐ yǒu nǐ","마음엔 너뿐이야","로맨스 클리셰"],
+    ["这还差不多","zhè hái chàbuduō","그럼 됐어, 그 정도면 봐줄게","만족 표시"]]},
+  {id:"phone",title:"거래처 업무 전화",tag:"전화 · 비즈니스",
+   lines:[
+    ["A","喂，您好，请问是张经理吗？","wéi, nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?","여보세요, 안녕하세요. 장 매니저님이신가요?"],
+    ["B","我是。请问您是哪位？","wǒ shì. qǐngwèn nín shì nǎ wèi?","네, 접니다. 누구신가요?"],
+    ["A","我是韩国ABC公司的小金，关于上次发货的事想跟您确认一下。","wǒ shì Hánguó ABC gōngsī de Xiǎo Jīn, guānyú shàng cì fāhuò de shì xiǎng gēn nín quèrèn yíxià.","한국 ABC사의 김입니다. 지난번 출하 건으로 확인드릴 게 있어서요."],
+    ["B","不好意思，我现在在开会，方便的话我一会儿给您回电话。","bù hǎoyìsi, wǒ xiànzài zài kāihuì, fāngbiàn de huà wǒ yíhuìr gěi nín huí diànhuà.","죄송한데 지금 회의 중이라, 괜찮으시면 잠시 후 다시 전화드릴게요."],
+    ["A","没问题，麻烦您了。","méi wèntí, máfan nín le.","괜찮습니다. 번거롭게 해드려 죄송해요."],
+    ["B","不麻烦，回头聊。","bù máfan, huítóu liáo.","별말씀을요. 이따 얘기해요."]],
+   keys:[
+    ["您是哪位？","nín shì nǎ wèi?","누구세요? (공손)","谁 대신 哪位"],
+    ["关于~","guānyú","~에 관해","关于这件事"],
+    ["确认一下","quèrèn yíxià","확인해 보다","一下로 부드럽게"],
+    ["方便的话","fāngbiàn de huà","괜찮으시면","정중한 부탁의 앞머리"],
+    ["回电话","huí diànhuà","다시 전화하다","给您回电话"],
+    ["麻烦您了","máfan nín le","수고 끼쳐 죄송합니다","감사 겸 사과 만능"],
+    ["回头聊","huítóu liáo","이따/나중에 얘기해","回头见 = 이따 봐"]]}
+  ]},
+ja:{
+  name:"日本語", ko:"일본어", mark:"日", color:"#2a8c6a", tts:"ja-JP", recog:"ja-JP",
+  goal:"여행 회화 · 기초 회복",
+  tip:"20년 만의 복습이라면 '통째로 외우는 문장'이 최고예요. 각 장면의 6문장만 입에 붙어도 여행이 훨씬 편해집니다. 히라가나 읽기를 켜 두고 시작하세요.",
+  units:[
+  {id:"airport",title:"공항 입국 심사",tag:"여행 · 공항",
+   lines:[
+    ["係","パスポートを見せてください。","ぱすぽーとを みせてください。","여권을 보여 주세요."],
+    ["私","はい、どうぞ。","はい、どうぞ。","네, 여기 있습니다."],
+    ["係","旅行の目的は何ですか。","りょこうの もくてきは なんですか。","여행 목적이 무엇입니까?"],
+    ["私","観光です。五日間滞在します。","かんこうです。いつかかん たいざいします。","관광입니다. 5일간 머뭅니다."],
+    ["係","どちらに泊まりますか。","どちらに とまりますか。","어디에 묵으십니까?"],
+    ["私","新宿のホテルに泊まります。","しんじゅくの ほてるに とまります。","신주쿠 호텔에 묵습니다."]],
+   keys:[
+    ["見せてください","みせてください","보여 주세요","〜てください = ~해 주세요"],
+    ["どうぞ","どうぞ","여기요 / 드세요 / 먼저 하세요","건넬 때 만능"],
+    ["目的","もくてき","목적","観光(관광)/仕事(しごと, 업무)"],
+    ["観光です","かんこうです","관광입니다","입국 심사 필수 답변"],
+    ["五日間","いつかかん","5일간","三日間(みっかかん) 3일, 一週間(いっしゅうかん) 1주"],
+    ["泊まります","とまります","묵습니다","〜に泊まります"]]},
+  {id:"hotel",title:"호텔 체크인",tag:"여행 · 숙소",
+   lines:[
+    ["私","チェックインをお願いします。予約した金です。","ちぇっくいんを おねがいします。よやくした きむです。","체크인 부탁합니다. 예약한 김입니다."],
+    ["係","金様ですね。お待ちしておりました。","きむさまですね。おまちして おりました。","김 님이시군요. 기다리고 있었습니다."],
+    ["私","荷物を預かってもらえますか。","にもつを あずかって もらえますか。","짐을 맡아 주실 수 있나요?"],
+    ["係","はい、かしこまりました。","はい、かしこまりました。","네, 알겠습니다."],
+    ["私","朝ごはんは何時からですか。","あさごはんは なんじからですか。","아침 식사는 몇 시부터예요?"],
+    ["係","七時から十時までです。","しちじから じゅうじまでです。","7시부터 10시까지입니다."]],
+   keys:[
+    ["〜をお願いします","おねがいします","~부탁합니다","여행 최강 만능 표현"],
+    ["予約した〜です","よやくした〜です","예약한 ~입니다","이름만 바꿔 쓰기"],
+    ["預かってもらえますか","あずかって もらえますか","맡아 주실 수 있나요?","체크인 전·후 짐 보관"],
+    ["かしこまりました","かしこまりました","알겠습니다 (정중)","점원이 자주 씀 — 듣기용"],
+    ["何時から","なんじから","몇 시부터","何時まで = 몇 시까지"],
+    ["〜から〜まで","から/まで","~부터 ~까지","시간·장소 모두 OK"]]},
+  {id:"train",title:"전철 타고 길 묻기",tag:"여행 · 교통",
+   lines:[
+    ["私","すみません、浅草へ行きたいんですが。","すみません、あさくさへ いきたいんですが。","실례합니다, 아사쿠사에 가고 싶은데요."],
+    ["駅員","銀座線に乗ってください。","ぎんざせんに のってください。","긴자선을 타세요."],
+    ["私","乗り換えはありますか。","のりかえは ありますか。","환승이 있나요?"],
+    ["駅員","いいえ、乗り換えなしで行けますよ。","いいえ、のりかえなしで いけますよ。","아니요, 환승 없이 갈 수 있어요."],
+    ["私","ここから何分ぐらいかかりますか。","ここから なんぷんぐらい かかりますか。","여기서 몇 분 정도 걸려요?"],
+    ["駅員","二十分ぐらいです。","にじゅっぷんぐらいです。","20분 정도요."]],
+   keys:[
+    ["すみません","すみません","실례합니다 / 죄송합니다","말 걸 때 첫마디"],
+    ["〜へ行きたいんですが","いきたいんですが","~에 가고 싶은데요","길 묻기 핵심 패턴"],
+    ["乗ってください","のってください","타세요","〜に乗る = ~을 타다"],
+    ["乗り換え","のりかえ","환승","乗り換えはどこですか"],
+    ["〜なしで","なしで","~없이","予約なしで = 예약 없이"],
+    ["何分ぐらいかかりますか","なんぷんぐらい かかりますか","몇 분 정도 걸려요?","ぐらい = 정도"]]},
+  {id:"izakaya",title:"이자카야에서 주문",tag:"여행 · 식당",
+   lines:[
+    ["店員","いらっしゃいませ。何名様ですか。","いらっしゃいませ。なんめいさまですか。","어서 오세요. 몇 분이세요?"],
+    ["私","二人です。","ふたりです。","두 명이요."],
+    ["店員","ご注文はお決まりですか。","ごちゅうもんは おきまりですか。","주문 정하셨나요?"],
+    ["私","とりあえず生ビール二つと、これをください。","とりあえず なまびーる ふたつと、これを ください。","일단 생맥주 두 잔이랑 이거 주세요."],
+    ["私","おすすめは何ですか。","おすすめは なんですか。","추천 메뉴는 뭐예요?"],
+    ["店員","今日は焼き鳥がおすすめです。","きょうは やきとりが おすすめです。","오늘은 야키토리를 추천합니다."],
+    ["私","お会計お願いします。カードで払えますか。","おかいけい おねがいします。かーどで はらえますか。","계산 부탁해요. 카드로 낼 수 있나요?"]],
+   keys:[
+    ["何名様ですか","なんめいさまですか","몇 분이세요?","답: 一人(ひとり)/二人(ふたり)/三人(さんにん)"],
+    ["とりあえず","とりあえず","일단, 우선","'とりあえずビール'는 일본 회식 국룰"],
+    ["〜をください","ください","~주세요","これを = 이거 (메뉴판 가리키며)"],
+    ["おすすめ","おすすめ","추천","おすすめは何ですか"],
+    ["お会計","おかいけい","계산","손으로 X자 표시해도 통함"],
+    ["〜で払えますか","はらえますか","~로 낼 수 있나요?","カード/現金(げんきん)"]]},
+  {id:"shop",title:"쇼핑과 면세",tag:"여행 · 쇼핑",
+   lines:[
+    ["私","これ、試着してもいいですか。","これ、しちゃくしても いいですか。","이거 입어 봐도 돼요?"],
+    ["店員","はい、試着室はあちらです。","はい、しちゃくしつは あちらです。","네, 탈의실은 저쪽입니다."],
+    ["私","もう少し大きいサイズはありますか。","もうすこし おおきい さいずは ありますか。","조금 더 큰 사이즈 있어요?"],
+    ["店員","少々お待ちください。","しょうしょう おまちください。","잠시만 기다려 주세요."],
+    ["私","免税できますか。","めんぜい できますか。","면세 되나요?"],
+    ["店員","はい、パスポートをお願いします。","はい、ぱすぽーとを おねがいします。","네, 여권 부탁드립니다."]],
+   keys:[
+    ["〜てもいいですか","てもいいですか","~해도 돼요?","写真を撮っても… = 사진 찍어도"],
+    ["試着","しちゃく","시착, 입어 보기","試着室 = 탈의실"],
+    ["もう少し","もうすこし","조금 더","もう少し安い = 조금 더 싼"],
+    ["〜はありますか","ありますか","~있어요?","쇼핑 만능 질문"],
+    ["少々お待ちください","しょうしょう おまちください","잠시만 기다려 주세요","점원 단골 — 듣기용"],
+    ["免税","めんぜい","면세","免税できますか"]]},
+  {id:"konbini",title:"편의점 계산대",tag:"여행 · 편의점",
+   lines:[
+    ["店員","こちら、温めますか。","こちら、あたためますか。","이거 데워 드릴까요?"],
+    ["私","はい、お願いします。","はい、おねがいします。","네, 부탁해요."],
+    ["店員","袋はご利用ですか。","ふくろは ごりようですか。","봉투 필요하세요?"],
+    ["私","いいえ、大丈夫です。","いいえ、だいじょうぶです。","아니요, 괜찮아요."],
+    ["店員","お箸はおつけしますか。","おはしは おつけしますか。","젓가락 넣어 드릴까요?"],
+    ["私","一膳お願いします。","いちぜん おねがいします。","한 벌 주세요."]],
+   keys:[
+    ["温めますか","あたためますか","데워 드릴까요?","도시락 살 때 100% 들음"],
+    ["袋","ふくろ","봉투","레지 봉투는 유료"],
+    ["大丈夫です","だいじょうぶです","괜찮아요 (=필요 없어요)","거절할 때 부드럽게"],
+    ["お箸","おはし","젓가락","スプーン = 숟가락"],
+    ["一膳","いちぜん","(젓가락) 한 벌","二膳(にぜん) = 두 벌"]]},
+  {id:"trouble",title:"지갑을 잃어버렸을 때",tag:"여행 · 긴급",
+   lines:[
+    ["私","すみません、財布をなくしてしまいました。","すみません、さいふを なくして しまいました。","실례합니다, 지갑을 잃어버렸어요."],
+    ["係","どこでなくしましたか。","どこで なくしましたか。","어디서 잃어버리셨어요?"],
+    ["私","たぶん電車の中だと思います。","たぶん でんしゃの なかだと おもいます。","아마 전철 안인 것 같아요."],
+    ["係","忘れ物センターに問い合わせてみましょう。","わすれもの せんたーに といあわせて みましょう。","분실물 센터에 문의해 봅시다."],
+    ["私","ありがとうございます。助かります。","ありがとうございます。たすかります。","감사합니다. 정말 도움이 돼요."],
+    ["私","日本語があまり分からないので、ゆっくり話してもらえますか。","にほんごが あまり わからないので、ゆっくり はなして もらえますか。","일본어를 잘 몰라서 그런데, 천천히 말해 주실 수 있나요?"]],
+   keys:[
+    ["〜てしまいました","てしまいました","~해 버렸어요","실수·아쉬움 표현"],
+    ["なくす","なくす","잃어버리다","財布/スマホ/パスポート"],
+    ["たぶん〜と思います","たぶん〜とおもいます","아마 ~인 것 같아요","추측 기본 패턴"],
+    ["忘れ物","わすれもの","분실물","忘れ物センター"],
+    ["助かります","たすかります","덕분에 살았어요, 도움이 돼요","감사 표현 업그레이드"],
+    ["ゆっくり話してもらえますか","ゆっくり はなして もらえますか","천천히 말해 주실래요?","여행 생존 문장 1순위"]]}
+  ]}
+};
+
+/* 데이터 정규화: zh/ja 대사는 [s,t,rd,ko], 표현은 [e,rd,m,n] */
+for(const k in DATA){
+  DATA[k].units.forEach(u=>{
+    u.lines=u.lines.map(a=>k==="en"?{s:a[0],t:a[1],ko:a[2]}:{s:a[0],t:a[1],rd:a[2],ko:a[3]});
+    u.keys=u.keys.map(a=>k==="en"?{e:a[0],m:a[1],n:a[2]}:{e:a[0],rd:a[1],m:a[2],n:a[3]});
+  });
+}
+
+/* ================== 상태 저장 ================== */
+const SKEY="talk3-studio-v1";
+let S={done:{},fav:{},rate:0.85,showRd:true,blur:false,streak:{last:"",n:0}};
+try{const v=JSON.parse(localStorage.getItem(SKEY)||"null"); if(v) S=Object.assign(S,v);}catch(e){}
+function save(){try{localStorage.setItem(SKEY,JSON.stringify(S));}catch(e){}}
+function mark(lang,uid,mode){
+  S.done[lang]=S.done[lang]||{}; S.done[lang][uid]=S.done[lang][uid]||{};
+  if(!S.done[lang][uid][mode]){S.done[lang][uid][mode]=true; toast("완료 ★ 기록됨");}
+  const today=new Date().toISOString().slice(0,10);
+  if(S.streak.last!==today){
+    const y=new Date(Date.now()-864e5).toISOString().slice(0,10);
+    S.streak.n=(S.streak.last===y)?S.streak.n+1:1; S.streak.last=today;
+  }
+  save();
+}
+function stars(lang,uid){const d=(S.done[lang]||{})[uid]||{};return ["listen","dict","keys","speak"].filter(m=>d[m]).length;}
+function langPct(lang){const us=DATA[lang].units;let s=0;us.forEach(u=>s+=stars(lang,u.id));return Math.round(s/(us.length*4)*100);}
+
+/* ================== 음성(TTS) ================== */
+let voices=[];
+function loadVoices(){voices=speechSynthesis.getVoices();}
+if("speechSynthesis" in window){loadVoices(); speechSynthesis.onvoiceschanged=loadVoices;}
+function pickVoice(lang){
+  const pre=lang.slice(0,2);
+  const list=voices.filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(lang.toLowerCase()));
+  const list2=list.length?list:voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(pre));
+  return list2.find(v=>/Google|Samantha|Siri|Natural|Premium|Enhanced/i.test(v.name))||list2[0]||null;
+}
+function speak(text,lang,rate){
+  return new Promise(res=>{
+    if(!("speechSynthesis" in window)){toast("이 브라우저는 음성 재생을 지원하지 않아요");return res();}
+    const u=new SpeechSynthesisUtterance(text);
+    u.lang=lang; u.rate=rate||S.rate; const v=pickVoice(lang); if(v) u.voice=v;
+    u.onend=res; u.onerror=res; speechSynthesis.speak(u);
+  });
+}
+function stopSpeak(){try{speechSynthesis.cancel();}catch(e){} playing=false;}
+let playing=false;
+
+/* ================== 유틸 ================== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1600);}
+function norm(s,lang){
+  s=String(s).toLowerCase().normalize("NFKC");
+  if(lang==="en") s=s.replace(/’/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim();
+  else s=s.replace(/[\s、。，．,.！!？?「」『』：:；;~〜…・'"“”]/g,"");
+  return s;
+}
+function stripTone(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z]/g,"");}
+function lev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){let c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c;}return p[n];}
+function sim(a,b){const L=Math.max(a.length,b.length);return L?Math.max(0,Math.round((1-lev(a,b)/L)*100)):0;}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+/* ================== 라우팅 ================== */
+let R={view:"home",lang:null,uid:null,tab:"listen"};
+function go(o){stopSpeak();stopRec();Object.assign(R,o);render();window.scrollTo(0,0);}
+function setAcc(lang){document.documentElement.style.setProperty("--acc",lang?DATA[lang].color:"#2f5bd3");}
+
+function render(){
+  setAcc(R.lang);
+  const app=$("#app");
+  if(R.view==="home") app.innerHTML=Home();
+  else if(R.view==="lang") app.innerHTML=Lang();
+  else if(R.view==="unit") {app.innerHTML=Unit(); bindUnit();}
+  else if(R.view==="quiz") {app.innerHTML=QuizShell(); startQuiz();}
+  else if(R.view==="favs") app.innerHTML=Favs();
+}
+
+/* ---------- 홈 ---------- */
+function Home(){
+  let h=`<header class="top"><h1>나의 3개국어 회화 스튜디오</h1></header>
+  <p class="muted" style="margin-top:-8px">연속 학습 <b>${S.streak.n||0}일</b> · 언어별 맞춤 장면으로 듣고, 받아쓰고, 말해 보세요.</p>`;
+  for(const k of ["en","zh","ja"]){
+    const L=DATA[k],p=langPct(k);
+    h+=`<div class="card lang-card" style="--acc:${L.color}" onclick="go({view:'lang',lang:'${k}'})">
+      <div class="flag" style="background:${L.color}">${L.mark}</div>
+      <div class="grow"><h2>${L.ko} <span class="muted" style="font-weight:400">${L.name}</span></h2>
+      <div class="goal">${L.goal}</div>
+      <div class="bar"><i style="width:${p}%"></i></div>
+      <div class="goal">${L.units.length}개 장면 · 진도 ${p}%</div></div></div>`;
+  }
+  h+=`<div class="card muted" style="font-size:13px">음성은 기기 내장 음성을 사용해요. 말하기 채점은 크롬(안드로이드·PC)과 최신 사파리에서 동작하며, 처음 한 번 마이크 허용이 필요해요.</div>`;
+  return h;
+}
+
+/* ---------- 언어 화면 ---------- */
+function Lang(){
+  const L=DATA[R.lang];
+  let h=`<header class="top"><button class="back" onclick="go({view:'home',lang:null})">←</button><h1>${L.ko} · ${L.goal}</h1></header>
+  <div class="tip">${L.tip}</div>
+  <div class="homebtns"><button class="btn" onclick="go({view:'quiz'})">🎯 표현 퀴즈</button>
+  <button class="btn ghost" onclick="go({view:'favs'})">⭐ 내 단어장</button></div>`;
+  L.units.forEach((u,i)=>{
+    const s=stars(R.lang,u.id);
+    h+=`<div class="card unit" onclick="go({view:'unit',uid:'${u.id}',tab:'listen'})">
+      <div class="num">${i+1}</div>
+      <div class="grow"><h3>${u.title}</h3><span class="tag">${u.tag}</span></div>
+      <div class="stars">${"★".repeat(s)}${"☆".repeat(4-s)}</div></div>`;
+  });
+  return h;
+}
+
+/* ---------- 장면 화면 ---------- */
+function curUnit(){return DATA[R.lang].units.find(u=>u.id===R.uid);}
+function Unit(){
+  const L=DATA[R.lang],u=curUnit();
+  const tabs=[["listen","🎧 장면 듣기"],["dict","✍️ 받아쓰기"],["keys","📌 핵심 표현"],["flash","🃏 카드"],["speak","🎤 따라 말하기"]];
+  let h=`<header class="top"><button class="back" onclick="go({view:'lang'})">←</button><h1>${u.title}</h1></header>
+  <div class="tabs">${tabs.map(t=>`<button class="${R.tab===t[0]?"on":""}" onclick="go({tab:'${t[0]}'})">${t[1]}</button>`).join("")}</div>
+  <div class="ctrl"><span class="muted">속도</span><div class="seg">${[0.6,0.75,0.85,1].map(r=>`<button class="${S.rate===r?"on":""}" onclick="S.rate=${r};save();go({})">${r}x</button>`).join("")}</div>
+  ${R.lang!=="en"?`<div class="seg"><button class="${S.showRd?"on":""}" onclick="S.showRd=!S.showRd;save();go({})">${R.lang==="zh"?"병음":"읽기"} ${S.showRd?"ON":"OFF"}</button></div>`:""}</div>`;
+  h+=`<div id="pane">${({listen:Listen,dict:Dict,keys:Keys,flash:Flash,speak:Speak})[R.tab](L,u)}</div>`;
+  return h;
+}
+function rdHtml(x){return (R.lang!=="en"&&S.showRd&&x.rd)?`<div class="rd">${esc(x.rd)}</div>`:"";}
+
+function Listen(L,u){
+  return `<div class="tip">${R.lang==="en"?"1회차는 자막을 가리고 들어 보세요. 안 들린 문장만 ▶로 반복!":"처음엔 해석을 보지 말고 뜻을 짐작하며 들어 보세요."}</div>
+  <div class="ctrl"><button class="btn" id="playAll">▶ 전체 재생</button>
+  <button class="btn ghost" onclick="S.blur=!S.blur;save();go({})">${S.blur?"자막 보기":"자막 가리기"}</button></div>
+  <div class="card ${S.blur?"blur":""}">${u.lines.map((x,i)=>`
+   <div class="line" id="ln${i}"><div class="who ${i%2?"b":""}">${esc(x.s)}</div>
+   <div class="txt"><div class="t">${esc(x.t)}</div>${rdHtml(x)}<div class="ko">${esc(x.ko)}</div></div>
+   <button class="play" data-i="${i}">▶</button></div>`).join("")}</div>
+  <button class="btn" style="width:100%" onclick="mark('${R.lang}','${u.id}','listen');go({tab:'dict'})">다 들었어요 → 받아쓰기</button>`;
+}
+function Dict(L,u){
+  const hint=R.lang==="zh"?"한자 또는 병음(성조 없이)으로 입력해도 돼요.":R.lang==="ja"?"한자·가나 모두 OK. 히라가나로만 써도 돼요.":"들리는 대로 영어로 써 보세요. 연음에 주의!";
+  return `<div class="tip">▶를 눌러 듣고 받아쓴 뒤 '확인'. ${hint}</div>
+  ${u.lines.map((x,i)=>`<div class="card"><div class="row"><button class="btn sm" data-dplay="${i}">▶ ${i+1}번 듣기</button>
+  <button class="btn sm ghost" data-dslow="${i}">🐢 천천히</button><span class="grow"></span><span class="muted">${esc(x.ko)}</span></div>
+  <input class="in" style="margin-top:10px" id="d${i}" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="들은 문장을 입력">
+  <div class="row" style="margin-top:8px"><button class="btn sm" data-dchk="${i}">확인</button><button class="btn sm ghost" data-dshow="${i}">정답 보기</button></div>
+  <div id="dr${i}"></div></div>`).join("")}`;
+}
+function Keys(L,u){
+  return `<div class="card">${u.keys.map((k,i)=>{const id=`${R.lang}|${u.id}|${i}`;return `
+   <div class="key"><button class="fav" data-fav="${id}">${S.fav[id]?"⭐":"☆"}</button>
+   <div class="row"><div class="e">${esc(k.e)}</div><button class="play" data-k="${i}">🔊</button></div>
+   ${rdHtml(k)}<div class="m">${esc(k.m)}</div>${k.n?`<div class="n">💡 ${esc(k.n)}</div>`:""}</div>`;}).join("")}</div>
+   <button class="btn" style="width:100%" onclick="mark('${R.lang}','${u.id}','keys');go({tab:'flash'})">외웠어요 → 카드로 점검</button>`;
+}
+let fc={i:0,flip:false,order:[]};
+function Flash(L,u){
+  if(!fc.order.length||fc.uid!==u.id){fc={i:0,flip:false,order:shuffle(u.keys.map((_,i)=>i)),uid:u.id};}
+  const k=u.keys[fc.order[fc.i]];
+  return `<div class="muted" style="text-align:center;margin-bottom:8px">${fc.i+1} / ${u.keys.length} · 카드를 탭하면 뜻이 보여요</div>
+  <div class="card flash" id="fcard">${fc.flip?
+   `<div class="e" style="font-size:20px">${esc(k.m)}</div>${k.rd?`<div class="rd" style="font-size:16px">${esc(k.rd)}</div>`:""}${k.n?`<div class="hint">💡 ${esc(k.n)}</div>`:""}`:
+   `<div class="e">${esc(k.e)}</div><div class="hint">무슨 뜻일까요?</div>`}</div>
+  <div class="row"><button class="btn ghost grow" id="fprev">← 이전</button><button class="btn ghost" id="fsay">🔊</button><button class="btn grow" id="fnext">${fc.i===u.keys.length-1?"완료":"다음 →"}</button></div>`;
+}
+function Speak(L,u){
+  const ok=!!(window.SpeechRecognition||window.webkitSpeechRecognition);
+  return `<div class="tip">${ok?"문장을 듣고 🎤를 눌러 따라 말해 보세요. 70점 이상이면 통과!":"이 브라우저는 음성 인식을 지원하지 않아요. 크롬에서 열면 채점이 돼요. 듣고 소리 내어 따라 하는 섀도잉만 해도 효과가 좋아요."}</div>
+  <div class="card" id="spk"></div>
+  <div class="row"><button class="btn ghost grow" id="sprev">← 이전</button><button class="btn grow" id="snext">다음 →</button></div>`;
+}
+
+/* ---------- 이벤트 ---------- */
+let si=0;
+function bindUnit(){
+  const L=DATA[R.lang],u=curUnit(),pane=$("#pane");
+  pane.onclick=async e=>{
+    const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
+    if(d.i!==undefined){stopSpeak();hl(+d.i);await speak(u.lines[+d.i].t,L.tts);hl(-1);}
+    if(d.k!==undefined){stopSpeak();speak(u.keys[+d.k].e.replace(/~|〜|\(.*?\)/g,""),L.tts);}
+    if(d.dplay!==undefined){stopSpeak();speak(u.lines[+d.dplay].t,L.tts);}
+    if(d.dslow!==undefined){stopSpeak();speak(u.lines[+d.dslow].t,L.tts,0.55);}
+    if(d.dchk!==undefined) checkDict(+d.dchk);
+    if(d.dshow!==undefined){const x=u.lines[+d.dshow];$("#dr"+d.dshow).innerHTML=`<div class="res no">정답: <b>${esc(x.t)}</b>${x.rd?`<br>${esc(x.rd)}`:""}</div>`;}
+    if(d.fav){S.fav[d.fav]=!S.fav[d.fav];if(!S.fav[d.fav])delete S.fav[d.fav];save();b.textContent=S.fav[d.fav]?"⭐":"☆";toast(S.fav[d.fav]?"단어장에 저장":"단어장에서 삭제");}
+  };
+  if(R.tab==="listen"){
+    $("#playAll").onclick=async()=>{
+      if(playing){stopSpeak();hl(-1);$("#playAll").textContent="▶ 전체 재생";return;}
+      playing=true;$("#playAll").textContent="■ 정지";
+      for(let i=0;i<u.lines.length&&playing;i++){hl(i);await speak(u.lines[i].t,L.tts);await new Promise(r=>setTimeout(r,350));}
+      hl(-1);playing=false;const pb=$("#playAll");if(pb)pb.textContent="▶ 전체 재생";
+    };
+  }
+  if(R.tab==="flash"){
+    const rer=()=>{$("#pane").innerHTML=Flash(L,u);bindUnit();};
+    $("#fcard").onclick=()=>{fc.flip=!fc.flip;rer();};
+    $("#fprev").onclick=()=>{if(fc.i>0){fc.i--;fc.flip=false;rer();}};
+    $("#fnext").onclick=()=>{if(fc.i<u.keys.length-1){fc.i++;fc.flip=false;rer();}else{fc.order=[];mark(R.lang,u.id,"keys");go({tab:"speak"});}};
+    $("#fsay").onclick=()=>speak(u.keys[fc.order[fc.i]].e.replace(/~|〜|\(.*?\)/g,""),L.tts);
+  }
+  if(R.tab==="speak"){
+    if(si>=u.lines.length) si=0;
+    drawSpk();
+    $("#sprev").onclick=()=>{if(si>0){si--;drawSpk();}};
+    $("#snext").onclick=()=>{if(si<u.lines.length-1){si++;drawSpk();}else{mark(R.lang,u.id,"speak");si=0;go({view:"lang"});}};
+  }
+}
+function hl(i){document.querySelectorAll(".line").forEach((el,j)=>el.classList.toggle("playing",j===i));}
+
+function checkDict(i){
+  const L=DATA[R.lang],x=curUnit().lines[i],v=$("#d"+i).value;
+  if(!v.trim()) return toast("먼저 입력해 주세요");
+  let score,detail="";
+  if(R.lang==="en"){
+    const ans=norm(x.t,"en").split(" "),mine=norm(v,"en").split(" ");
+    const pool=mine.slice(); let hit=0;
+    detail=x.t.split(/\s+/).map(w=>{const n=norm(w,"en");const k=pool.indexOf(n);if(k>-1){pool.splice(k,1);hit++;return `<span class="w-ok">${esc(w)}</span>`;}return `<span class="w-no">${esc(w)}</span>`;}).join(" ");
+    score=Math.round(hit/ans.length*100);
+  }else{
+    const a=norm(x.t,R.lang),m=norm(v,R.lang);
+    score=sim(a,m);
+    if(x.rd){
+      const alt=R.lang==="zh"?sim(stripTone(x.rd),stripTone(v)):sim(norm(x.rd,"ja"),m);
+      score=Math.max(score,alt);
+    }
+    detail=`${esc(x.t)}${x.rd?`<br><span style="opacity:.8">${esc(x.rd)}</span>`:""}`;
+  }
+  $("#dr"+i).innerHTML=`<div class="res ${score>=80?"ok":"no"}"><b>${score}점</b> ${score>=80?"잘 들었어요!":"빨간 부분을 다시 들어 보세요"}<br>${detail}</div>`;
+  const all=curUnit().lines.every((_,j)=>{const r=$("#dr"+j);return r&&r.querySelector(".ok");});
+  if(all) mark(R.lang,curUnit().id,"dict");
+}
+
+/* ---------- 말하기 (음성 인식) ---------- */
+let rec=null;
+function stopRec(){try{rec&&rec.abort();}catch(e){} rec=null;}
+function drawSpk(){
+  const L=DATA[R.lang],x=curUnit().lines[si];
+  $("#spk").innerHTML=`<div class="muted">${si+1} / ${curUnit().lines.length}</div>
+   <div class="t" style="font-size:20px;margin-top:6px">${esc(x.t)}</div>${rdHtml(x)}<div class="ko">${esc(x.ko)}</div>
+   <div class="row" style="margin-top:12px"><button class="btn sm ghost" id="slisten">🔊 듣기</button><button class="btn sm ghost" id="sslow">🐢 천천히</button></div>
+   <button class="mic" id="micbtn">🎤</button><div class="muted" style="text-align:center" id="mstat">눌러서 말하기</div><div id="sres"></div>`;
+  $("#slisten").onclick=()=>{stopSpeak();speak(x.t,L.tts);};
+  $("#sslow").onclick=()=>{stopSpeak();speak(x.t,L.tts,0.55);};
+  $("#micbtn").onclick=()=>listen(x,L);
+}
+function listen(x,L){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR) return toast("음성 인식 미지원 브라우저예요 (크롬 권장)");
+  if(rec){stopRec();$("#micbtn").classList.remove("rec");$("#mstat").textContent="눌러서 말하기";return;}
+  stopSpeak();
+  rec=new SR(); rec.lang=L.recog; rec.interimResults=false; rec.maxAlternatives=3;
+  $("#micbtn").classList.add("rec"); $("#mstat").textContent="듣는 중… 말해 보세요";
+  rec.onresult=e=>{
+    const alts=[...e.results[0]].map(a=>a.transcript);
+    const best=alts.map(t=>({t,s:sim(norm(x.t,R.lang),norm(t,R.lang))})).sort((a,b)=>b.s-a.s)[0];
+    const s=best.s;
+    $("#sres").innerHTML=`<div class="score" style="color:${s>=70?"var(--good)":"var(--bad)"}">${s}점</div>
+     <div class="res ${s>=70?"ok":"no"}">인식된 말: <b>${esc(best.t)}</b><br>${s>=90?"원어민 수준이에요! 👏":s>=70?"좋아요, 통과! 다음 문장으로":"한 번 더! 🐢 천천히 듣고 리듬을 따라 해 보세요"}</div>`;
+  };
+  rec.onerror=e=>{$("#mstat").textContent=e.error==="not-allowed"?"마이크 권한을 허용해 주세요":"잘 안 들렸어요. 다시 시도해 주세요";};
+  rec.onend=()=>{const m=$("#micbtn");if(m)m.classList.remove("rec");const st=$("#mstat");if(st&&st.textContent.startsWith("듣는"))st.textContent="눌러서 말하기";rec=null;};
+  try{rec.start();}catch(e){rec=null;}
+}
+
+/* ---------- 퀴즈 ---------- */
+let Q={list:[],i:0,score:0};
+function QuizShell(){return `<header class="top"><button class="back" onclick="go({view:'lang'})">←</button><h1>${DATA[R.lang].ko} 표현 퀴즈</h1></header><div id="qz"></div>`;}
+function startQuiz(){
+  const all=[];DATA[R.lang].units.forEach(u=>u.keys.forEach(k=>all.push(k)));
+  Q={all,list:shuffle(all).slice(0,10),i:0,score:0};
+  drawQ();
+}
+function drawQ(){
+  const L=DATA[R.lang];
+  if(Q.i>=Q.list.length){
+    $("#qz").innerHTML=`<div class="card" style="text-align:center"><div class="score">${Q.score} / ${Q.list.length}</div>
+     <p class="muted">${Q.score>=8?"훌륭해요! 실전에서 써 보세요.":"틀린 표현은 해당 장면에서 다시 복습해 보세요."}</p>
+     <button class="btn" onclick="startQuiz()">다시 풀기</button></div>`;return;
+  }
+  const k=Q.list[Q.i],mode=Math.random()<.5?"read":"hear";
+  const opts=shuffle([k,...shuffle(Q.all.filter(x=>x.m!==k.m)).slice(0,3)]);
+  $("#qz").innerHTML=`<div class="muted">${Q.i+1} / ${Q.list.length} · ${mode==="hear"?"🎧 듣고 뜻 고르기":"📖 뜻 고르기"}</div>
+   <div class="card" style="text-align:center;margin-top:8px">${mode==="hear"?
+    `<button class="mic" style="margin:6px auto" id="qplay">🔊</button><div class="muted">눌러서 다시 듣기</div>`:
+    `<div style="font-size:24px;font-weight:800">${esc(k.e)}</div>${rdHtml(k)}`}</div>
+   ${opts.map((o,j)=>`<button class="opt" data-j="${j}">${esc(o.m)}</button>`).join("")}<div id="qfb"></div>`;
+  const say=()=>speak(k.e.replace(/~|〜|\(.*?\)/g,""),L.tts);
+  if(mode==="hear"){$("#qplay").onclick=say;setTimeout(say,300);}
+  document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    if($("#qfb").innerHTML) return;
+    const pick=opts[+b.dataset.j],ok=pick===k;
+    if(ok)Q.score++;
+    document.querySelectorAll(".opt").forEach((x,j)=>{if(opts[j]===k)x.classList.add("ok");else if(x===b)x.classList.add("no");});
+    $("#qfb").innerHTML=`<div class="res ${ok?"ok":"no"}">${ok?"정답!":"아쉬워요."} <b>${esc(k.e)}</b>${k.rd?` (${esc(k.rd)})`:""} — ${esc(k.m)}${k.n?`<br>💡 ${esc(k.n)}`:""}</div>
+     <button class="btn" style="width:100%;margin-top:10px" id="qnext">다음 →</button>`;
+    if(mode==="hear") say();
+    $("#qnext").onclick=()=>{Q.i++;drawQ();};
+  });
+}
+
+/* ---------- 단어장 ---------- */
+function Favs(){
+  const L=DATA[R.lang];
+  const items=Object.keys(S.fav).filter(id=>id.startsWith(R.lang+"|")).map(id=>{const[,uid,i]=id.split("|");const u=L.units.find(x=>x.id===uid);return u&&{u,k:u.keys[+i],id};}).filter(Boolean);
+  return `<header class="top"><button class="back" onclick="go({view:'lang'})">←</button><h1>⭐ ${L.ko} 단어장</h1></header>
+  ${items.length?`<div class="card">${items.map(o=>`<div class="key"><div class="row"><div class="e grow">${esc(o.k.e)}</div>
+   <button class="play" onclick="speak(${esc(JSON.stringify(o.k.e.replace(/~|〜|\(.*?\)/g,"")))},'${L.tts}')">🔊</button></div>
+   ${rdHtml(o.k)}<div class="m">${esc(o.k.m)}</div><div class="muted" style="font-size:12px">${esc(o.u.title)}</div></div>`).join("")}</div>`
+   :`<div class="card muted">아직 저장한 표현이 없어요. '핵심 표현' 탭에서 ☆를 눌러 저장하세요.</div>`}`;
+}
+
+render();
+</script>
+</body>
+</html>
