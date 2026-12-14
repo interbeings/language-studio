@@ -1,0 +1,257 @@
+# 중국어 Lv4 장면 이어지는 대화
+@+ 전략 회의: 시장 진출
+B | 明白。越南团队的人选，您有什么建议吗？ | míngbai. Yuènán tuánduì de rénxuǎn, nín yǒu shénme jiànyì ma? | 알겠습니다. 베트남 팀 인선에 대해 의견이 있으신가요?
+A | 最好派一个既懂业务又会当地语言的人带队。 | zuìhǎo pài yí ge jì dǒng yèwù yòu huì dāngdì yǔyán de rén dàiduì. | 업무도 알고 현지어도 하는 사람이 이끄는 게 가장 좋겠어요.
+B | 小王去年在河内做过项目，我觉得他很合适。 | Xiǎo Wáng qùnián zài Hénèi zuò guo xiàngmù, wǒ juéde tā hěn héshì. | 샤오왕이 작년에 하노이에서 프로젝트를 했는데, 적임자라고 생각합니다.
+A | 可以考虑。另外，前期预算控制在多少比较合理？ | kěyǐ kǎolǜ. lìngwài, qiánqī yùsuàn kòngzhì zài duōshao bǐjiào hélǐ? | 고려해 볼 만하네요. 그리고 초기 예산은 얼마로 잡는 게 합리적일까요?
+B | 我建议先投入五百万，根据试点结果再追加。 | wǒ jiànyì xiān tóurù wǔbǎi wàn, gēnjù shìdiǎn jiéguǒ zài zhuījiā. | 먼저 500만 위안을 투입하고 시범 결과에 따라 추가하길 제안합니다.
+A | 好，风险可控。我们按这个思路推进。 | hǎo, fēngxiǎn kě kòng. wǒmen àn zhège sīlù tuījìn. | 좋아요, 위험을 통제할 수 있겠네요. 이 방향으로 추진합시다.
+B | 我会在月底前提交详细的执行计划。 | wǒ huì zài yuèdǐ qián tíjiāo xiángxì de zhíxíng jìhuà. | 월말 전에 상세 실행 계획을 제출하겠습니다.
+
+@+ 합작 계약 서명식
+A | 我们也相信，这次合作只是一个开始。 | wǒmen yě xiāngxìn, zhè cì hézuò zhǐshì yí ge kāishǐ. | 저희도 이번 협력이 시작일 뿐이라고 믿습니다.
+B | 接下来，我们希望在研发领域也能加深合作。 | jiē xiàlái, wǒmen xīwàng zài yánfā lǐngyù yě néng jiāshēn hézuò. | 앞으로는 연구개발 분야에서도 협력을 심화하고 싶습니다.
+A | 这正是我们的计划。下个月我们会派技术团队来交流。 | zhè zhèng shì wǒmen de jìhuà. xià ge yuè wǒmen huì pài jìshù tuánduì lái jiāoliú. | 그게 바로 저희 계획입니다. 다음 달에 기술팀을 보내 교류하겠습니다.
+B | 热烈欢迎！我们会做好接待工作。 | rèliè huānyíng! wǒmen huì zuò hǎo jiēdài gōngzuò. | 열렬히 환영합니다! 접대 준비를 잘하겠습니다.
+A | 那么，现在请双方代表签字。 | nàme, xiànzài qǐng shuāngfāng dàibiǎo qiānzì. | 그럼 지금 양측 대표께서 서명해 주십시오.
+B | 好！我们合个影，留个纪念吧。 | hǎo! wǒmen hé ge yǐng, liú ge jìniàn ba. | 좋습니다! 기념으로 사진 한 장 찍읍시다.
+A | 来，大家看镜头，一二三！ | lái, dàjiā kàn jìngtóu, yī èr sān! | 자, 다들 카메라 보세요, 하나 둘 셋!
+B | 合作愉快！ | hézuò yúkuài! | 즐거운 협력 되길!
+
+@+ 부모님 노후 대화
+B | 如果他们不想搬，我们也可以经常回去看看。 | rúguǒ tāmen bù xiǎng bān, wǒmen yě kěyǐ jīngcháng huíqù kànkan. | 이사 원하지 않으시면 우리가 자주 찾아뵈면 돼.
+A | 可是老家离这儿太远了，来回要一整天。 | kěshì lǎojiā lí zhèr tài yuǎn le, láihuí yào yì zhěng tiān. | 근데 고향이 너무 멀어서 왕복 하루가 꼬박 걸려.
+B | 那就给他们请个保姆，或者装个智能摄像头，随时能视频。 | nà jiù gěi tāmen qǐng ge bǎomǔ, huòzhě zhuāng ge zhìnéng shèxiàngtóu, suíshí néng shìpín. | 그럼 도우미를 구해 드리거나 스마트 카메라를 달아서 언제든 영상통화하자.
+A | 这个办法不错。我妈肯定说浪费钱。 | zhège bànfǎ búcuò. wǒ mā kěndìng shuō làngfèi qián. | 그 방법 괜찮다. 엄마는 분명 돈 낭비라고 하시겠지만.
+B | 哈哈，那就说是公司发的福利。 | hāhā, nà jiù shuō shì gōngsī fā de fúlì. | 하하, 그럼 회사에서 준 복지라고 해.
+A | 好主意！这个周末我们一起回去商量吧。 | hǎo zhǔyi! zhège zhōumò wǒmen yìqǐ huíqù shāngliang ba. | 좋은 생각! 이번 주말에 같이 가서 상의하자.
+B | 好，我顺便给爸带两瓶好酒。 | hǎo, wǒ shùnbiàn gěi bà dài liǎng píng hǎo jiǔ. | 좋아, 가는 김에 아버님께 좋은 술 두 병 가져갈게.
+
+@+ 중드 장편 드라마: 가업 승계
+B | 我明白。我想保留老字号，同时开发年轻人喜欢的新产品。 | wǒ míngbai. wǒ xiǎng bǎoliú lǎozìhao, tóngshí kāifā niánqīng rén xǐhuan de xīn chǎnpǐn. | 알아요. 전통 브랜드는 지키면서 젊은 사람들이 좋아할 신제품도 개발하고 싶어요.
+A | 说得容易。你有具体的计划吗？ | shuō de róngyì. nǐ yǒu jùtǐ de jìhuà ma? | 말이야 쉽지. 구체적인 계획은 있느냐?
+B | 有，我准备先在网上开旗舰店，用直播带货。 | yǒu, wǒ zhǔnbèi xiān zài wǎngshàng kāi qíjiàndiàn, yòng zhíbō dàihuò. | 있어요. 먼저 온라인 플래그십 스토어를 열고 라이브 커머스로 팔 거예요.
+A | 直播？我们家的东西靠的是口碑，不是吆喝。 | zhíbō? wǒmen jiā de dōngxi kào de shì kǒubēi, bú shì yāohe. | 라이브 방송? 우리 집 물건은 입소문으로 파는 거지, 소리쳐서 파는 게 아니다.
+B | 现在的口碑，就是在网上传开的。 | xiànzài de kǒubēi, jiù shì zài wǎngshàng chuán kāi de. | 요즘 입소문은 바로 인터넷에서 퍼지는 거예요.
+A | ……给你一年时间。做不出成绩，就按我的来。 | ……gěi nǐ yì nián shíjiān. zuò bu chū chéngjì, jiù àn wǒ de lái. | …1년 주마. 성과를 못 내면 내 방식대로 한다.
+B | 一言为定！ | yì yán wéi dìng! | 약속하신 거예요!
+
+@+ 여행 일정 변경 협상
+A | 改到桂林的话，行程会不会太赶？ | gǎi dào Guìlín de huà, xíngchéng huì bu huì tài gǎn? | 구이린으로 바꾸면 일정이 너무 빡빡하지 않을까요?
+B | 不会，我们会重新安排，保证每天的游览时间。 | bú huì, wǒmen huì chóngxīn ānpái, bǎozhèng měitiān de yóulǎn shíjiān. | 아니요, 다시 짜서 매일 관광 시간을 보장해 드릴게요.
+A | 漓江游船包含在里面吗？ | Líjiāng yóuchuán bāohán zài lǐmiàn ma? | 리강 유람선도 포함돼 있나요?
+B | 包含，而且是上午的班次，光线最好。 | bāohán, érqiě shì shàngwǔ de bāncì, guāngxiàn zuì hǎo. | 포함이에요. 게다가 오전 편이라 빛이 제일 좋아요.
+A | 那酒店的标准不变吧？ | nà jiǔdiàn de biāozhǔn bú biàn ba? | 그럼 호텔 등급은 그대로죠?
+B | 不变，都是五星级，而且是江景房。 | bú biàn, dōu shì wǔ xīngjí, érqiě shì jiāngjǐng fáng. | 그대로예요. 모두 5성급에 리버뷰 방이에요.
+A | 好，那我们接受改到桂林。 | hǎo, nà wǒmen jiēshòu gǎi dào Guìlín. | 좋아요, 그럼 구이린 변경을 받아들일게요.
+B | 谢谢您的理解，我马上把新行程发给您。 | xièxie nín de lǐjiě, wǒ mǎshàng bǎ xīn xíngchéng fā gěi nín. | 이해해 주셔서 감사해요. 바로 새 일정표를 보내 드릴게요.
+
+@+ 위기 관리: 언론 대응
+B | 请问目前有多少消费者受到影响？ | qǐngwèn mùqián yǒu duōshao xiāofèizhě shòu dào yǐngxiǎng? | 현재 몇 명의 소비자가 영향을 받았습니까?
+A | 涉及的批次大约有两万件，我们已经启动召回程序。 | shèjí de pīcì dàyuē yǒu liǎngwàn jiàn, wǒmen yǐjīng qǐdòng zhàohuí chéngxù. | 해당 생산분은 약 2만 개이며, 이미 리콜 절차를 시작했습니다.
+B | 有消费者说之前投诉过，但没有得到回应，是真的吗？ | yǒu xiāofèizhě shuō zhīqián tóusù guo, dàn méiyǒu dédào huíyìng, shì zhēn de ma? | 이전에 불만을 제기했지만 답을 못 받았다는 소비자도 있는데, 사실입니까?
+A | 我们正在核查客服记录。如果属实，我们会公开道歉并改进流程。 | wǒmen zhèngzài héchá kèfú jìlù. rúguǒ shǔshí, wǒmen huì gōngkāi dàoqiàn bìng gǎijìn liúchéng. | 고객 상담 기록을 확인 중입니다. 사실이라면 공개 사과하고 절차를 개선하겠습니다.
+B | 公司会对消费者进行赔偿吗？ | gōngsī huì duì xiāofèizhě jìnxíng péicháng ma? | 회사는 소비자에게 배상합니까?
+A | 会的，除全额退款外，我们还会提供额外补偿。 | huì de, chú quán'é tuìkuǎn wài, wǒmen hái huì tígōng éwài bǔcháng. | 네, 전액 환불 외에 추가 보상도 제공할 것입니다.
+B | 最后一个问题，调查结果什么时候公布？ | zuìhòu yí ge wèntí, diàochá jiéguǒ shénme shíhou gōngbù? | 마지막 질문입니다. 조사 결과는 언제 발표합니까?
+A | 两周之内，我们会召开第二次发布会。 | liǎng zhōu zhīnèi, wǒmen huì zhàokāi dì èr cì fābùhuì. | 2주 이내에 두 번째 기자회견을 열겠습니다.
+
+@+ 진로 상담
+A | 其实我一直想做教育方面的工作。 | qíshí wǒ yìzhí xiǎng zuò jiàoyù fāngmiàn de gōngzuò. | 사실 난 계속 교육 쪽 일을 하고 싶었어.
+B | 那你可以先利用业余时间试试，比如做兼职讲师。 | nà nǐ kěyǐ xiān lìyòng yèyú shíjiān shìshi, bǐrú zuò jiānzhí jiǎngshī. | 그럼 먼저 여가 시간에 시험해 봐. 예를 들면 파트타임 강사라든가.
+A | 这个主意好，不用马上辞职。 | zhège zhǔyi hǎo, búyòng mǎshàng cízhí. | 그거 좋은 생각이다, 바로 그만둘 필요도 없고.
+B | 对，先确认自己是真的喜欢，还是只是想逃避现在的工作。 | duì, xiān quèrèn zìjǐ shì zhēn de xǐhuan, háishi zhǐshì xiǎng táobì xiànzài de gōngzuò. | 맞아. 정말 좋아하는 건지, 지금 일에서 도망치고 싶은 건지 먼저 확인해.
+A | 你说到我心里去了。 | nǐ shuō dào wǒ xīnli qù le. | 내 마음을 정확히 짚었네.
+B | 不管你怎么选，我都支持你。 | bùguǎn nǐ zěnme xuǎn, wǒ dōu zhīchí nǐ. | 네가 어떤 선택을 하든 난 응원해.
+A | 有你这句话，我心里踏实多了。 | yǒu nǐ zhè jù huà, wǒ xīnli tāshi duō le. | 그 말 들으니 마음이 훨씬 든든하다.
+B | 先从下个月开始，找个周末的课试试。 | xiān cóng xià ge yuè kāishǐ, zhǎo ge zhōumò de kè shìshi. | 다음 달부터 주말 수업 하나 찾아서 해 봐.
+
+@+ 중드 법정극: 최후 진술
+B | 审判长，辩护人的说法缺乏证据支持。被告人完全可以选择报警。 | shěnpànzhǎng, biànhùrén de shuōfǎ quēfá zhèngjù zhīchí. bèigàorén wánquán kěyǐ xuǎnzé bàojǐng. | 재판장님, 변호인의 주장은 증거가 부족합니다. 피고인은 충분히 경찰에 신고할 수 있었습니다.
+A | 当时对方手持凶器，距离不到两米，根本没有报警的时间。 | dāngshí duìfāng shǒu chí xiōngqì, jùlí bú dào liǎng mǐ, gēnběn méiyǒu bàojǐng de shíjiān. | 당시 상대는 흉기를 들고 2미터도 안 되는 거리에 있었습니다. 신고할 시간이 전혀 없었습니다.
+B | 那为什么被告人事后没有立刻自首？ | nà wèishénme bèigàorén shìhòu méiyǒu lìkè zìshǒu? | 그렇다면 피고인은 왜 사건 후 즉시 자수하지 않았습니까?
+A | 他第一时间拨打了急救电话，通话记录可以证明。 | tā dì yī shíjiān bōdǎ le jíjiù diànhuà, tōnghuà jìlù kěyǐ zhèngmíng. | 그는 즉시 구급 전화를 걸었고, 통화 기록이 이를 증명합니다.
+C | 肃静。双方的意见本庭已经记录。 | sùjìng. shuāngfāng de yìjiàn běn tíng yǐjīng jìlù. | 정숙하세요. 양측 의견은 본 법정이 기록했습니다.
+C | 本庭将择日宣判。休庭！ | běn tíng jiāng zé rì xuānpàn. xiūtíng! | 본 법정은 추후 선고하겠습니다. 휴정!
+A | 谢谢审判长。 | xièxie shěnpànzhǎng. | 감사합니다, 재판장님.
+B | 我们尊重法庭的决定。 | wǒmen zūnzhòng fǎtíng de juédìng. | 저희는 법원의 결정을 존중합니다.
+
+@+ 투자 설명회
+A | 这是个好问题。我们去年第四季度已经实现单月盈利。 | zhè shì ge hǎo wèntí. wǒmen qùnián dì sì jìdù yǐjīng shíxiàn dān yuè yínglì. | 좋은 질문입니다. 작년 4분기에 이미 월 단위 흑자를 달성했습니다.
+B | 单月盈利能维持吗？还是一次性的？ | dān yuè yínglì néng wéichí ma? háishi yícìxìng de? | 월 흑자를 유지할 수 있나요? 아니면 일회성인가요?
+A | 今年前三个月都是盈利的，主要来自企业客户的续费。 | jīnnián qián sān ge yuè dōu shì yínglì de, zhǔyào láizì qǐyè kèhù de xùfèi. | 올해 1~3월 모두 흑자였고, 주로 기업 고객의 재계약에서 나왔습니다.
+B | 企业客户的续费率是多少？ | qǐyè kèhù de xùfèi lǜ shì duōshao? | 기업 고객 재계약률은 얼마죠?
+A | 超过百分之九十。 | chāoguò bǎi fēn zhī jiǔshí. | 90%가 넘습니다.
+B | 这个数字很有说服力。这轮融资你们打算怎么用？ | zhège shùzì hěn yǒu shuōfúlì. zhè lún róngzī nǐmen dǎsuàn zěnme yòng? | 설득력 있는 숫자네요. 이번 투자금은 어떻게 쓸 계획입니까?
+A | 百分之六十用于研发，其余用于开拓海外市场。 | bǎi fēn zhī liùshí yòngyú yánfā, qíyú yòngyú kāituò hǎiwài shìchǎng. | 60%는 연구개발에, 나머지는 해외 시장 개척에 쓸 겁니다.
+B | 好，我们会认真考虑，下周给你们答复。 | hǎo, wǒmen huì rènzhēn kǎolǜ, xià zhōu gěi nǐmen dáfù. | 좋습니다. 신중히 검토해서 다음 주에 답을 드리겠습니다.
+
+@+ 水调歌头·明月几时有
+A | 这首词是苏轼在中秋节写给弟弟的。 | zhè shǒu cí shì Sū Shì zài Zhōngqiū Jié xiě gěi dìdi de. | 이 사는 소식이 추석에 동생에게 쓴 거야.
+B | 他们为什么不能在一起过节？ | tāmen wèishénme bù néng zài yìqǐ guò jié? | 왜 함께 명절을 못 보냈어?
+A | 因为他们在不同的地方做官，已经七年没见了。 | yīnwèi tāmen zài bù tóng de dìfang zuò guān, yǐjīng qī nián méi jiàn le. | 서로 다른 곳에서 벼슬을 해서 7년이나 못 만났거든.
+B | 所以最后说"千里共婵娟"。 | suǒyǐ zuìhòu shuō "qiānlǐ gòng chánjuān". | 그래서 마지막에 "천 리 떨어져도 같은 달을 본다"고 하는구나.
+A | 对，虽然不能见面，但能看同一个月亮。 | duì, suīrán bù néng jiànmiàn, dàn néng kàn tóng yí ge yuèliang. | 맞아, 만날 순 없어도 같은 달을 볼 수 있다는 거지.
+B | 现在中秋节大家还常常引用这句话。 | xiànzài Zhōngqiū Jié dàjiā hái chángcháng yǐnyòng zhè jù huà. | 지금도 추석 때 다들 이 구절을 자주 인용하지.
+A | 是啊，"但愿人长久"是最好的祝福。 | shì a, "dàn yuàn rén chángjiǔ" shì zuì hǎo de zhùfú. | 그래, "모두 오래 건강하길"이 가장 좋은 덕담이야.
+
+@+ 사회 이슈 토론
+B | 我同意。比如延长产假、提供托儿补贴，都很重要。 | wǒ tóngyì. bǐrú yáncháng chǎnjià, tígōng tuō'ér bǔtiē, dōu hěn zhòngyào. | 동의해. 예를 들면 출산휴가 연장이나 보육 보조금 같은 게 다 중요해.
+A | 企业的态度也很关键。很多公司还是不愿意招已婚女性。 | qǐyè de tàidu yě hěn guānjiàn. hěn duō gōngsī háishi bú yuànyì zhāo yǐhūn nǚxìng. | 기업 태도도 핵심이야. 아직도 기혼 여성을 안 뽑으려는 회사가 많아.
+B | 对，这种观念不改变，政策再好也没用。 | duì, zhè zhǒng guānniàn bù gǎibiàn, zhèngcè zài hǎo yě méi yòng. | 맞아. 그런 인식이 안 바뀌면 정책이 아무리 좋아도 소용없어.
+A | 你觉得韩国和中国的情况像吗？ | nǐ juéde Hánguó hé Zhōngguó de qíngkuàng xiàng ma? | 한국이랑 중국 상황이 비슷하다고 생각해?
+B | 很像，两国都面临着同样的压力。 | hěn xiàng, liǎng guó dōu miànlín zhe tóngyàng de yālì. | 아주 비슷해. 두 나라 모두 같은 압박에 직면해 있어.
+A | 看来这是东亚社会的共同课题。 | kànlái zhè shì Dōngyà shèhuì de gòngtóng kètí. | 보아하니 동아시아 사회의 공통 과제네.
+B | 希望我们的下一代能生活得轻松一点儿。 | xīwàng wǒmen de xià yí dài néng shēnghuó de qīngsōng yìdiǎnr. | 우리 다음 세대는 좀 더 편하게 살았으면 좋겠다.
+
+@+ 중드 첩보물: 정체 발각
+B | 你想让我当双面间谍？ | nǐ xiǎng ràng wǒ dāng shuāngmiàn jiàndié? | 날 이중간첩으로 만들겠다는 건가?
+A | 这是你唯一的活路。 | zhè shì nǐ wéiyī de huólù. | 이게 네가 살 유일한 길이다.
+B | 我凭什么相信你？ | wǒ píng shénme xiāngxìn nǐ? | 내가 뭘 믿고 널 믿지?
+A | 凭你的家人现在在我的保护之下。 | píng nǐ de jiārén xiànzài zài wǒ de bǎohù zhīxià. | 지금 네 가족이 내 보호 아래 있다는 걸 믿어.
+B | ……你已经把一切都安排好了。 | ……nǐ yǐjīng bǎ yíqiè dōu ānpái hǎo le. | …이미 모든 걸 준비해 뒀군.
+A | 做我们这行，走一步要看三步。 | zuò wǒmen zhè háng, zǒu yí bù yào kàn sān bù. | 이 바닥에선 한 수 두면서 세 수 앞을 봐야지.
+B | 好，我答应你。 | hǎo, wǒ dāying nǐ. | 좋아, 받아들이지.
+
+@+ 연말 성과 연설
+B | 王总说得太好了！大家一起敬王总一杯！ | Wáng zǒng shuō de tài hǎo le! dàjiā yìqǐ jìng Wáng zǒng yì bēi! | 왕 대표님 말씀 정말 좋습니다! 다 같이 대표님께 한 잔 올립시다!
+A | 谢谢大家。今年最辛苦的是销售部，掌声送给他们！ | xièxie dàjiā. jīnnián zuì xīnkǔ de shì xiāoshòu bù, zhǎngshēng sòng gěi tāmen! | 고맙습니다. 올해 가장 고생한 건 영업부예요, 박수 부탁합니다!
+B | 销售部今年完成了百分之一百二十的目标！ | xiāoshòu bù jīnnián wánchéng le bǎi fēn zhī yìbǎi èrshí de mùbiāo! | 영업부는 올해 목표의 120%를 달성했습니다!
+A | 所以今年的年终奖，大家都会有惊喜。 | suǒyǐ jīnnián de niánzhōngjiǎng, dàjiā dōu huì yǒu jīngxǐ. | 그래서 올해 연말 보너스는 모두 깜짝 놀랄 겁니다.
+B | 哇！王总万岁！ | wā! Wáng zǒng wànsuì! | 와! 왕 대표님 만세!
+A | 哈哈，接下来是抽奖环节，祝大家好运！ | hāhā, jiē xiàlái shì chōujiǎng huánjié, zhù dàjiā hǎoyùn! | 하하, 이어서 경품 추첨 시간입니다. 모두 행운을 빕니다!
+B | 一等奖是什么？ | yī děng jiǎng shì shénme? | 1등 상품은 뭐예요?
+A | 一台最新款的手机！ | yì tái zuìxīn kuǎn de shǒujī! | 최신형 휴대폰 한 대입니다!
+
+@+ 이웃 갈등 중재
+A | 你说得有道理。我们先去物业了解一下规定的施工时间。 | nǐ shuō de yǒu dàolǐ. wǒmen xiān qù wùyè liǎojiě yíxià guīdìng de shīgōng shíjiān. | 일리 있네요. 먼저 관리사무소에 가서 정해진 공사 시간을 알아봐요.
+B | 我记得是工作日早上八点到晚上六点，周末不能施工。 | wǒ jìde shì gōngzuòrì zǎoshang bā diǎn dào wǎnshang liù diǎn, zhōumò bù néng shīgōng. | 평일 아침 8시부터 저녁 6시까지고, 주말엔 공사 금지로 알아요.
+A | 可他们上周六早上七点就开始了。 | kě tāmen shàng zhōuliù zǎoshang qī diǎn jiù kāishǐ le. | 근데 지난주 토요일 아침 7시에 시작했어요.
+B | 那就是违规了，可以让物业出面提醒。 | nà jiù shì wéiguī le, kěyǐ ràng wùyè chūmiàn tíxǐng. | 그럼 규정 위반이네요. 관리사무소가 나서서 경고하게 하면 돼요.
+A | 我们要不要直接去敲门？ | wǒmen yào bu yào zhíjiē qù qiāo mén? | 직접 문 두드리러 갈까요?
+B | 最好先通过物业，免得伤了邻里和气。 | zuìhǎo xiān tōngguò wùyè, miǎnde shāng le línlǐ héqì. | 이웃 사이 감정 상하지 않게 관리사무소를 먼저 통하는 게 좋아요.
+A | 好，那我写个情况说明交给物业。 | hǎo, nà wǒ xiě ge qíngkuàng shuōmíng jiāo gěi wùyè. | 좋아요, 그럼 상황 설명서를 써서 관리사무소에 낼게요.
+B | 我帮你一起签名。 | wǒ bāng nǐ yìqǐ qiānmíng. | 저도 같이 서명할게요.
+
+@+ 의료 관광 상담
+A | 太好了。全面体检大概需要多长时间？ | tài hǎo le. quánmiàn tǐjiǎn dàgài xūyào duō cháng shíjiān? | 잘됐네요. 종합 검진은 대략 얼마나 걸려요?
+B | 半天左右，早上八点开始，中午就能结束。 | bàn tiān zuǒyòu, zǎoshang bā diǎn kāishǐ, zhōngwǔ jiù néng jiéshù. | 반나절 정도요. 아침 8시에 시작하면 점심때 끝나요.
+A | 前一天需要注意什么？ | qián yì tiān xūyào zhùyì shénme? | 전날 주의할 게 있나요?
+B | 晚上十点以后不能吃东西，也不能喝水。 | wǎnshang shí diǎn yǐhòu bù néng chī dōngxi, yě bù néng hē shuǐ. | 밤 10시 이후엔 음식도 물도 드시면 안 돼요.
+A | 报告什么时候能拿到？ | bàogào shénme shíhou néng ná dào? | 결과지는 언제 받을 수 있어요?
+B | 一周内会发到您的邮箱，也可以邮寄到韩国。 | yì zhōu nèi huì fā dào nín de yóuxiāng, yě kěyǐ yóujì dào Hánguó. | 일주일 안에 메일로 보내 드리고, 한국으로 우편 발송도 가능해요.
+A | 费用是多少？ | fèiyòng shì duōshao? | 비용은 얼마예요?
+B | 基础套餐三千八，可以根据需要加项目。 | jīchǔ tàocān sānqiān bā, kěyǐ gēnjù xūyào jiā xiàngmù. | 기본 패키지가 3,800위안이고, 필요에 따라 항목을 추가할 수 있어요.
+
+@+ 중드 멜로: 이별
+B | 既然舍不得，为什么还要分开？ | jìrán shěbude, wèishénme hái yào fēnkāi? | 놓기 아쉽다면서 왜 헤어지려고 해?
+A | 因为你的未来在北京，而我必须留下来照顾我妈。 | yīnwèi nǐ de wèilái zài Běijīng, ér wǒ bìxū liú xiàlái zhàogù wǒ mā. | 네 미래는 베이징에 있고, 난 남아서 엄마를 돌봐야 하니까.
+B | 我们可以想办法，不是只有分手一条路。 | wǒmen kěyǐ xiǎng bànfǎ, bú shì zhǐ yǒu fēnshǒu yì tiáo lù. | 방법을 찾으면 돼. 헤어지는 것만이 길은 아니잖아.
+A | 我不想让你为了我放弃梦想。 | wǒ bù xiǎng ràng nǐ wèile wǒ fàngqì mèngxiǎng. | 나 때문에 네가 꿈을 포기하는 건 싫어.
+B | 那你有没有问过我，我的梦想里有没有你？ | nà nǐ yǒu méiyǒu wèn guo wǒ, wǒ de mèngxiǎng li yǒu méiyǒu nǐ? | 그럼 내 꿈 안에 네가 있는지 물어본 적 있어?
+A | 我…… | wǒ…… | 나…
+B | 别一个人做决定。这一次，我们一起想。 | bié yí ge rén zuò juédìng. zhè yí cì, wǒmen yìqǐ xiǎng. | 혼자 결정하지 마. 이번엔 같이 생각하자.
+
+@+ 공급망 리스크 회의
+A | 第二家供应商的质量能保证吗？ | dì èr jiā gōngyìngshāng de zhìliàng néng bǎozhèng ma? | 두 번째 공급업체 품질은 보장되나요?
+B | 我们已经做了三轮测试，合格率达到百分之九十八。 | wǒmen yǐjīng zuò le sān lún cèshì, hégé lǜ dádào bǎi fēn zhī jiǔshíbā. | 이미 세 차례 테스트를 했고, 합격률이 98%에 달합니다.
+A | 产能呢？能满足我们旺季的需求吗？ | chǎnnéng ne? néng mǎnzú wǒmen wàngjì de xūqiú ma? | 생산 능력은요? 성수기 수요를 맞출 수 있나요?
+B | 单独不行，但和现有供应商一起，完全没问题。 | dāndú bù xíng, dàn hé xiànyǒu gōngyìngshāng yìqǐ, wánquán méi wèntí. | 단독으론 안 되지만, 기존 업체와 함께라면 전혀 문제없습니다.
+A | 那订单比例怎么分配？ | nà dìngdān bǐlì zěnme fēnpèi? | 그럼 주문 비율은 어떻게 나누죠?
+B | 我建议七比三，以后根据表现调整。 | wǒ jiànyì qī bǐ sān, yǐhòu gēnjù biǎoxiàn tiáozhěng. | 7대 3을 제안하고, 이후 성과에 따라 조정하겠습니다.
+A | 好，就按这个方案执行。 | hǎo, jiù àn zhège fāng'àn zhíxíng. | 좋아요, 이 방안대로 실행합시다.
+B | 我下周和他们签框架协议。 | wǒ xià zhōu hé tāmen qiān kuàngjià xiéyì. | 다음 주에 그쪽과 기본 협약을 체결하겠습니다.
+
+@+ 명절 귀성
+A | 拼车是个好办法！你开得了夜路吗？ | pīnchē shì ge hǎo bànfǎ! nǐ kāi de liǎo yèlù ma? | 카풀 좋은 방법이다! 너 밤길 운전할 수 있어?
+B | 没问题，我们早点儿出发，避开高峰。 | méi wèntí, wǒmen zǎo diǎnr chūfā, bìkāi gāofēng. | 문제없어. 일찍 출발해서 러시아워를 피하자.
+A | 那就腊月二十八早上五点出发？ | nà jiù làyuè èrshíbā zǎoshang wǔ diǎn chūfā? | 그럼 섣달 28일 아침 5시에 출발할까?
+B | 好，路上带点儿吃的，服务区人太多了。 | hǎo, lùshang dài diǎnr chī de, fúwùqū rén tài duō le. | 좋아, 먹을 것 좀 챙기자. 휴게소는 사람이 너무 많아.
+A | 我妈做的饺子，我带一大盒！ | wǒ mā zuò de jiǎozi, wǒ dài yí dà hé! | 우리 엄마가 만든 만두 큰 통으로 가져갈게!
+B | 太好了，这次回家路上也有年味儿了。 | tài hǎo le, zhè cì huíjiā lùshang yě yǒu niánwèir le. | 좋다, 이번엔 귀성길에도 설 분위기가 나겠네.
+A | 一路平安，回家过个好年！ | yílù píng'ān, huíjiā guò ge hǎo nián! | 조심히 가서 좋은 설 보내자!
+B | 新年快乐，提前祝你！ | xīnnián kuàilè, tíqián zhù nǐ! | 미리 새해 복 많이 받아!
+
+@+ 오리지널 C-pop: 追光的人
+A | 这首歌很适合考试前听。 | zhè shǒu gē hěn shìhé kǎoshì qián tīng. | 이 노래 시험 전에 듣기 딱 좋다.
+B | 对，"每一次跌倒都是勋章"特别励志。 | duì, "měi yí cì diēdǎo dōu shì xūnzhāng" tèbié lìzhì. | 맞아, "넘어질 때마다 훈장"이라는 게 정말 힘이 돼.
+A | "追光的人"是什么意思？ | "zhuī guāng de rén" shì shénme yìsi? | "追光的人"은 무슨 뜻이야?
+B | 就是追求梦想、不放弃希望的人。 | jiù shì zhuīqiú mèngxiǎng, bú fàngqì xīwàng de rén. | 꿈을 좇고 희망을 포기하지 않는 사람이란 뜻이야.
+A | "就算……也……"这个句型我学会了。 | "jiùsuàn…… yě……" zhège jùxíng wǒ xué huì le. | "就算……也……" 문형은 이제 배웠어.
+B | 用它造个句子试试？ | yòng tā zào ge jùzi shìshi? | 그걸로 문장 하나 만들어 볼래?
+A | 就算明天下雨，我也要去爬山！ | jiùsuàn míngtiān xià yǔ, wǒ yě yào qù pá shān! | 내일 비가 와도 나는 등산 갈 거야!
+
+@+ 중드 사극: 충신의 간언
+B | ……你可知道，顶撞朕是什么下场？ | ……nǐ kě zhīdào, dǐngzhuàng zhèn shì shénme xiàchǎng? | …짐에게 대드는 게 어떤 결말인지 아느냐?
+A | 臣知道。但若因怕死而不言，那才是对陛下的不忠。 | chén zhīdào. dàn ruò yīn pà sǐ ér bù yán, nà cái shì duì bìxià de bù zhōng. | 신은 압니다. 하오나 죽음이 두려워 말하지 않는다면, 그것이야말로 폐하께 불충이옵니다.
+B | 好一个忠臣！那依你之见，该当如何？ | hǎo yí ge zhōngchén! nà yī nǐ zhī jiàn, gāi dāng rúhé? | 대단한 충신이로구나! 그럼 네 생각엔 어찌해야 하느냐?
+A | 先减免三年赋税，让百姓休养生息。 | xiān jiǎnmiǎn sān nián fùshuì, ràng bǎixìng xiūyǎng shēngxī. | 먼저 3년간 세금을 감면하여 백성이 쉬며 기력을 회복하게 하소서.
+B | 那宫殿的工程呢？ | nà gōngdiàn de gōngchéng ne? | 그럼 궁전 공사는?
+A | 待国库充盈之后，再议不迟。 | dài guókù chōngyíng zhīhòu, zài yì bù chí. | 국고가 넉넉해진 뒤에 다시 논의해도 늦지 않사옵니다.
+B | ……准奏。退朝！ | ……zhǔn zòu. tuì cháo! | …윤허하노라. 조회를 마친다!
+
+@+ 디지털 전환 제안
+B | 哪个部门的痛点最明显？ | nǎge bùmén de tòngdiǎn zuì míngxiǎn? | 어느 부서의 페인 포인트가 가장 뚜렷하죠?
+A | 财务部。现在每个月结账要花五天，全靠手工。 | cáiwù bù. xiànzài měi ge yuè jiézhàng yào huā wǔ tiān, quán kào shǒugōng. | 재무부요. 지금 매달 결산에 5일이 걸리는데, 전부 수작업이에요.
+B | 如果上线新系统，能缩短到多少？ | rúguǒ shàngxiàn xīn xìtǒng, néng suōduǎn dào duōshao? | 새 시스템을 도입하면 얼마나 줄일 수 있죠?
+A | 预计一天之内。员工可以把时间用在分析上。 | yùjì yì tiān zhīnèi. yuángōng kěyǐ bǎ shíjiān yòng zài fēnxī shang. | 하루 이내로 예상합니다. 직원들은 그 시간을 분석에 쓸 수 있어요.
+B | 效果很明显。投入大概多少？ | xiàoguǒ hěn míngxiǎn. tóurù dàgài duōshao? | 효과가 확실하네요. 투자는 대략 얼마죠?
+A | 第一期两百万，半年内可以收回成本。 | dì yī qī liǎngbǎi wàn, bàn nián nèi kěyǐ shōuhuí chéngběn. | 1단계 200만 위안이고, 반년 안에 비용을 회수할 수 있습니다.
+B | 好，下周的董事会你来做汇报。 | hǎo, xià zhōu de dǒngshìhuì nǐ lái zuò huìbào. | 좋아요, 다음 주 이사회에서 직접 보고하세요.
+
+@+ 노후 재테크 이야기
+A | 那你一般怎么分配？ | nà nǐ yìbān zěnme fēnpèi? | 그럼 넌 보통 어떻게 나눠?
+B | 一部分存定期，一部分买基金，还有一小部分买保险。 | yí bùfen cún dìngqī, yí bùfen mǎi jījīn, hái yǒu yì xiǎo bùfen mǎi bǎoxiǎn. | 일부는 정기예금, 일부는 펀드, 그리고 조금은 보험에 넣어.
+A | 股票呢？你碰吗？ | gǔpiào ne? nǐ pèng ma? | 주식은? 해?
+B | 碰一点儿，但不超过总资产的两成。 | pèng yìdiǎnr, dàn bù chāoguò zǒng zīchǎn de liǎng chéng. | 조금은 해. 근데 총자산의 20%는 안 넘겨.
+A | 你真是精打细算。 | nǐ zhēn shì jīng dǎ xì suàn. | 넌 정말 알뜰하게 계산하는구나.
+B | 年纪越大，越要稳一点儿。 | niánjì yuè dà, yuè yào wěn yìdiǎnr. | 나이 들수록 안정적이어야 해.
+A | 有道理。改天你帮我看看我的投资组合吧。 | yǒu dàolǐ. gǎitiān nǐ bāng wǒ kànkan wǒ de tóuzī zǔhé ba. | 일리 있다. 다음에 내 투자 구성 좀 봐 줘.
+B | 没问题，请我喝咖啡就行！ | méi wèntí, qǐng wǒ hē kāfēi jiù xíng! | 그래, 커피만 사!
+
+@+ 오리지널 중국 민요풍: 故乡的月
+A | 这首歌让我想起小时候外婆家。 | zhè shǒu gē ràng wǒ xiǎngqǐ xiǎoshíhou wàipó jiā. | 이 노래 들으니 어릴 적 외할머니 댁이 생각나.
+B | 院子里有槐树吗？ | yuànzi li yǒu huáishù ma? | 마당에 회화나무 있었어?
+A | 有一棵很老的，夏天我们在树下乘凉。 | yǒu yì kē hěn lǎo de, xiàtiān wǒmen zài shù xià chéngliáng. | 아주 오래된 게 하나 있었어. 여름엔 나무 밑에서 더위를 식혔지.
+B | "最暖的地方，叫做家"，好感人。 | "zuì nuǎn de dìfang, jiàozuò jiā", hǎo gǎnrén. | "가장 따뜻한 곳의 이름은 집", 너무 감동이다.
+A | 在外面越久，越懂这句话。 | zài wàimiàn yuè jiǔ, yuè dǒng zhè jù huà. | 밖에 오래 있을수록 이 말을 더 알겠어.
+B | 今年春节回家吗？ | jīnnián Chūnjié huíjiā ma? | 올해 춘절엔 집에 가?
+
+@+ 렌터카 사고 처리
+A | 好，我已经打开双闪了。警察多久能到？ | hǎo, wǒ yǐjīng dǎkāi shuāngshǎn le. jǐngchá duōjiǔ néng dào? | 네, 비상등은 이미 켰어요. 경찰은 얼마나 걸려요?
+B | 一般二十分钟左右。您先站到护栏外面，注意安全。 | yìbān èrshí fēnzhōng zuǒyòu. nín xiān zhàn dào hùlán wàimiàn, zhùyì ānquán. | 보통 20분 정도요. 먼저 가드레일 밖으로 나가서 안전에 주의하세요.
+A | 对方一直在骂人，我该怎么办？ | duìfāng yìzhí zài mà rén, wǒ gāi zěnme bàn? | 상대방이 계속 욕을 해요, 어떻게 해야 하죠?
+B | 别跟他争，用手机把现场拍下来，等警察处理。 | bié gēn tā zhēng, yòng shǒujī bǎ xiànchǎng pāi xiàlái, děng jǐngchá chǔlǐ. | 다투지 마시고 휴대폰으로 현장을 찍은 다음 경찰을 기다리세요.
+A | 租车公司那边也要通知吗？ | zūchē gōngsī nàbiān yě yào tōngzhī ma? | 렌터카 회사에도 알려야 하나요?
+B | 要，合同上有二十四小时救援电话。 | yào, hétong shang yǒu èrshísì xiǎoshí jiùyuán diànhuà. | 네, 계약서에 24시간 긴급 출동 번호가 있어요.
+A | 找到了。谢谢你，我冷静多了。 | zhǎo dào le. xièxie nǐ, wǒ lěngjìng duō le. | 찾았어요. 고마워요, 훨씬 침착해졌어요.
+B | 人没事最重要，其他交给保险公司。 | rén méishì zuì zhòngyào, qítā jiāo gěi bǎoxiǎn gōngsī. | 사람이 무사한 게 제일 중요해요. 나머진 보험사에 맡기세요.
+
+@+ 중드: 기업 인수전
+A | 利益？那些跟我一起熬夜创业的人，在你眼里只是数字吗？ | lìyì? nàxiē gēn wǒ yìqǐ áoyè chuàngyè de rén, zài nǐ yǎn li zhǐshì shùzì ma? | 이익? 나랑 같이 밤새며 창업한 사람들이 네 눈엔 숫자일 뿐이야?
+B | 我会给他们更高的薪水和更好的平台。 | wǒ huì gěi tāmen gèng gāo de xīnshui hé gèng hǎo de píngtái. | 더 높은 연봉과 더 좋은 무대를 줄 거야.
+A | 钱买不来忠诚。 | qián mǎi bù lái zhōngchéng. | 돈으로 충성은 못 사.
+B | 那就让我们看看，最后谁会留下来。 | nà jiù ràng wǒmen kànkan, zuìhòu shéi huì liú xiàlái. | 그럼 끝까지 누가 남는지 보자고.
+A | 你会后悔的。 | nǐ huì hòuhuǐ de. | 후회하게 될 거야.
+B | 我从来不做后悔的事。 | wǒ cónglái bú zuò hòuhuǐ de shì. | 난 후회할 일은 절대 안 해.
+A | 那我们法庭上见。 | nà wǒmen fǎtíng shang jiàn. | 그럼 법정에서 보자.
+B | 随时奉陪。 | suíshí fèngpéi. | 언제든 상대해 주지.
+
+@+ 자원봉사 경험
+B | 那你还会再去吗？ | nà nǐ hái huì zài qù ma? | 그럼 또 갈 거야?
+A | 会，我打算每年暑假都去一次。 | huì, wǒ dǎsuàn měinián shǔjià dōu qù yí cì. | 응, 매년 여름방학마다 한 번씩 갈 생각이야.
+B | 我也想参加，需要什么条件？ | wǒ yě xiǎng cānjiā, xūyào shénme tiáojiàn? | 나도 참가하고 싶은데, 무슨 조건이 필요해?
+A | 有耐心、身体好就行，教英语或者美术都可以。 | yǒu nàixīn, shēntǐ hǎo jiù xíng, jiāo Yīngyǔ huòzhě měishù dōu kěyǐ. | 인내심 있고 건강하면 돼. 영어나 미술을 가르쳐도 되고.
+B | 我可以教孩子们画画儿！ | wǒ kěyǐ jiāo háizimen huà huàr! | 나는 아이들한테 그림을 가르칠 수 있어!
+A | 太好了，孩子们一定会喜欢你的。 | tài hǎo le, háizimen yídìng huì xǐhuan nǐ de. | 잘됐다, 아이들이 분명 널 좋아할 거야.
+B | 那明年我们一起去！ | nà míngnián wǒmen yìqǐ qù! | 그럼 내년에 같이 가자!
+
+@+ 해외 법인장 취임사
+A | 我相信，只要我们上下一心，就没有克服不了的困难。 | wǒ xiāngxìn, zhǐyào wǒmen shàng xià yì xīn, jiù méiyǒu kèfú bù liǎo de kùnnan. | 우리가 위아래 한마음이 된다면 극복하지 못할 어려움은 없다고 믿습니다.
+A | 我的办公室大门随时向大家敞开，欢迎各位提出意见和建议。 | wǒ de bàngōngshì dàmén suíshí xiàng dàjiā chǎngkāi, huānyíng gèwèi tíchū yìjiàn hé jiànyì. | 제 사무실 문은 언제나 여러분께 열려 있으니, 의견과 제안을 환영합니다.
+B | 欢迎新总经理！我代表全体员工表示热烈欢迎！ | huānyíng xīn zǒngjīnglǐ! wǒ dàibiǎo quántǐ yuángōng biǎoshì rèliè huānyíng! | 새 법인장님을 환영합니다! 전 직원을 대표해 열렬히 환영합니다!
+A | 谢谢大家。下周开始，我会和每个部门单独座谈。 | xièxie dàjiā. xià zhōu kāishǐ, wǒ huì hé měi ge bùmén dāndú zuòtán. | 감사합니다. 다음 주부터 각 부서와 개별 간담회를 하겠습니다.
+B | 大家一定会积极参与的。 | dàjiā yídìng huì jījí cānyù de. | 모두 적극적으로 참여할 겁니다.
+A | 我的中文还不够好，请大家多多包涵。 | wǒ de Zhōngwén hái bú gòu hǎo, qǐng dàjiā duōduō bāohan. | 제 중국어가 아직 부족하니 너그럽게 봐 주세요.
+B | 您的中文已经很棒了！ | nín de Zhōngwén yǐjīng hěn bàng le! | 중국어 이미 아주 훌륭하세요!
+A | 谢谢。那我们一起开创新局面吧！ | xièxie. nà wǒmen yìqǐ kāichuàng xīn júmiàn ba! | 감사합니다. 그럼 함께 새로운 국면을 열어 갑시다!

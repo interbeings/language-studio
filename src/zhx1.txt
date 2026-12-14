@@ -1,0 +1,231 @@
+# 중국어 Lv1 장면 이어지는 대화
+@+ 오랜만에 만난 친구
+B | 你呢？工作顺利吗？ | nǐ ne? gōngzuò shùnlì ma? | 너는? 일은 잘돼?
+A | 挺好的，上个月刚升职。 | tǐng hǎo de, shàng ge yuè gāng shēngzhí. | 꽤 좋아, 지난달에 막 승진했어.
+B | 恭喜恭喜！得请客啊！ | gōngxǐ gōngxǐ! děi qǐngkè a! | 축하해! 한턱내야지!
+A | 没问题，你什么时候有空？ | méi wèntí, nǐ shénme shíhou yǒu kòng? | 문제없지, 너 언제 시간 돼?
+B | 这个周末吧。 | zhège zhōumò ba. | 이번 주말.
+A | 好，我们去吃烤鸭。 | hǎo, wǒmen qù chī kǎoyā. | 좋아, 오리구이 먹으러 가자.
+B | 太好了，就这么定了！ | tài hǎo le, jiù zhème dìng le! | 좋다, 그렇게 하자!
+
+@+ 택시 타기
+B | 您是来出差的吗？ | nín shì lái chūchāi de ma? | 출장 오셨어요?
+A | 对，我从韩国来的。 | duì, wǒ cóng Hánguó lái de. | 네, 한국에서 왔어요.
+B | 您的中文说得真不错！ | nín de Zhōngwén shuō de zhēn búcuò! | 중국어 정말 잘하시네요!
+A | 哪里哪里，还差得远呢。 | nǎli nǎli, hái chà de yuǎn ne. | 별말씀을요, 아직 멀었어요.
+B | 前面堵车，可能要多等一会儿。 | qiánmiàn dǔchē, kěnéng yào duō děng yíhuìr. | 앞에 차가 막혀서 좀 더 걸릴 수 있어요.
+A | 没关系，我不着急。 | méi guānxi, wǒ bù zháojí. | 괜찮아요, 급하지 않아요.
+B | 到了。一共四十五块。 | dào le. yígòng sìshíwǔ kuài. | 도착했어요. 모두 45위안이에요.
+
+@+ 커피 주문
+B | 要加糖吗？ | yào jiā táng ma? | 설탕 넣으세요?
+A | 不用，谢谢。 | búyòng, xièxie. | 괜찮아요, 감사해요.
+B | 在这儿喝还是带走？ | zài zhèr hē háishi dàizǒu? | 여기서 드세요, 가져가세요?
+A | 带走。可以扫码付款吗？ | dàizǒu. kěyǐ sǎo mǎ fùkuǎn ma? | 가져갈게요. QR 코드로 결제할 수 있어요?
+B | 可以，微信和支付宝都行。 | kěyǐ, Wēixìn hé Zhīfùbǎo dōu xíng. | 네, 위챗이랑 알리페이 다 돼요.
+A | 好的，我扫好了。 | hǎo de, wǒ sǎo hǎo le. | 네, 스캔했어요.
+B | 请稍等，马上就好。 | qǐng shāo děng, mǎshàng jiù hǎo. | 잠시만요, 금방 돼요.
+
+@+ 两只老虎 (호랑이 두 마리)
+A | 这首歌中国小朋友都会唱。 | zhè shǒu gē Zhōngguó xiǎopéngyou dōu huì chàng. | 이 노래는 중국 아이들 다 부를 줄 알아.
+B | 旋律好熟悉啊！ | xuánlǜ hǎo shúxi a! | 멜로디가 엄청 익숙하다!
+A | 对，和法国儿歌是一样的。 | duì, hé Fǎguó érgē shì yíyàng de. | 응, 프랑스 동요랑 똑같아.
+B | 为什么老虎没有耳朵？ | wèishénme lǎohǔ méiyǒu ěrduo? | 왜 호랑이가 귀가 없어?
+A | 哈哈，就是为了好玩儿。 | hāhā, jiù shì wèile hǎowánr. | 하하, 그냥 재미있으라고.
+B | 我们一起唱一遍吧！ | wǒmen yìqǐ chàng yí biàn ba! | 우리 같이 한 번 불러 보자!
+
+@+ 명함 교환
+B | 哪里，您太客气了。这是我的名片。 | nǎli, nín tài kèqi le. zhè shì wǒ de míngpiàn. | 별말씀을요. 제 명함입니다.
+A | 王经理在上海工作多久了？ | Wáng jīnglǐ zài Shànghǎi gōngzuò duōjiǔ le? | 왕 매니저님은 상하이에서 일하신 지 얼마나 되셨어요?
+B | 快十年了。您是第一次来上海吗？ | kuài shí nián le. nín shì dì yī cì lái Shànghǎi ma? | 거의 10년이요. 상하이는 처음이세요?
+A | 不是，我以前在这里工作过三年。 | bú shì, wǒ yǐqián zài zhèlǐ gōngzuò guo sān nián. | 아니요, 예전에 여기서 3년 일했어요.
+B | 难怪您中文这么好！ | nánguài nín Zhōngwén zhème hǎo! | 어쩐지 중국어를 잘하시더라고요!
+A | 以后还请多多关照。 | yǐhòu hái qǐng duōduō guānzhào. | 앞으로 잘 부탁드립니다.
+B | 互相关照！ | hùxiāng guānzhào! | 서로 잘 부탁해요!
+
+@+ 길 묻기
+A | 走路要多长时间？ | zǒulù yào duō cháng shíjiān? | 걸어서 얼마나 걸려요?
+B | 大概五分钟。 | dàgài wǔ fēnzhōng. | 대략 5분이요.
+A | 地铁站附近有银行吗？ | dìtiězhàn fùjìn yǒu yínháng ma? | 지하철역 근처에 은행 있어요?
+B | 有，就在地铁站对面。 | yǒu, jiù zài dìtiězhàn duìmiàn. | 있어요, 지하철역 바로 맞은편이에요.
+A | 太好了，非常感谢！ | tài hǎo le, fēicháng gǎnxiè! | 잘됐네요, 정말 감사합니다!
+B | 不客气。你是外国人吧？ | bú kèqi. nǐ shì wàiguó rén ba? | 천만에요. 외국인이시죠?
+A | 对，我是韩国人。 | duì, wǒ shì Hánguó rén. | 네, 한국 사람이에요.
+B | 欢迎来中国！ | huānyíng lái Zhōngguó! | 중국에 온 걸 환영해요!
+
+@+ 중드: 엄마의 전화
+B | 你上次也这么说。 | nǐ shàng cì yě zhème shuō. | 너 지난번에도 그렇게 말했잖아.
+A | 这次是真的，我吃了面条。 | zhè cì shì zhēn de, wǒ chī le miàntiáo. | 이번엔 진짜야, 국수 먹었어.
+B | 光吃面条怎么行？要多吃菜。 | guāng chī miàntiáo zěnme xíng? yào duō chī cài. | 국수만 먹으면 어떡해? 채소를 많이 먹어야지.
+A | 知道了，妈。 | zhīdào le, mā. | 알았어요, 엄마.
+B | 周末回家吃饭吧，我给你做红烧肉。 | zhōumò huíjiā chīfàn ba, wǒ gěi nǐ zuò hóngshāoròu. | 주말에 집에 와서 밥 먹어. 홍샤오러우 해 줄게.
+A | 好啊！我最喜欢吃您做的菜了。 | hǎo a! wǒ zuì xǐhuan chī nín zuò de cài le. | 좋아요! 엄마 음식이 제일 좋아요.
+B | 那早点儿睡，别太累了。 | nà zǎo diǎnr shuì, bié tài lèi le. | 그럼 일찍 자, 너무 무리하지 말고.
+
+@+ 호텔 체크인
+B | 您的房间在十二楼，这是房卡。 | nín de fángjiān zài shí'èr lóu, zhè shì fángkǎ. | 방은 12층이고, 이건 카드키예요.
+A | 早餐几点开始？ | zǎocān jǐ diǎn kāishǐ? | 조식은 몇 시에 시작해요?
+B | 早上七点到十点，在二楼餐厅。 | zǎoshang qī diǎn dào shí diǎn, zài èr lóu cāntīng. | 아침 7시부터 10시까지, 2층 식당에서요.
+A | 房间里有无线网吗？ | fángjiān li yǒu wúxiànwǎng ma? | 방에 와이파이 있어요?
+B | 有，密码在房卡套上。 | yǒu, mìmǎ zài fángkǎ tào shang. | 있어요, 비밀번호는 카드키 케이스에 있어요.
+A | 好的，谢谢。 | hǎo de, xièxie. | 네, 감사해요.
+B | 祝您入住愉快！ | zhù nín rùzhù yúkuài! | 즐거운 투숙 되세요!
+
+@+ 가격 흥정
+B | 那你说多少钱？ | nà nǐ shuō duōshao qián? | 그럼 얼마를 원하세요?
+A | 一百块怎么样？ | yìbǎi kuài zěnmeyàng? | 100위안 어때요?
+B | 一百太少了，一百五吧。 | yìbǎi tài shǎo le, yìbǎi wǔ ba. | 100은 너무 적어요, 150이요.
+A | 一百二，不行我就去别家看看。 | yìbǎi èr, bù xíng wǒ jiù qù bié jiā kànkan. | 120이요, 안 되면 다른 가게 볼게요.
+B | 好吧好吧，一百二卖给你。 | hǎo ba hǎo ba, yìbǎi èr mài gěi nǐ. | 알았어요, 120에 드릴게요.
+A | 谢谢老板！能给我一个袋子吗？ | xièxie lǎobǎn! néng gěi wǒ yí ge dàizi ma? | 고마워요 사장님! 봉투 하나 주실래요?
+B | 没问题，欢迎下次再来！ | méi wèntí, huānyíng xià cì zài lái! | 그럼요, 다음에 또 오세요!
+
+@+ 회의 시간 확인
+A | 需要准备什么资料？ | xūyào zhǔnbèi shénme zīliào? | 무슨 자료를 준비해야 해요?
+B | 上个月的销售报告。 | shàng ge yuè de xiāoshòu bàogào. | 지난달 판매 보고서요.
+A | 要做成PPT吗？ | yào zuò chéng PPT ma? | PPT로 만들어야 해요?
+B | 对，简单一点儿就行。 | duì, jiǎndān yìdiǎnr jiù xíng. | 네, 간단하게 하면 돼요.
+A | 会议大概开多长时间？ | huìyì dàgài kāi duō cháng shíjiān? | 회의는 대략 얼마나 해요?
+B | 一个小时左右。 | yí ge xiǎoshí zuǒyòu. | 한 시간 정도요.
+A | 好的，我今天下午做好发给你。 | hǎo de, wǒ jīntiān xiàwǔ zuò hǎo fā gěi nǐ. | 네, 오늘 오후에 만들어서 보내 드릴게요.
+B | 辛苦了！ | xīnkǔ le! | 수고해요!
+
+@+ 배달 주문
+A | 好主意！你要微辣还是中辣？ | hǎo zhǔyi! nǐ yào wēi là háishi zhōng là? | 좋은 생각! 약간 매운 거, 중간 매운 거?
+B | 微辣吧，我最近胃不太好。 | wēi là ba, wǒ zuìjìn wèi bú tài hǎo. | 약간 매운 거. 요즘 위가 별로 안 좋아.
+A | 再点一份锅包肉怎么样？ | zài diǎn yí fèn guōbāoròu zěnmeyàng? | 꿔바로우도 하나 더 시킬까?
+B | 好啊，我请客！ | hǎo a, wǒ qǐngkè! | 좋아, 내가 쏠게!
+A | 外卖大概要多久？ | wàimài dàgài yào duōjiǔ? | 배달은 대략 얼마나 걸려?
+B | 上面写着三十分钟。 | shàngmiàn xiězhe sānshí fēnzhōng. | 30분이라고 쓰여 있어.
+A | 太好了，我已经饿死了。 | tài hǎo le, wǒ yǐjīng è sǐ le. | 잘됐다, 나 배고파 죽겠어.
+B | 那我们先看个电影吧。 | nà wǒmen xiān kàn ge diànyǐng ba. | 그럼 먼저 영화 한 편 보자.
+
+@+ 중드 로맨스: 첫 만남
+B | 我也在这个部门，以后就是同事了。 | wǒ yě zài zhège bùmén, yǐhòu jiù shì tóngshì le. | 저도 이 부서예요. 앞으로 동료네요.
+A | 真巧！我叫林小雨。 | zhēn qiǎo! wǒ jiào Lín Xiǎoyǔ. | 정말 우연이네요! 저는 린샤오위예요.
+B | 我叫陈浩。有不懂的可以问我。 | wǒ jiào Chén Hào. yǒu bù dǒng de kěyǐ wèn wǒ. | 저는 천하오예요. 모르는 거 있으면 물어보세요.
+A | 太好了，谢谢你！ | tài hǎo le, xièxie nǐ! | 잘됐다, 고마워요!
+B | 中午一起吃饭吧，我带你认识一下大家。 | zhōngwǔ yìqǐ chīfàn ba, wǒ dài nǐ rènshi yíxià dàjiā. | 점심 같이 먹어요. 다른 사람들 소개해 줄게요.
+A | 好啊，那中午见！ | hǎo a, nà zhōngwǔ jiàn! | 좋아요, 그럼 점심때 봐요!
+B | 中午见。 | zhōngwǔ jiàn. | 점심때 봐요.
+
+@+ 小星星 (작은 별)
+A | 这首歌的旋律和英文版一样吧？ | zhè shǒu gē de xuánlǜ hé Yīngwén bǎn yíyàng ba? | 이 노래 멜로디가 영어판이랑 똑같지?
+B | 对，歌词是翻译过来的。 | duì, gēcí shì fānyì guòlái de. | 응, 가사는 번역된 거야.
+A | "亮晶晶"这个词真可爱。 | "liàng jīngjīng" zhège cí zhēn kě'ài. | "亮晶晶"이라는 단어 정말 귀엽다.
+B | 中文有很多这样的叠词。 | Zhōngwén yǒu hěn duō zhèyàng de diécí. | 중국어엔 이런 반복 단어가 많아.
+A | 比如"绿油油""红彤彤"？ | bǐrú "lǜyóuyóu" "hóngtóngtóng"? | 예를 들면 "绿油油", "红彤彤"?
+B | 没错！你学得真快。 | méicuò! nǐ xué de zhēn kuài. | 맞아! 진짜 빨리 배운다.
+
+@+ 식당에서 주문
+B | 要不要来点儿喝的？ | yào bu yào lái diǎnr hē de? | 마실 것 좀 드릴까요?
+A | 一瓶啤酒，要冰的。 | yì píng píjiǔ, yào bīng de. | 맥주 한 병이요, 차가운 걸로요.
+B | 好的。宫保鸡丁要辣一点儿吗？ | hǎo de. gōngbǎo jīdīng yào là yìdiǎnr ma? | 네. 궁바오지딩은 좀 맵게 할까요?
+A | 不要太辣，谢谢。 | bú yào tài là, xièxie. | 너무 맵지 않게요, 감사해요.
+B | 一共就这些吗？ | yígòng jiù zhèxiē ma? | 이게 전부인가요?
+A | 对，先这些吧。 | duì, xiān zhèxiē ba. | 네, 일단 이것만요.
+B | 好的，请稍等。 | hǎo de, qǐng shāo děng. | 네, 잠시만 기다려 주세요.
+
+@+ 날씨
+A | 那我们明天别出去了。 | nà wǒmen míngtiān bié chūqù le. | 그럼 우리 내일 나가지 말자.
+B | 可是我们约了去爬山啊。 | kěshì wǒmen yuē le qù pá shān a. | 근데 우리 등산 가기로 했잖아.
+A | 这么热，爬山会中暑的。 | zhème rè, pá shān huì zhòngshǔ de. | 이렇게 더운데 등산하면 더위 먹어.
+B | 说得也是。那去商场逛逛吧。 | shuō de yě shì. nà qù shāngchǎng guàngguang ba. | 그 말도 맞네. 그럼 쇼핑몰 구경 가자.
+A | 好主意，商场里有空调。 | hǎo zhǔyi, shāngchǎng li yǒu kōngtiáo. | 좋은 생각이야, 쇼핑몰엔 에어컨이 있잖아.
+B | 下周凉快了再去爬山。 | xià zhōu liángkuai le zài qù pá shān. | 다음 주에 시원해지면 등산 가자.
+A | 一言为定！ | yì yán wéi dìng! | 약속이야!
+B | 记得多喝水！ | jìde duō hē shuǐ! | 물 많이 마시는 거 잊지 마!
+
+@+ 동료에게 부탁
+A | 谢谢！打印十份，双面的。 | xièxie! dǎyìn shí fèn, shuāngmiàn de. | 고마워요! 10부, 양면으로요.
+B | 好的。要装订吗？ | hǎo de. yào zhuāngdìng ma? | 네. 철해야 하나요?
+A | 要，左上角订一下就行。 | yào, zuǒ shàngjiǎo dìng yíxià jiù xíng. | 네, 왼쪽 위만 찍어 주면 돼요.
+B | 没问题。打印机好像没纸了。 | méi wèntí. dǎyìnjī hǎoxiàng méi zhǐ le. | 문제없어요. 프린터에 종이가 없는 것 같아요.
+A | 纸在柜子里，第二层。 | zhǐ zài guìzi li, dì èr céng. | 종이는 캐비닛 두 번째 칸에 있어요.
+B | 找到了。十分钟以后给你。 | zhǎo dào le. shí fēnzhōng yǐhòu gěi nǐ. | 찾았어요. 10분 후에 드릴게요.
+A | 太感谢了，下次请你喝咖啡！ | tài gǎnxiè le, xià cì qǐng nǐ hē kāfēi! | 너무 고마워요, 다음에 커피 살게요!
+B | 一言为定！ | yì yán wéi dìng! | 약속이에요!
+
+@+ 감사와 사과
+A | 对不起，昨天我说话太冲了。 | duìbuqǐ, zuótiān wǒ shuōhuà tài chòng le. | 미안해, 어제 내가 말을 너무 세게 했어.
+B | 没关系，我也有不对的地方。 | méi guānxi, wǒ yě yǒu bú duì de dìfang. | 괜찮아, 나도 잘못한 부분이 있어.
+A | 你别生我的气了。 | nǐ bié shēng wǒ de qì le. | 나한테 화내지 마.
+B | 我早就不生气了。 | wǒ zǎo jiù bù shēngqì le. | 진작 화 다 풀렸어.
+A | 太好了！晚上一起吃饭吧？ | tài hǎo le! wǎnshang yìqǐ chīfàn ba? | 다행이다! 저녁에 같이 밥 먹을래?
+B | 好啊，这次我请你。 | hǎo a, zhè cì wǒ qǐng nǐ. | 좋아, 이번엔 내가 살게.
+A | 不行，我说了要请你的。 | bù xíng, wǒ shuō le yào qǐng nǐ de. | 안 돼, 내가 산다고 했잖아.
+B | 那下次轮到我。 | nà xià cì lún dào wǒ. | 그럼 다음엔 내 차례.
+
+@+ 중드 사극: 황제의 명령
+B | 遵旨！皇上还有什么吩咐？ | zūnzhǐ! huángshang hái yǒu shénme fēnfu? | 분부 받들겠습니다! 황상, 또 분부하실 일이 있으신지요?
+A | 宣丞相明日一早进宫。 | xuān chéngxiàng míngrì yìzǎo jìn gōng. | 승상에게 내일 아침 일찍 입궁하라 전하라.
+B | 奴才这就去办。 | núcai zhè jiù qù bàn. | 소인 당장 처리하겠습니다.
+A | 还有，今晚的事，不许对任何人说。 | hái yǒu, jīnwǎn de shì, bù xǔ duì rènhé rén shuō. | 그리고 오늘 밤 일은 누구에게도 말해선 안 된다.
+B | 奴才明白，绝不多嘴。 | núcai míngbai, jué bù duōzuǐ. | 소인 알겠사옵니다, 절대 입을 놀리지 않겠습니다.
+A | 退下吧。 | tuìxià ba. | 물러가라.
+B | 嗻！ | zhē! | 예!
+
+@+ 기차표 사기
+A | 二等座就行。有下午的车吗？ | èrděng zuò jiù xíng. yǒu xiàwǔ de chē ma? | 2등석이면 돼요. 오후 기차 있어요?
+B | 有，下午两点和四点的。 | yǒu, xiàwǔ liǎng diǎn hé sì diǎn de. | 있어요, 오후 2시랑 4시요.
+A | 两点的，靠窗的座位。 | liǎng diǎn de, kào chuāng de zuòwèi. | 2시 걸로, 창가 자리요.
+B | 好的，请出示一下护照。 | hǎo de, qǐng chūshì yíxià hùzhào. | 네, 여권 좀 보여 주세요.
+A | 给你。多少钱？ | gěi nǐ. duōshao qián? | 여기요. 얼마예요?
+B | 五百五十三块。 | wǔbǎi wǔshísān kuài. | 553위안이요.
+A | 从哪个口检票？ | cóng nǎge kǒu jiǎnpiào? | 몇 번 개찰구에서 검표해요?
+B | 十五号检票口，提前二十分钟进站。 | shíwǔ hào jiǎnpiàokǒu, tíqián èrshí fēnzhōng jìn zhàn. | 15번 개찰구요. 20분 전에 들어가세요.
+
+@+ 가족 소개
+A | 大家都这么说。她很喜欢画画儿。 | dàjiā dōu zhème shuō. tā hěn xǐhuan huà huàr. | 다들 그렇게 말해. 얘가 그림 그리기를 좋아해.
+B | 真的吗？你画了什么？ | zhēn de ma? nǐ huà le shénme? | 정말? 뭐 그렸어?
+A | 她画了我们一家人。 | tā huà le wǒmen yì jiā rén. | 우리 가족을 그렸어.
+B | 画得真好！你还会说中文吗？ | huà de zhēn hǎo! nǐ hái huì shuō Zhōngwén ma? | 정말 잘 그렸다! 중국어도 할 줄 알아?
+A | 她在学，会说"你好"和"谢谢"。 | tā zài xué, huì shuō "nǐ hǎo" hé "xièxie". | 배우는 중이야. "니하오"랑 "셰셰"는 해.
+B | 真聪明！来，给你一块糖。 | zhēn cōngming! lái, gěi nǐ yí kuài táng. | 정말 똑똑하다! 자, 사탕 하나 줄게.
+A | 快说谢谢阿姨。 | kuài shuō xièxie āyí. | 얼른 이모한테 고맙다고 해.
+B | 不客气，小宝贝！ | bú kèqi, xiǎo bǎobèi! | 천만에, 귀염둥이!
+
+@+ 静夜思 (고요한 밤의 그리움)
+A | 这首诗是李白写的，中国人从小就会背。 | zhè shǒu shī shì Lǐ Bái xiě de, Zhōngguó rén cóng xiǎo jiù huì bèi. | 이 시는 이백이 썼어. 중국 사람은 어릴 때부터 외워.
+B | 为什么他会想家？ | wèishénme tā huì xiǎng jiā? | 왜 고향을 그리워해?
+A | 因为他常常在外面旅行。 | yīnwèi tā chángcháng zài wàimiàn lǚxíng. | 자주 밖에서 떠돌았거든.
+B | 看到月亮就想起家乡，很浪漫。 | kàn dào yuèliang jiù xiǎngqǐ jiāxiāng, hěn làngmàn. | 달을 보면 고향이 생각난다니 낭만적이다.
+A | 中秋节的时候大家也会念这首诗。 | Zhōngqiū Jié de shíhou dàjiā yě huì niàn zhè shǒu shī. | 추석 때도 다들 이 시를 읊어.
+B | 我也要把它背下来！ | wǒ yě yào bǎ tā bèi xiàlái! | 나도 외워야지!
+
+@+ 약속 잡기
+A | 那就周六吧。几点？ | nà jiù zhōuliù ba. jǐ diǎn? | 그럼 토요일로 하자. 몇 시?
+B | 中午十二点怎么样？ | zhōngwǔ shí'èr diǎn zěnmeyàng? | 낮 12시 어때?
+A | 可以。我们吃什么？ | kěyǐ. wǒmen chī shénme? | 좋아. 뭐 먹을까?
+B | 火锅！好久没吃了。 | huǒguō! hǎojiǔ méi chī le. | 훠궈! 오랫동안 안 먹었어.
+A | 好，我来订位子。 | hǎo, wǒ lái dìng wèizi. | 좋아, 내가 자리 예약할게.
+B | 在哪儿见面？ | zài nǎr jiànmiàn? | 어디서 만나?
+A | 地铁站二号出口。 | dìtiězhàn èr hào chūkǒu. | 지하철역 2번 출구.
+B | 好，不见不散！ | hǎo, bú jiàn bú sàn! | 좋아, 꼭 만나자!
+
+@+ 중드 직장물: 지각
+B | 谢谢经理，我保证不会再迟到了。 | xièxie jīnglǐ, wǒ bǎozhèng bú huì zài chídào le. | 감사합니다 매니저님, 다시는 지각 안 하겠습니다.
+A | 你可以早点儿出门，或者坐地铁。 | nǐ kěyǐ zǎo diǎnr chūmén, huòzhě zuò dìtiě. | 좀 일찍 나오거나 지하철을 타.
+B | 好的，明天开始我坐地铁。 | hǎo de, míngtiān kāishǐ wǒ zuò dìtiě. | 네, 내일부터 지하철 탈게요.
+A | 九点的会议资料准备好了吗？ | jiǔ diǎn de huìyì zīliào zhǔnbèi hǎo le ma? | 9시 회의 자료는 준비됐어?
+B | 准备好了，我马上拿过来。 | zhǔnbèi hǎo le, wǒ mǎshàng ná guòlái. | 준비됐습니다, 바로 가져올게요.
+A | 快去吧，客户马上就到。 | kuài qù ba, kèhù mǎshàng jiù dào. | 빨리 가, 고객이 곧 도착해.
+B | 是！ | shì! | 네!
+
+@+ 환전
+A | 换一千美元。 | huàn yìqiān měiyuán. | 1,000달러 바꿀게요.
+B | 好的，请出示一下护照。 | hǎo de, qǐng chūshì yíxià hùzhào. | 네, 여권 보여 주세요.
+A | 给你。今天的汇率是多少？ | gěi nǐ. jīntiān de huìlǜ shì duōshao? | 여기요. 오늘 환율이 얼마예요?
+B | 一美元换七块一。 | yì měiyuán huàn qī kuài yī. | 1달러에 7.1위안이에요.
+A | 要手续费吗？ | yào shǒuxùfèi ma? | 수수료 있어요?
+B | 不要，我们免手续费。 | bú yào, wǒmen miǎn shǒuxùfèi. | 아니요, 수수료 없어요.
+A | 太好了。能给我一些零钱吗？ | tài hǎo le. néng gěi wǒ yìxiē língqián ma? | 잘됐네요. 잔돈도 좀 주실래요?
+B | 可以，请您点一下。 | kěyǐ, qǐng nín diǎn yíxià. | 네, 한번 세어 보세요.
+
+@+ 아침 출근길 수다
+A | 哈哈，那我请你喝杯咖啡吧。 | hāhā, nà wǒ qǐng nǐ hē bēi kāfēi ba. | 하하, 그럼 내가 커피 한 잔 살게.
+B | 太够意思了！ | tài gòu yìsi le! | 역시 의리 있다!
+A | 你在追什么剧？ | nǐ zài zhuī shénme jù? | 무슨 드라마 정주행하고 있어?
+B | 一部古装剧，特别好看。 | yí bù gǔzhuāng jù, tèbié hǎokàn. | 사극인데 엄청 재밌어.
+A | 有多少集？ | yǒu duōshao jí? | 몇 회짜리야?
+B | 六十集，我才看了一半。 | liùshí jí, wǒ cái kàn le yíbàn. | 60회. 이제 겨우 반 봤어.
