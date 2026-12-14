@@ -154,6 +154,9 @@ canvas.wave{width:100%;height:64px;display:block;border-radius:12px;background:#
 .hist{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 .hist:last-child{border-bottom:0}
 .badge{font-size:12px;font-weight:800;padding:3px 8px;border-radius:99px;color:#fff;flex:none}
+button.busy{animation:busy 1s ease-in-out infinite}
+@keyframes busy{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 25%,transparent);transform:scale(1.06)}}
+button:active{transform:scale(.95)}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#16172b;color:#fff;padding:11px 18px;border-radius:14px;font-size:14px;opacity:0;transition:all .25s;pointer-events:none;z-index:20;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .empty{text-align:center;padding:30px 10px;color:var(--sub)}
@@ -255,17 +258,33 @@ function nextUnit(l){return DATA[l].find(u=>stars(u.id)<MODES.length)||DATA[l][0
 let voices=[];function loadVoices(){try{voices=speechSynthesis.getVoices();}catch(e){}}
 if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
 function pickVoice(lang){const lc=lang.toLowerCase(),pre=lc.slice(0,2);const a=voices.filter(v=>v.lang&&v.lang.replace("_","-").toLowerCase()===lc);const b=a.length?a:voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(pre));return b.find(v=>/Google|Samantha|Siri|Natural|Premium|Enhanced|Kyoko|Ting|Microsoft/i.test(v.name))||b[0]||null;}
-const nativeDur={};let playing=false;
+const nativeDur={};let playing=false;const keepAlive=[];let ttsWarned=false;
+function ttsTip(msg){if(ttsWarned)return;ttsWarned=true;toast(msg);setTimeout(()=>ttsWarned=false,8000);}
 function speak(text,lang,rate){
   return new Promise(res=>{
-    if(!("speechSynthesis" in window)){toast("이 브라우저는 음성 재생을 지원하지 않아요");return res();}
-    const u=new SpeechSynthesisUtterance(text);const r=rate||S.rate;u.lang=lang;u.rate=r;const v=pickVoice(lang);if(v)u.voice=v;
-    let t0=0;u.onstart=()=>t0=performance.now();
-    u.onend=()=>{if(t0)nativeDur[text]=(performance.now()-t0)*r;res();};u.onerror=()=>res();
-    speechSynthesis.speak(u);
+    const SS=window.speechSynthesis;
+    if(!SS||!window.SpeechSynthesisUtterance){ttsTip("이 브라우저는 음성 재생을 지원하지 않아요. 크롬이나 사파리로 열어 주세요.");return res();}
+    const r=rate||S.rate;const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=r;
+    if(!voices.length)loadVoices();const v=pickVoice(lang);if(v)u.voice=v;
+    if(voices.length&&!v)ttsTip(`이 기기에 ${lang} 음성이 없어요. 기기 설정 > 텍스트 음성 변환(TTS)에서 해당 언어 음성을 추가해 주세요.`);
+    keepAlive.push(u);if(keepAlive.length>20)keepAlive.shift(); // 크롬: 참조가 없으면 onend가 사라지는 버그 방지
+    let t0=0,done=false;const fin=()=>{if(done)return;done=true;clearTimeout(w1);clearTimeout(w2);setBtnBusy(false);res();};
+    u.onstart=()=>{t0=performance.now();clearTimeout(w1);};
+    u.onend=()=>{if(t0)nativeDur[text]=(performance.now()-t0)*r;fin();};
+    u.onerror=e=>{if(e&&e.error&&!/interrupted|canceled/.test(e.error))ttsTip("음성 재생 오류: "+e.error+" — 잠시 후 다시 눌러 주세요.");fin();};
+    // 시작이 안 되면 안내 (무음 모드, 음성 엔진 멈춤 등)
+    const w1=setTimeout(()=>{if(!t0){try{SS.cancel();SS.resume();}catch(e){}ttsTip("소리가 안 나면: 📱 무음 모드 해제 · 볼륨 확인 · 다른 앱 소리 종료 후 다시 눌러 주세요.");fin();}},3500);
+    const w2=setTimeout(fin,4000+text.length*(lang==="en-US"?140:420)/r);
+    setBtnBusy(true);
+    const go=()=>{try{SS.resume();SS.speak(u);}catch(e){fin();}};
+    // 크롬: cancel 직후 바로 speak하면 소리가 사라지는 버그 → 잠깐 쉬었다 재생
+    if(performance.now()-lastCancel<150)setTimeout(go,150);else go();
   });
 }
-function stopSpeak(){try{speechSynthesis.cancel();}catch(e){}playing=false;}
+function stopSpeak(){try{const SS=window.speechSynthesis;if(SS&&(SS.speaking||SS.pending)){SS.cancel();lastCancel=performance.now();}}catch(e){}playing=false;}
+let busyBtn=null;let lastCancel=0;
+document.addEventListener("pointerdown",e=>{const b=e.target.closest&&e.target.closest("button");if(b)busyBtn=b;},true);
+function setBtnBusy(on){if(!busyBtn)return;busyBtn.classList.toggle("busy",on);if(!on)busyBtn=null;}
 const clean=s=>String(s).replace(/[~〜]/g,"").replace(/\(.*?\)|（.*?）/g,"").split(" / ")[0].trim();
 
 /* ================= 유틸 ================= */
