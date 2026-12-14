@@ -6,7 +6,21 @@ CAT_OK = set("DTBMSNI")
 
 def parse(lang):
     units = []
-    for f in sorted((ROOT / "src").glob(f"{lang}*.txt")):
+    ext = {}  # 확장 대사: "@+ 제목" 블록 → 해당 장면 뒤에 이어 붙임
+    for f in sorted((ROOT / "src").glob(f"{lang}x*.txt")):
+        cur_t = None
+        for n, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            line = raw.strip()
+            if not line or line.startswith("#"):
+                continue
+            if line.startswith("@+"):
+                cur_t = line[2:].strip(); ext.setdefault(cur_t, []); continue
+            parts = [p.strip() for p in line.split("|")]
+            want = 3 if lang == "en" else 4
+            if cur_t is None or len(parts) != want:
+                sys.exit(f"bad ext line {f.name}:{n}: {line}")
+            ext[cur_t].append({"s": parts[0], "t": parts[1], "ko": parts[2]} if lang == "en" else {"s": parts[0], "t": parts[1], "rd": parts[2], "ko": parts[3]})
+    for f in sorted(p for p in (ROOT / "src").glob(f"{lang}*.txt") if not p.name.startswith(f"{lang}x")):
         cur = None
         for n, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
@@ -36,6 +50,14 @@ def parse(lang):
             else:
                 l = {"s": parts[0], "t": parts[1], "ko": parts[2]} if lang == "en" else {"s": parts[0], "t": parts[1], "rd": parts[2], "ko": parts[3]}
                 cur["lines"].append(l)
+    titles = {u["title"] for u in units}
+    for t in ext:
+        if t not in titles:
+            sys.exit(f"ext title not found ({lang}): {t}")
+    for u in units:
+        u["lines"] += ext.get(u["title"], [])
+    short = [f'{u["title"]}({len(u["lines"])})' for u in units if len(u["lines"]) < 10]
+    print(f"  {lang}: {len(short)} scenes under 10 lines")
     for u in units:
         if not u["lines"] or len(u["keys"]) < 2:
             sys.exit(f"unit too small: {u['title']}")

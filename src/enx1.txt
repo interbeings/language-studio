@@ -1,0 +1,229 @@
+# 영어 Lv1 장면 이어지는 대화 (10문장 이상)
+@+ 아침 인사와 안부
+B | Did you sleep okay? | 잘 잤어?
+A | Not really. My neighbor's dog barked all night. | 별로. 옆집 개가 밤새 짖었어.
+B | Oh no. That's the worst. | 저런. 그거 최악이다.
+A | Tell me about it. How about you? | 내 말이. 너는?
+B | I slept great, but I missed my bus. | 난 잘 잤는데 버스를 놓쳤어.
+A | So we're both having a rough morning. | 그럼 우리 둘 다 힘든 아침이네.
+B | Let's grab two large coffees, then. | 그럼 큰 커피 두 잔 사자.
+A | Good idea. My treat today. | 좋은 생각. 오늘은 내가 살게.
+
+@+ 커피 주문하기
+A | Can I get your name for the order? | 주문하실 이름 알려 주시겠어요?
+B | It's Min. M-I-N. | 민이요. M-I-N.
+A | Would you like anything else? | 더 필요하신 건요?
+B | Do you have any muffins? | 머핀 있어요?
+A | Yes, blueberry and chocolate. | 네, 블루베리랑 초콜릿이요.
+B | One blueberry muffin, please. | 블루베리 머핀 하나 주세요.
+A | That'll be eight fifty. | 8달러 50센트입니다.
+B | Here you go. Keep the change. | 여기요. 잔돈은 됐어요.
+
+@+ 이름 묻기
+B | So, are you new here? | 그래서, 여기 처음이세요?
+A | Yes, I just joined the team this week. | 네, 이번 주에 팀에 막 들어왔어요.
+B | Welcome! Which team are you on? | 환영해요! 어느 팀이세요?
+A | Marketing. What about you? | 마케팅이요. 당신은요?
+B | I'm in sales, right next door. | 전 영업이에요, 바로 옆이요.
+A | Great. Then I'll see you around. | 좋네요. 그럼 자주 뵙겠네요.
+B | Definitely. Let's have lunch sometime. | 그럼요. 언제 점심 같이 해요.
+
+@+ 시트콤: 늦잠 잔 룸메이트
+B | What time is it? | 지금 몇 시야?
+A | It's already eight thirty. | 벌써 8시 반이야.
+B | What? My interview is at nine! | 뭐? 나 9시에 면접인데!
+A | I tried to wake you up three times. | 세 번이나 깨우려고 했어.
+B | Why didn't you try harder? | 왜 더 세게 안 깨웠어?
+A | Hey, don't blame me. Just get dressed! | 야, 내 탓 하지 마. 빨리 옷이나 입어!
+B | Where are my shoes? | 내 신발 어디 있어?
+A | Under the couch, where you always leave them. | 소파 밑에. 맨날 거기 두잖아.
+
+@+ Twinkle, Twinkle, Little Star
+A | I used to sing this song to my kids. | 우리 애들한테 이 노래 불러 줬었어.
+B | Me too! It's the first English song I learned. | 나도! 내가 처음 배운 영어 노래야.
+A | Did you know the words are over two hundred years old? | 가사가 200년도 넘었다는 거 알았어?
+B | Really? I had no idea. | 정말? 전혀 몰랐어.
+A | And the melody is the same as the ABC song. | 그리고 멜로디가 ABC 노래랑 똑같아.
+B | That's why it sounds so familiar! | 그래서 그렇게 익숙했구나!
+
+@+ 전화 받기
+B | I'm calling about the meeting next week. | 다음 주 회의 때문에 전화했어요.
+A | Sure. Is there a problem? | 네. 문제가 있나요?
+B | Can we move it to Thursday? | 목요일로 옮길 수 있을까요?
+A | Let me check my schedule. | 제 일정 확인해 볼게요.
+A | Thursday works for me. What time? | 목요일 괜찮아요. 몇 시요?
+B | How about two o'clock? | 2시 어때요?
+A | Perfect. I'll send you an invite. | 좋아요. 초대장 보내 드릴게요.
+
+@+ 길 묻기
+B | You're welcome. Are you a tourist? | 천만에요. 관광 오셨어요?
+A | Yes, I'm from Korea. | 네, 한국에서 왔어요.
+B | Welcome! Is this your first time here? | 환영해요! 여기 처음이세요?
+A | Yes, it is. The city is so big! | 네. 도시가 정말 크네요!
+B | You'll get used to it. Use the subway app. | 금방 익숙해질 거예요. 지하철 앱을 쓰세요.
+A | Good tip. Is the station far? | 좋은 팁이네요. 역은 멀어요?
+B | No, about five minutes on foot. | 아뇨, 걸어서 5분 정도예요.
+
+@+ 날씨 이야기
+A | Do you want to borrow my scarf? | 내 목도리 빌려줄까?
+B | Really? Thanks, you're a lifesaver. | 정말? 고마워, 덕분에 살았다.
+A | They say it'll snow tomorrow. | 내일 눈 온대.
+B | Seriously? It's only October! | 진짜? 아직 10월인데!
+A | I know. The weather is crazy this year. | 그러니까. 올해 날씨 이상해.
+B | I hope it's warm this weekend. | 이번 주말엔 따뜻했으면 좋겠다.
+A | Me too. I want to go hiking. | 나도. 등산 가고 싶어.
+B | Let's check the forecast later. | 이따가 일기예보 확인해 보자.
+
+@+ 로맨스: 첫 데이트 신청
+A | Great! Do you like Italian food? | 좋아! 이탈리아 음식 좋아해?
+B | I love it. Pasta is my favorite. | 정말 좋아해. 파스타가 제일 좋아.
+A | I know a nice place downtown. | 시내에 괜찮은 곳 알아.
+B | Sounds perfect. What time? | 완벽하네. 몇 시에?
+A | How about seven? I'll pick you up. | 7시 어때? 데리러 갈게.
+B | Okay. I'm looking forward to it. | 좋아. 기대된다.
+
+@+ 자기소개 (회사)
+B | Wow, that's a long time. Do you like it? | 와, 오래됐네요. 일은 마음에 드세요?
+A | Mostly. The people are great. | 대체로요. 사람들이 좋아요.
+B | What do you do there exactly? | 정확히 무슨 일을 하세요?
+A | I manage overseas investments. | 해외 투자를 관리해요.
+B | That sounds interesting. And busy! | 흥미롭네요. 바쁘겠어요!
+A | Very busy, especially at the end of the year. | 아주 바빠요, 특히 연말에요.
+B | I can imagine. Here's my business card. | 그렇겠네요. 제 명함이에요.
+
+@+ 호텔 체크인
+B | Thank you. You're in room 1204. | 감사합니다. 1204호입니다.
+A | What time is breakfast? | 조식은 몇 시예요?
+B | From six thirty to ten, on the second floor. | 6시 반부터 10시까지, 2층에서요.
+A | Is there free Wi-Fi? | 무료 와이파이 있어요?
+B | Yes. The password is on your key card. | 네. 비밀번호는 키카드에 있어요.
+A | And what time is checkout? | 그리고 체크아웃은 몇 시예요?
+B | Eleven a.m. Enjoy your stay! | 오전 11시입니다. 즐거운 시간 보내세요!
+
+@+ 마트에서
+A | Thanks. And where can I find the bread? | 고마워요. 빵은 어디 있어요?
+B | Right behind you, next to the bakery counter. | 바로 뒤쪽, 베이커리 카운터 옆이요.
+A | Oh, I see it. Are these on sale? | 아, 보이네요. 이거 할인 중이에요?
+B | Yes, buy one, get one free today. | 네, 오늘 하나 사면 하나 더 드려요.
+A | Great deal! I'll take two. | 좋은데요! 두 개 살게요.
+B | Do you need a bag? | 봉투 필요하세요?
+A | No, I brought my own. | 아뇨, 가져왔어요.
+B | Perfect. Have a nice day! | 좋아요. 좋은 하루 보내세요!
+
+@+ Row, Row, Row Your Boat
+A | This is a fun song to sing in a round. | 이 노래는 돌림노래로 부르면 재밌어.
+B | What's a round? | 돌림노래가 뭐야?
+A | One person starts, then the next joins a little later. | 한 사람이 시작하고, 다음 사람이 조금 늦게 따라 부르는 거야.
+B | Oh, like a canon in music class! | 아, 음악 시간의 캐논 같은 거구나!
+A | Exactly. Let's try it. You go first. | 맞아. 해 보자. 네가 먼저 해.
+B | Okay! Row, row, row your boat... | 좋아! 로우, 로우, 로우 유어 보트…
+
+@+ 액션 영화: 탈출
+B | We're on the fifth floor! | 여긴 5층이야!
+A | There's a fire escape outside. | 밖에 비상계단이 있어.
+B | Are you sure it's safe? | 안전한 거 확실해?
+A | No, but we don't have a choice. | 아니, 근데 선택지가 없어.
+B | I hear footsteps. They're coming! | 발소리가 들려. 오고 있어!
+A | Give me your hand. Jump on three. | 손 줘. 셋 하면 뛰어.
+B | One, two, three! | 하나, 둘, 셋!
+
+@+ 회의 시간 잡기
+A | Great. Where should we meet? | 좋아요. 어디서 만날까요?
+B | Conference room B, on the third floor. | 3층 B 회의실이요.
+A | Should I bring anything? | 뭐 가져가야 하나요?
+B | Just your laptop and the sales report. | 노트북이랑 매출 보고서만요.
+A | Got it. How long will it take? | 알겠어요. 얼마나 걸릴까요?
+B | About an hour, I think. | 한 시간 정도일 거예요.
+A | Okay. I'll block my calendar. | 좋아요. 일정 비워 둘게요.
+B | Thanks. See you tomorrow. | 고마워요. 내일 봬요.
+
+@+ 식당 예약
+A | That's fine. We'll wait. | 괜찮아요. 기다릴게요.
+B | Can I have a name, please? | 성함이 어떻게 되세요?
+A | Kim. Can we sit by the window? | 김이요. 창가 자리 될까요?
+B | I'll try my best. Would you like a drink at the bar? | 최대한 해 볼게요. 바에서 음료 한잔하시겠어요?
+A | Sure, that sounds nice. | 네, 좋네요.
+B | I'll call you when your table is ready. | 테이블 준비되면 불러 드릴게요.
+
+@+ 집안일 부탁
+A | Thanks. And can you feed the cat too? | 고마워. 그리고 고양이 밥도 줄래?
+B | Didn't you feed her this morning? | 아침에 안 줬어?
+A | I forgot. I was in a hurry. | 깜빡했어. 급했거든.
+B | Okay, I'll do it now. | 알았어, 지금 줄게.
+A | You're the best. I'll do the dishes. | 최고야. 설거지는 내가 할게.
+B | Deal. And don't forget the laundry. | 좋아. 빨래도 잊지 마.
+A | I won't. I'll fold it tonight. | 안 잊어. 오늘 밤에 갤게.
+B | Great teamwork! | 완벽한 팀워크네!
+
+@+ 코미디: 이상한 선물
+A | Very funny. Where did you even buy this? | 퍽이나 웃기다. 이거 대체 어디서 샀어?
+B | I knitted it myself. It took two weeks. | 내가 직접 떴어. 2주 걸렸어.
+A | Wait, you knit? Since when? | 잠깐, 너 뜨개질해? 언제부터?
+B | Since last month. It's my new hobby. | 지난달부터. 새 취미야.
+A | Okay, now I feel bad. Thank you, really. | 그래, 이제 미안하네. 진짜 고마워.
+B | So... are you getting a cat? | 그래서… 고양이 키울 거야?
+
+@+ 이메일 확인
+A | Thanks. Did you see the attachment? | 고마워요. 첨부파일 보셨어요?
+B | Not yet. Is it the new price list? | 아직요. 새 가격표예요?
+A | Yes, and the contract draft. | 네, 그리고 계약서 초안이요.
+B | Okay. I'll look at both this morning. | 알겠어요. 오늘 오전에 둘 다 볼게요.
+A | Please check page three carefully. | 3페이지를 꼼꼼히 봐 주세요.
+B | Is there a problem with it? | 문제가 있어요?
+A | The delivery date changed. | 납품일이 바뀌었어요.
+B | Got it. I'll let you know if I have questions. | 알겠어요. 궁금한 거 있으면 알려 드릴게요.
+
+@+ 공항 체크인
+B | Your bag is twenty-five kilos. That's okay. | 가방이 25킬로네요. 괜찮아요.
+A | Great. Which gate do I go to? | 좋네요. 어느 게이트로 가요?
+B | Gate thirty-two. Boarding starts at ten fifteen. | 32번 게이트요. 탑승은 10시 15분에 시작해요.
+A | Is the flight on time? | 비행기 정시 출발해요?
+B | Yes, right on schedule. | 네, 정시예요.
+A | Thank you. Where's the security check? | 감사해요. 보안 검색대는 어디예요?
+B | Straight ahead and to the left. Have a nice flight! | 쭉 가서 왼쪽이에요. 즐거운 비행 되세요!
+
+@+ 약속 취소
+A | Thanks for understanding. How about Saturday? | 이해해 줘서 고마워. 토요일 어때?
+B | Saturday morning is fine. | 토요일 오전 괜찮아.
+A | Great. Same café? | 좋아. 같은 카페?
+B | Sure. Is everything okay, though? | 그래. 근데 별일 없는 거지?
+A | Yeah, my mom just needs help moving some furniture. | 응, 엄마가 가구 옮기는 걸 도와달래.
+B | Oh, go help her. Family first. | 아, 가서 도와드려. 가족이 먼저지.
+A | Thanks. I'll make it up to you. | 고마워. 꼭 보답할게.
+B | You'd better buy the coffee, then! | 그럼 커피는 네가 사!
+
+@+ 가족 드라마: 엄마의 잔소리
+B | I'm just busy with work. | 그냥 일이 바빠서 그래.
+A | Busy is not an excuse to skip meals. | 바쁜 건 밥 거를 핑계가 안 돼.
+B | Okay, okay. I'll eat more. | 알았어, 알았어. 더 먹을게.
+A | I made your favorite soup. Take some home. | 네가 좋아하는 국 끓였어. 좀 가져가.
+B | Thanks, Mom. You didn't have to. | 고마워요, 엄마. 안 그래도 되는데.
+A | And call me more often. | 그리고 전화 좀 자주 해.
+B | I will. I promise. | 할게. 약속해.
+
+@+ My Bonnie Lies over the Ocean
+A | This song is from Scotland, isn't it? | 이 노래 스코틀랜드 노래지?
+B | Yes. "Bonnie" means beautiful there. | 맞아. 거기서 "bonnie"는 아름답다는 뜻이야.
+A | So she's singing about someone far away. | 그러니까 멀리 있는 사람에 대해 노래하는 거구나.
+B | Right. It's a song about missing someone. | 맞아. 누군가를 그리워하는 노래야.
+A | It's sad, but the melody is cheerful. | 슬픈데 멜로디는 밝네.
+B | That's what makes it easy to sing along. | 그래서 따라 부르기 쉬운 거야.
+A | Bring back, bring back... | 브링 백, 브링 백…
+
+@+ 동료에게 도움 요청
+B | Sure. Hmm, the font is a little small. | 그럼요. 음, 글씨가 좀 작네요.
+A | Really? Should I make it bigger? | 그래요? 더 크게 할까요?
+B | Yes, and maybe use fewer words. | 네, 그리고 글자 수를 좀 줄이고요.
+A | Good point. Anything else? | 좋은 지적이에요. 또 있어요?
+B | The chart is great. Keep that. | 차트는 좋아요. 그건 그대로 두세요.
+A | Thanks. Can you check it again later? | 고마워요. 이따 다시 봐 줄래요?
+B | Of course. Just send it to me. | 물론이죠. 보내 주세요.
+
+@+ 택시 타기
+B | Is this your first time in New York? | 뉴욕 처음이세요?
+A | Yes. I'm here on business. | 네. 출장 왔어요.
+B | How long are you staying? | 얼마나 계세요?
+A | Just three days. | 3일만요.
+B | You should try a real New York bagel. | 진짜 뉴욕 베이글 꼭 드셔 보세요.
+A | Any recommendations? | 추천하는 곳 있어요?
+B | There's a great place right next to your hotel. | 호텔 바로 옆에 아주 좋은 곳이 있어요.

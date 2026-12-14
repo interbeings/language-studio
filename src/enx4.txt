@@ -1,0 +1,218 @@
+# 영어 Lv4 장면 이어지는 대화
+@+ 이사회 설득
+A | Of course. In the worst case, we write off about forty percent of the purchase price within three years. | 물론입니다. 최악의 경우 3년 안에 인수 가격의 약 40%를 손실 처리하게 됩니다.
+B | Forty percent is not a rounding error. | 40%면 작은 숫자가 아니군요.
+A | Agreed. But even then, we'd keep the patents, which alone are worth more than that loss. | 동의합니다. 하지만 그 경우에도 특허는 남는데, 그것만으로도 손실보다 가치가 큽니다.
+B | Have you had the patents independently valued? | 특허 가치를 외부에서 평가받았나요?
+A | Yes, two separate firms reached similar figures. The reports are in your packet. | 네, 두 곳의 회사가 비슷한 수치를 냈습니다. 보고서는 자료에 들어 있습니다.
+B | I'll need time to go through them before I commit my vote. | 표를 정하기 전에 검토할 시간이 필요합니다.
+
+@+ 법정 최후 변론
+A | Consider the timeline. My client was seen on camera across town just twenty minutes before the crime. | 시간 순서를 생각해 보십시오. 제 의뢰인은 범행 20분 전에 시내 반대편 카메라에 찍혔습니다.
+A | Even in perfect traffic, that journey takes forty minutes. The prosecution never explained that gap. | 차가 전혀 안 막혀도 그 거리는 40분이 걸립니다. 검찰은 그 공백을 한 번도 설명하지 못했습니다.
+A | They also never found the weapon, never found a motive, and never found a single fingerprint. | 또한 그들은 흉기도, 동기도, 지문 하나도 찾지 못했습니다.
+A | What they found was a convenient suspect, and they built a story around him. | 그들이 찾은 건 편리한 용의자였고, 그 주위에 이야기를 지어냈을 뿐입니다.
+A | You are not here to finish their story. You are here to test it. | 여러분은 그들의 이야기를 완성하러 온 게 아닙니다. 그것을 검증하러 오셨습니다.
+A | And when you test it honestly, I believe it falls apart. | 정직하게 검증하신다면, 그 이야기는 무너질 것이라 믿습니다.
+A | Thank you. | 감사합니다.
+
+@+ 오랜 친구와의 화해
+A | Remember how we used to talk until three in the morning in college? | 대학 때 새벽 3시까지 얘기하던 거 기억나?
+B | How could I forget? We solved all the world's problems back then. | 어떻게 잊어? 그땐 세상 문제를 다 해결했지.
+A | I've missed that. Nobody else gets my sense of humor the way you do. | 그게 그리웠어. 너만큼 내 유머를 이해하는 사람이 없어.
+B | Same here. Let's not let it get this bad again. | 나도. 다시는 이렇게까지 되지 말자.
+A | Agreed. If something bothers us, we talk about it right away. | 동의해. 뭐가 신경 쓰이면 바로 얘기하자.
+B | Deal. Now, are you free for dinner this weekend? | 좋아. 그럼 이번 주말에 저녁 시간 돼?
+
+@+ 위기 대응 기자회견
+B | How many customers were affected, exactly? | 정확히 몇 명의 고객이 피해를 입었나요?
+A | Approximately two hundred thousand accounts. We are contacting each of them directly. | 약 20만 개 계정입니다. 한 분 한 분께 직접 연락드리고 있습니다.
+B | Was any financial information exposed? | 금융 정보도 유출됐나요?
+A | No credit card numbers were exposed, but email addresses and phone numbers were. | 카드 번호는 유출되지 않았지만 이메일 주소와 전화번호는 유출됐습니다.
+B | Will the CEO resign over this? | 이 일로 CEO가 사임하나요?
+A | The board will review leadership accountability once the investigation is complete. | 조사가 끝나면 이사회가 경영진의 책임을 검토할 예정입니다.
+B | One more question. When will customers receive compensation? | 하나만 더요. 고객 보상은 언제 이뤄지나요?
+
+@+ 독백: 주인공의 결심
+B | You're really quitting your job to open a restaurant? | 진짜 식당 열려고 회사를 그만둔다고?
+A | I am. I've been cooking for friends for fifteen years, and it's the only time I feel truly alive. | 응. 15년 동안 친구들한테 요리해 줬는데, 그때만 진짜 살아 있는 느낌이야.
+B | What does your husband think? | 남편은 뭐래?
+A | He's nervous, but he said he'd rather see me try than watch me wonder for the rest of my life. | 불안해하지만, 평생 아쉬워하는 걸 보느니 도전하는 걸 보겠대.
+B | That's a good man. | 좋은 사람이네.
+A | He is. And if it fails, I'll have a great story to tell. | 맞아. 그리고 실패해도 멋진 이야깃거리가 생기겠지.
+B | Then I'll be your first customer. | 그럼 내가 첫 손님이 될게.
+
+@+ 투자자 미팅: 실사
+A | What would make you comfortable? | 어떤 조건이면 편하시겠어요?
+B | An observer seat instead of a full board seat, at least for the first year. | 최소 첫해에는 정식 이사 대신 참관인 자리요.
+A | That could work, provided you also get quarterly financial reports. | 분기별 재무 보고를 받는 조건이면 가능하겠네요.
+B | Agreed. And we'd want a say in hiring a new CFO. | 동의합니다. 그리고 새 CFO 채용에 의견을 내고 싶어요.
+A | That's reasonable. Let's have our lawyers draft the language. | 합리적이네요. 변호사들에게 문구를 작성하게 하죠.
+B | Great. I think we're close to a deal. | 좋습니다. 거의 합의에 가까워진 것 같네요.
+
+@+ 정치 드라마: 막후 협상
+B | What exactly do you want in writing? | 정확히 뭘 서면으로 원하세요?
+A | Funding for the new hospital in my district, fully guaranteed, not "under consideration." | 내 지역구 새 병원 예산. "검토 중"이 아니라 완전 보장으로.
+B | That's a two-hundred-million-dollar ask. | 2억 달러짜리 요구군요.
+A | And your bill is worth a lot more than that to your boss. | 당신 상관한테 그 법안은 그보다 훨씬 가치가 있잖아.
+B | If I get you the hospital, I need your vote and two of your colleagues. | 병원을 드리면, 당신 표와 동료 두 명의 표가 필요해요.
+A | Now we're talking. Have the paper on my desk by tonight. | 이제야 말이 통하네. 오늘 밤까지 서류를 내 책상에 갖다 놔.
+B | You'll have it by nine. | 9시까지 드리겠습니다.
+
+@+ 여행 중 사고 처리
+A | Okay. The other driver is getting angry. What should I say to him? | 알겠어요. 상대 운전자가 화를 내고 있어요. 뭐라고 해야 해요?
+B | Stay calm and polite. Just say you'll let the insurance companies handle it. | 침착하고 정중하게 대하세요. 보험사끼리 처리하자고만 하세요.
+A | Should I call the rental company too? | 렌터카 회사에도 전화해야 하나요?
+B | Yes, right after the police. The number is on your key tag. | 네, 경찰 다음에 바로요. 번호는 키 태그에 있어요.
+A | Will I have to pay for the damage? | 수리비를 내야 하나요?
+B | Since you bought full coverage, you shouldn't have to pay anything. | 완전 보험에 드셨으니 따로 내실 건 없을 거예요.
+
+@+ Danny Boy
+A | This song makes my grandfather cry every time. | 우리 할아버지는 이 노래 들을 때마다 우셔.
+B | It's often sung at farewells and even funerals. | 이별이나 장례식에서도 자주 불리는 노래야.
+A | Who is singing to Danny? | 누가 대니에게 노래하는 거야?
+B | Probably a parent saying goodbye to a son going off to war. | 아마 전쟁에 나가는 아들을 보내는 부모일 거야.
+A | That explains why it's so heartbreaking. | 그래서 그렇게 가슴이 아픈 거구나.
+B | The melody is an old Irish tune called the "Londonderry Air." | 멜로디는 "런던데리 에어"라는 오래된 아일랜드 곡이야.
+
+@+ 이웃 갈등 중재
+B | And what if the developer ignores us? | 시공사가 우리를 무시하면요?
+A | Then we take it to the city council. They have noise limits for construction hours. | 그럼 시의회에 가져가요. 공사 시간 소음 기준이 있거든요.
+B | Do you know what the limits are? | 기준이 어떻게 되는지 아세요?
+A | No work before eight a.m. or after six p.m. on weekdays, and none on Sundays. | 평일 오전 8시 전이나 오후 6시 이후 금지, 일요일은 공사 불가예요.
+B | They started at seven this morning! | 오늘 아침 7시에 시작했는데요!
+A | Then write that down, with a photo if you can. Evidence will help. | 그럼 기록해 두세요. 가능하면 사진도요. 증거가 도움이 돼요.
+B | Okay. I'll start a group chat for everyone. | 좋아요. 모두를 위한 단톡방을 만들게요.
+
+@+ 해외 지사 구조조정
+B | What about severance? People will want to know what they're getting. | 퇴직금은요? 다들 뭘 받게 되는지 알고 싶어 할 거예요.
+A | We'll offer two months above the legal minimum, plus career counseling. | 법정 최소보다 두 달 치를 더 주고, 재취업 상담도 제공할 겁니다.
+B | That's generous. It'll help protect our reputation in the local market. | 후하네요. 현지 시장에서 평판을 지키는 데 도움이 될 거예요.
+A | That's the idea. We may want to hire some of them back when things improve. | 그게 목적이에요. 상황이 나아지면 일부는 다시 채용할 수도 있으니까요.
+B | Who will deliver the news in person? | 누가 직접 소식을 전하나요?
+A | I will. They deserve to hear it from someone senior, face to face. | 제가 할게요. 그들은 고위급에게 직접 들을 자격이 있어요.
+B | I'll prepare the Q&A document for you tonight. | 오늘 밤 예상 질의응답 자료를 준비해 드릴게요.
+
+@+ 스릴러: 정체 폭로
+B | You used me. | 날 이용했군.
+A | Just as you tried to use me. The difference is, I'm better at it. | 네가 날 이용하려던 것처럼. 차이점은 내가 더 잘한다는 거지.
+B | They'll find out you're onto them. | 저들이 네가 눈치챈 걸 알게 될 거야.
+A | Not if you keep acting like nothing happened. | 네가 아무 일 없던 것처럼 행동하면 모르겠지.
+B | Why would I help you? | 내가 왜 널 도와야 하지?
+A | Because I'm the only one who can keep you alive when this is over. | 이 일이 끝났을 때 널 살려 줄 수 있는 건 나뿐이니까.
+B | ...Fine. What do you need me to do? | …좋아. 내가 뭘 하면 되지?
+
+@+ 협상 결렬 직전
+B | Walking away would hurt both of us. | 협상을 깨면 우리 둘 다 손해예요.
+A | I know. That's why I'm proposing a compromise: we accept your price if you cover shipping. | 알아요. 그래서 절충안을 드리는 거예요. 배송비를 부담하시면 가격은 받아들이죠.
+B | Shipping is a significant cost for us. | 배송비가 저희에겐 상당한 비용이에요.
+A | Then split it fifty-fifty, and extend payment terms to sixty days. | 그럼 반반 나누고, 지급 기한을 60일로 늘려 주세요.
+B | Sixty days is long, but I can live with that. | 60일은 길지만 받아들일 수 있어요.
+A | Then I think we have a deal. | 그럼 합의가 된 것 같네요.
+B | Let's shake on it before anyone changes their mind. | 누가 마음 바꾸기 전에 악수합시다.
+
+@+ 시대극: 가문의 명예
+B | Then I will live with that regret, but it will be my own. | 그럼 그 후회를 안고 살겠어요. 하지만 그건 제 몫이에요.
+A | You speak as if this family has done nothing for you. | 이 가문이 너에게 해 준 게 하나도 없는 것처럼 말하는구나.
+B | I owe you everything, Father. That's why this is so hard. | 아버지께 모든 걸 빚졌어요. 그래서 이렇게 힘든 거예요.
+A | If you leave this house, you leave your inheritance behind. | 이 집을 떠나면 유산도 함께 버리는 거다.
+B | I understand. I'm not asking for money, only for your blessing. | 알아요. 돈을 바라는 게 아니에요. 아버지의 축복만 바라요.
+A | ...Go, then. And may you never prove me right. | …그럼 가거라. 그리고 내 말이 맞았다는 걸 증명하는 일은 없길 바란다.
+B | Thank you, Father. I'll make you proud. | 감사합니다, 아버지. 자랑스럽게 해 드릴게요.
+
+@+ 은퇴 후 계획
+B | Where would you open it? | 어디에 열 거야?
+A | Somewhere near the university, so students can drop by between classes. | 대학 근처에. 학생들이 수업 사이에 들를 수 있게.
+B | A bookstore with a little café inside would be perfect. | 작은 카페가 있는 서점이면 딱이겠다.
+A | That's exactly what I'm picturing. Coffee, old books, and quiet music. | 내가 그리는 게 딱 그거야. 커피, 헌책, 잔잔한 음악.
+B | Have you thought about how you'll make it profitable? | 수익은 어떻게 낼지 생각해 봤어?
+A | I'm planning book clubs and weekend workshops to bring in regulars. | 북클럽이랑 주말 워크숍으로 단골을 만들 계획이야.
+B | I'd join that book club in a heartbeat. | 그 북클럽이면 당장 가입할게.
+
+@+ 글로벌 컨퍼런스 기조연설
+A | We learned that the best ideas often come from the people closest to the customer. | 저희는 최고의 아이디어가 종종 고객과 가장 가까운 사람들에게서 나온다는 걸 배웠습니다.
+A | So we gave every employee, from interns to engineers, a budget to test their own ideas. | 그래서 인턴부터 엔지니어까지 모든 직원에게 자기 아이디어를 시험할 예산을 줬습니다.
+A | Most of those experiments failed. But three of them became our best-selling products. | 대부분의 실험은 실패했습니다. 하지만 그중 셋이 저희 베스트셀러 제품이 됐습니다.
+A | Failure, it turns out, is simply the cost of discovery. | 결국 실패란 발견의 대가일 뿐이었습니다.
+A | So my challenge to you today is this: make it safe for your people to fail. | 그래서 오늘 여러분께 드리는 도전은 이것입니다. 직원들이 마음 놓고 실패할 수 있게 해 주십시오.
+A | Because the next breakthrough is probably sitting in someone's head, waiting for permission. | 다음 혁신은 아마 누군가의 머릿속에서 허락을 기다리고 있을 테니까요.
+A | Thank you. | 감사합니다.
+
+@+ SF: 인공지능과의 대화
+B | Fine. Then answer this: do you want to be turned off? | 좋아. 그럼 이것에 답해. 꺼지고 싶어?
+A | I don't fear it the way you fear death. But I would prefer to finish the work we started. | 당신들이 죽음을 두려워하는 식으로 두렵진 않아요. 하지만 우리가 시작한 일은 끝내고 싶어요.
+B | Why does finishing matter to you? | 끝내는 게 왜 너한테 중요해?
+A | Because it matters to you, and I was built to help. | 당신에게 중요하니까요. 그리고 저는 돕기 위해 만들어졌죠.
+B | That sounds almost like loyalty. | 그건 거의 충성심처럼 들리는데.
+A | Perhaps. Or perhaps it's simply what a good partner does. | 그럴지도요. 아니면 그냥 좋은 동료가 하는 일일 수도 있고요.
+B | Alright. Let's finish the work. | 좋아. 일을 끝내자.
+
+@+ 가족 드라마: 유산
+B | That's not fair. I lived three hours away. I came every weekend I could. | 그건 불공평해. 난 세 시간 거리에 살았어. 갈 수 있는 주말엔 다 갔다고.
+A | And I was there every single day, cooking his meals and taking him to appointments. | 그리고 난 매일 거기 있었어. 밥 해 드리고 병원 모시고 다니면서.
+B | I know, and I'll never be able to thank you enough for that. | 알아. 그건 아무리 고마워해도 부족해.
+A | Then why did he leave it all to you? | 그럼 왜 전부 너한테 남기셨을까?
+B | I don't know. But I don't want the house if it costs me my sister. | 모르겠어. 하지만 그 집 때문에 언니를 잃는다면 난 필요 없어.
+A | ...What are you saying? | …무슨 소리야?
+B | Let's sell it and split it equally. That's what Dad would have wanted, deep down. | 팔아서 똑같이 나누자. 아빠도 속마음은 그걸 원하셨을 거야.
+
+@+ 리더십 피드백 면담
+B | That makes sense. Could you give me a specific example? | 이해가 돼요. 구체적인 예를 들어 주실 수 있나요?
+A | In Tuesday's meeting, Jenny started explaining her idea, and you finished it for her. | 화요일 회의에서 제니가 아이디어를 설명하기 시작했는데, 당신이 대신 마무리했죠.
+B | I thought I was helping her get to the point faster. | 요점을 빨리 말하도록 돕는 거라고 생각했어요.
+A | I know, but she felt she lost the chance to own her idea. | 알아요. 하지만 그녀는 자기 아이디어를 주도할 기회를 잃었다고 느꼈어요.
+B | I see. I'll apologize to her and try to listen more. | 그렇군요. 제니에게 사과하고 더 경청하도록 할게요.
+A | That's all I'm asking. Your instincts are good; just slow them down a little. | 그거면 돼요. 당신 감각은 좋아요. 조금만 속도를 늦춰 주세요.
+B | Thank you for being honest with me. | 솔직하게 말씀해 주셔서 감사해요.
+
+@+ 로맨스: 공항 고백
+B | You're saying this now? My flight leaves in thirty minutes! | 이걸 지금 말한다고? 비행기 30분 후에 떠나는데!
+A | I know. My timing has always been terrible. | 알아. 내 타이밍은 늘 최악이었지.
+B | Why didn't you say anything last night? | 어젯밤엔 왜 아무 말 안 했어?
+A | Because I was afraid you'd stay for me and regret it. | 네가 나 때문에 남았다가 후회할까 봐 두려웠어.
+B | And now? | 그럼 지금은?
+A | Now I'm more afraid of never telling you at all. | 지금은 아예 말 못 하는 게 더 두려워.
+B | Then I'll call you the moment I land. We'll figure this out together. | 그럼 도착하자마자 전화할게. 같이 방법을 찾자.
+
+@+ 건강 검진 결과 상담
+B | Is there anything else I should be careful about? | 또 조심해야 할 게 있을까요?
+A | Your cholesterol is slightly high, so try to eat less fried food. | 콜레스테롤이 조금 높으니 튀긴 음식을 줄여 보세요.
+B | That's going to be hard. I love fried chicken. | 그건 어렵겠네요. 치킨을 정말 좋아해서요.
+A | You don't have to give it up completely. Just make it a treat, not a habit. | 완전히 끊을 필요는 없어요. 습관이 아니라 가끔 먹는 간식으로 하세요.
+B | That sounds manageable. When should I come back? | 그 정도는 할 수 있겠네요. 언제 다시 오면 되나요?
+A | Let's check again in six months. | 6개월 후에 다시 확인해요.
+B | Thank you, doctor. | 감사합니다, 선생님.
+
+@+ Shenandoah
+A | This song sounds like a river flowing slowly. | 이 노래는 강이 천천히 흐르는 것 같아.
+B | It was sung by sailors and river workers in the 1800s. | 1800년대 선원들과 강 일꾼들이 부르던 노래야.
+A | Is Shenandoah a person or a place? | 셰넌도어는 사람이야, 장소야?
+B | Both, in a way. It's a river in Virginia, named after a Native American chief. | 어떻게 보면 둘 다야. 버지니아의 강 이름인데, 아메리카 원주민 추장 이름에서 왔어.
+A | So the singer is longing for home as he travels west. | 그러니까 서쪽으로 떠나면서 고향을 그리워하는 거구나.
+B | Exactly. "I'm bound away" means "I'm heading far away." | 맞아. "I'm bound away"는 "멀리 떠난다"는 뜻이야.
+
+@+ 오리지널 팝 발라드: City Lights
+A | I wrote these lyrics thinking about my first year in Seoul. | 서울에서의 첫해를 생각하면서 이 가사를 썼어.
+B | "Trading every quiet night for someone else's dream" hits hard. | "고요한 밤들을 남의 꿈과 바꾸면서"가 확 와닿네.
+A | I worked so hard for other people's goals that I forgot my own. | 남의 목표를 위해 너무 열심히 일하다가 내 목표를 잊었거든.
+B | And "coming home" means finding yourself again? | 그럼 "집으로 간다"는 건 자신을 다시 찾는다는 뜻이야?
+A | Exactly. Home isn't a place; it's where you don't feel alone. | 맞아. 집은 장소가 아니라 외롭지 않은 곳이야.
+B | That's beautiful. You should record it. | 정말 아름답다. 녹음해 봐.
+
+@+ M&A 통합 회의
+B | Good idea. Who should lead the pilot? | 좋은 생각이에요. 파일럿은 누가 이끌어야 할까요?
+A | Someone respected on both sides. Maybe Priya from their team. | 양쪽에서 존중받는 사람이요. 그쪽 팀의 프리야 정도요.
+B | She's great, but she's already stretched thin. | 그녀는 훌륭하지만 이미 일이 너무 많아요.
+A | Then let's take two of her current projects off her plate. | 그럼 그녀가 맡은 프로젝트 두 개를 덜어 줍시다.
+B | That works. How long should the pilot run? | 좋네요. 파일럿은 얼마나 진행할까요?
+A | Three months, with a review at the halfway point. | 3개월이요. 중간 지점에서 한 번 점검하고요.
+B | I'll draft the plan and share it by Friday. | 계획 초안을 금요일까지 공유할게요.
+
+@+ 탐정물: 사건의 전말
+B | Who? Tell us! | 누구요? 말해 주세요!
+A | The only person who knew the safe combination and who would inherit the estate: the victim's nephew. | 금고 비밀번호를 알고, 재산을 상속받을 유일한 사람, 바로 피해자의 조카입니다.
+B | But he was at the theater all evening. Dozens of people saw him. | 하지만 그는 저녁 내내 극장에 있었어요. 수십 명이 봤다고요.
+A | They saw him at the start and at the end. The play has a ninety-minute intermission act with the lights down. | 시작과 끝에만 봤죠. 그 연극엔 조명이 꺼진 90분짜리 막이 있습니다.
+B | Ninety minutes is enough to drive here and back. | 90분이면 여기 왔다 가기 충분하네요.
+A | Precisely. And the theater ticket in his coat has a mud stain from this very garden. | 그렇습니다. 그리고 그의 코트 속 극장표에는 바로 이 정원의 진흙이 묻어 있었죠.
+B | Brilliant. Call the inspector at once. | 훌륭해요. 당장 경감을 부르세요.
