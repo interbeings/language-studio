@@ -1,0 +1,216 @@
+# 中文 — Level 3 (중급): 비즈니스 핵심 용어·饭局·긴 문장
+@B3 팀 회의 보고 | 비즈니스 · 직장 드라마 스타일
+A | 大家都到齐了吧？我们开始吧。 | dàjiā dōu dàoqí le ba? wǒmen kāishǐ ba. | 다들 모였죠? 시작합시다.
+B | 王总，上周的方案我已经跟客户对接过了。 | Wáng zǒng, shàngzhōu de fāng'àn wǒ yǐjīng gēn kèhù duìjiē guò le. | 왕 대표님, 지난주 방안은 고객과 이미 협의했습니다.
+A | 客户那边什么反馈？ | kèhù nàbiān shénme fǎnkuì? | 고객 쪽 피드백은요?
+B | 他们原则上同意，但预算还需要再落实一下。 | tāmen yuánzé shang tóngyì, dàn yùsuàn hái xūyào zài luòshí yíxià. | 원칙적으로 동의했지만 예산은 좀 더 확정해야 합니다.
+A | 好，这件事你全权负责，有问题随时跟我汇报。 | hǎo, zhè jiàn shì nǐ quánquán fùzé, yǒu wèntí suíshí gēn wǒ huìbào. | 좋아요, 이 건은 전권을 줄 테니 문제 있으면 수시로 보고하세요.
+* 对接 | duìjiē | (담당자끼리) 연결·협의하다 | 직장 핵심어
+* 反馈 | fǎnkuì | 피드백 |
+* 落实 | luòshí | 확정하다, 실행에 옮기다 |
+* 全权负责 | quánquán fùzé | 전적으로 책임지다 |
+* 汇报 | huìbào | (윗사람에게) 보고하다 |
+
+@B3 비즈니스 식사 자리(饭局) | 비즈니스 · 饭局
+A | 李总，我敬您一杯，感谢这次的合作！ | Lǐ zǒng, wǒ jìng nín yì bēi, gǎnxiè zhè cì de hézuò! | 리 대표님, 한 잔 올리겠습니다. 이번 협력 감사합니다!
+B | 客气客气，以后还要多多关照。 | kèqi kèqi, yǐhòu hái yào duōduō guānzhào. | 별말씀을요. 앞으로도 잘 부탁드립니다.
+A | 我干了，您随意。 | wǒ gān le, nín suíyì. | 저는 원샷하겠습니다. 편하게 드세요.
+B | 那不行，你这么给面子，我也得干了！ | nà bù xíng, nǐ zhème gěi miànzi, wǒ yě děi gān le! | 그럴 순 없죠. 이렇게 체면 세워 주시는데 저도 원샷해야죠!
+A | 来，祝我们合作愉快！下次我做东。 | lái, zhù wǒmen hézuò yúkuài! xià cì wǒ zuò dōng. | 자, 순조로운 협력을! 다음엔 제가 대접하겠습니다.
+* 敬您一杯 | jìng nín yì bēi | 한 잔 올리겠습니다 |
+* 多多关照 | duōduō guānzhào | 잘 부탁드립니다 |
+* 我干了，您随意 | wǒ gān le, nín suíyì | 저는 다 마실 테니 편하게 드세요 | 饭局 최고 매너
+* 给面子 | gěi miànzi | 체면을 세워 주다 |
+* 做东 | zuò dōng | 대접하다 |
+
+@B3 가격 협상 테이블 | 비즈니스 · 협상
+A | 这个价格我们实在接受不了。 | zhège jiàgé wǒmen shízài jiēshòu bùliǎo. | 이 가격은 정말 받아들이기 어렵습니다.
+B | 我们已经让步很多了，这是我们的底线。 | wǒmen yǐjīng ràngbù hěn duō le, zhè shì wǒmen de dǐxiàn. | 이미 많이 양보했습니다. 이게 저희 마지노선입니다.
+A | 如果我们把订单量提高一倍呢？ | rúguǒ wǒmen bǎ dìngdān liàng tígāo yí bèi ne? | 만약 주문량을 두 배로 늘리면요?
+B | 那可以商量。我回去跟领导请示一下。 | nà kěyǐ shāngliang. wǒ huíqù gēn lǐngdǎo qǐngshì yíxià. | 그럼 논의해 볼 수 있죠. 돌아가서 윗분께 여쭤보겠습니다.
+A | 好，我们都希望实现双赢。 | hǎo, wǒmen dōu xīwàng shíxiàn shuāngyíng. | 좋습니다. 우리 모두 윈윈을 원하니까요.
+* 让步 | ràngbù | 양보하다 |
+* 底线 | dǐxiàn | 마지노선 |
+* 可以商量 | kěyǐ shāngliang | 논의해 볼 수 있다 |
+* 请示 | qǐngshì | (상사에게) 지시를 구하다 |
+* 双赢 | shuāngyíng | 윈윈 |
+
+@D3 이사 고민 | 일상 · 생활
+A | 我在考虑搬到郊区去，房租便宜一半，就是通勤时间长了点儿。 | wǒ zài kǎolǜ bān dào jiāoqū qù, fángzū piányi yíbàn, jiùshì tōngqín shíjiān cháng le diǎnr. | 교외로 이사할까 고민 중이야. 월세가 반값인데 출퇴근이 좀 길어서.
+B | 每天来回三个小时，时间也是成本啊。 | měitiān láihuí sān ge xiǎoshí, shíjiān yě shì chéngběn a. | 매일 왕복 3시간이면 시간도 비용이잖아.
+A | 说得也是，我再权衡一下。 | shuō de yě shì, wǒ zài quánhéng yíxià. | 그 말도 맞네. 좀 더 따져 볼게.
+* 郊区 | jiāoqū | 교외 |
+* 通勤 | tōngqín | 통근 |
+* 成本 | chéngběn | 비용, 원가 | 비즈니스에도 필수
+* 说得也是 | shuō de yě shì | 그 말도 맞다 |
+* 权衡 | quánhéng | 저울질하다 |
+
+@M3 중드 직장물: 승진 경쟁 | 드라마&영화 · 직장
+A | 听说这次主管的位置，你和小陈竞争得很激烈。 | tīngshuō zhè cì zhǔguǎn de wèizhi, nǐ hé Xiǎo Chén jìngzhēng de hěn jīliè. | 이번 팀장 자리 두고 너랑 샤오천이 경쟁이 치열하다며.
+B | 他背后有人撑腰，我只能靠实力说话。 | tā bèihòu yǒu rén chēngyāo, wǒ zhǐ néng kào shílì shuōhuà. | 걔는 뒤를 봐주는 사람이 있지. 난 실력으로 말할 수밖에.
+A | 别灰心，是金子总会发光的。 | bié huīxīn, shì jīnzi zǒng huì fāguāng de. | 낙심하지 마. 금은 언젠가 빛나기 마련이야.
+* 竞争激烈 | jìngzhēng jīliè | 경쟁이 치열하다 |
+* 撑腰 | chēngyāo | 뒤를 봐주다 | 허리를 받쳐 주다
+* 靠实力说话 | kào shílì shuōhuà | 실력으로 말하다 |
+* 是金子总会发光的 | shì jīnzi zǒng huì fāguāng de | 진짜 실력은 결국 드러난다 | 속담
+
+@T3 호텔 방 업그레이드 | 여행 · 호텔
+A | 我们是来度蜜月的，请问有没有可能升级到海景房？ | wǒmen shì lái dù mìyuè de, qǐngwèn yǒu méiyǒu kěnéng shēngjí dào hǎijǐng fáng? | 신혼여행 왔는데, 혹시 오션뷰 방으로 업그레이드 가능할까요?
+B | 我帮您查一下……正好有一间空房，补两百块差价就可以。 | wǒ bāng nín chá yíxià…… zhènghǎo yǒu yì jiān kōng fáng, bǔ liǎngbǎi kuài chājià jiù kěyǐ. | 확인해 볼게요… 마침 빈방이 하나 있네요. 차액 200위안만 내시면 돼요.
+* 度蜜月 | dù mìyuè | 신혼여행 가다 |
+* 升级 | shēngjí | 업그레이드하다 |
+* 补差价 | bǔ chājià | 차액을 보태다 |
+* 正好 | zhènghǎo | 마침 |
+
+@D3 육아 고민 | 일상 · 가족
+A | 孩子最近总是玩手机，说也不听。 | háizi zuìjìn zǒngshì wán shǒujī, shuō yě bù tīng. | 애가 요즘 맨날 휴대폰만 해. 말해도 안 들어.
+B | 光说没用，得以身作则。我们自己也少看手机吧。 | guāng shuō méi yòng, děi yǐ shēn zuò zé. wǒmen zìjǐ yě shǎo kàn shǒujī ba. | 말만 해선 소용없어. 솔선수범해야지. 우리도 휴대폰 덜 보자.
+* 总是 | zǒngshì | 늘, 맨날 |
+* 光~没用 | guāng ~ méi yòng | ~만 해선 소용없다 |
+* 以身作则 | yǐ shēn zuò zé | 솔선수범하다 | 성어
+
+@B3 납기 지연 사과 | 비즈니스 · 고객
+A | 实在抱歉，因为原材料短缺，这批货要推迟一周交付。 | shízài bàoqiàn, yīnwèi yuáncáiliào duǎnquē, zhè pī huò yào tuīchí yì zhōu jiāofù. | 정말 죄송합니다. 원자재 부족으로 이번 물량 납품이 일주일 늦어집니다.
+B | 一周？这会影响我们的生产计划。 | yì zhōu? zhè huì yǐngxiǎng wǒmen de shēngchǎn jìhuà. | 일주일이요? 그럼 저희 생산 계획에 영향이 있어요.
+A | 我们理解。作为补偿，这批货的运费由我们承担。 | wǒmen lǐjiě. zuòwéi bǔcháng, zhè pī huò de yùnfèi yóu wǒmen chéngdān. | 이해합니다. 보상으로 이번 운송비는 저희가 부담하겠습니다.
+* 短缺 | duǎnquē | 부족하다 |
+* 推迟 | tuīchí | 연기하다 |
+* 交付 | jiāofù | 납품하다, 인도하다 |
+* 作为补偿 | zuòwéi bǔcháng | 보상으로 |
+* 由~承担 | yóu ~ chéngdān | ~가 부담하다 |
+
+@M3 중드 로맨스: 오해 | 드라마&영화 · 로맨스
+A | 你为什么不早点告诉我？我一直以为你在骗我。 | nǐ wèishénme bù zǎo diǎn gàosu wǒ? wǒ yìzhí yǐwéi nǐ zài piàn wǒ. | 왜 진작 말 안 했어? 난 계속 네가 날 속이는 줄 알았어.
+B | 我怕说了你会更难过，所以一直瞒着。 | wǒ pà shuō le nǐ huì gèng nánguò, suǒyǐ yìzhí mánzhe. | 말하면 네가 더 힘들까 봐 계속 숨겼어.
+A | 以后不管发生什么，我们都一起面对，好吗？ | yǐhòu bùguǎn fāshēng shénme, wǒmen dōu yìqǐ miànduì, hǎo ma? | 앞으로 무슨 일이 있어도 같이 마주하자, 알았지?
+* 以为 | yǐwéi | (잘못) ~인 줄 알았다 |
+* 骗 | piàn | 속이다 |
+* 瞒 | mán | 숨기다 |
+* 不管~都 | bùguǎn ~ dōu | ~하든 상관없이 |
+
+@B3 출장 일정 조율 | 비즈니스 · 출장
+A | 下周我去深圳出差，想顺便拜访一下贵公司。 | xià zhōu wǒ qù Shēnzhèn chūchāi, xiǎng shùnbiàn bàifǎng yíxià guì gōngsī. | 다음 주 선전 출장 가는데, 가는 김에 귀사를 방문하고 싶습니다.
+B | 欢迎！您看周三下午方便吗？我安排工厂参观。 | huānyíng! nín kàn zhōusān xiàwǔ fāngbiàn ma? wǒ ānpái gōngchǎng cānguān. | 환영합니다! 수요일 오후 괜찮으세요? 공장 견학을 준비하겠습니다.
+* 出差 | chūchāi | 출장 가다 |
+* 顺便 | shùnbiàn | ~하는 김에 |
+* 贵公司 | guì gōngsī | 귀사 | 상대 회사 높임
+* 安排 | ānpái | 준비하다, 안배하다 |
+
+@D3 다이어트 결심 | 일상 · 건강
+A | 过年胖了五斤，这个月我一定要减下来。 | guònián pàng le wǔ jīn, zhège yuè wǒ yídìng yào jiǎn xiàlái. | 설 쇠고 2.5킬로 쪘어. 이번 달엔 꼭 뺄 거야.
+B | 你每次都这么说，结果坚持不了三天。 | nǐ měi cì dōu zhème shuō, jiéguǒ jiānchí bùliǎo sān tiān. | 너 매번 그렇게 말하고 사흘도 못 가잖아.
+A | 这次不一样，我连健身卡都办好了！ | zhè cì bù yíyàng, wǒ lián jiànshēn kǎ dōu bàn hǎo le! | 이번엔 달라, 헬스장 회원권까지 끊었다고!
+* 斤 | jīn | 근 (500g) | 중국 체중 단위
+* 坚持不了 | jiānchí bùliǎo | 버티지 못하다 |
+* 连~都 | lián ~ dōu | ~조차도 |
+* 办卡 | bàn kǎ | (회원)카드를 만들다 |
+
+@S3 送别 (송별) | 노래 · 학교 노래 (李叔同, 1915)
+♪ | 长亭外，古道边， | cháng tíng wài, gǔ dào biān, | 긴 정자 밖, 옛길 가에
+♪ | 芳草碧连天。 | fāng cǎo bì lián tiān. | 향기로운 풀은 하늘까지 푸르네
+♪ | 晚风拂柳笛声残， | wǎn fēng fú liǔ dí shēng cán, | 저녁 바람 버들 스치고 피리 소리 잦아드는데
+♪ | 夕阳山外山。 | xīyáng shān wài shān. | 석양은 산 너머 또 산에
+* 古道 | gǔ dào | 옛길 |
+* 连天 | lián tiān | 하늘에 닿다 |
+* 夕阳 | xīyáng | 석양 | 졸업식·이별 장면 단골곡
+
+@T3 기차 연착 | 여행 · 교통
+A | 请问G102次列车为什么晚点了？ | qǐngwèn G yāo-líng-èr cì lièchē wèishénme wǎndiǎn le? | G102 열차 왜 연착된 거예요?
+B | 因为天气原因，预计晚点四十分钟左右。 | yīnwèi tiānqì yuányīn, yùjì wǎndiǎn sìshí fēnzhōng zuǒyòu. | 날씨 때문에 40분 정도 연착 예정입니다.
+A | 那我赶不上转车了，能改签吗？ | nà wǒ gǎn bu shàng zhuǎnchē le, néng gǎiqiān ma? | 그럼 환승을 못 하겠네요. 표 변경 돼요?
+* 晚点 | wǎndiǎn | 연착하다 |
+* 预计 | yùjì | ~로 예상되다 |
+* 赶不上 | gǎn bu shàng | 시간에 대지 못하다 |
+* 改签 | gǎiqiān | (표를) 변경하다 | 중국 기차 필수어
+
+@M3 중드 사극: 궁중 암투 | 드라마&영화 · 궁중극
+A | 娘娘，皇上今晚又去了华妃那里。 | niángniang, huángshang jīnwǎn yòu qù le Huá fēi nàli. | 마마, 황상께서 오늘 밤 또 화비 처소로 가셨습니다.
+B | 不急。笑到最后的，才是赢家。 | bù jí. xiào dào zuìhòu de, cái shì yíngjiā. | 서두를 것 없다. 마지막에 웃는 자가 진짜 승자다.
+A | 娘娘英明。奴婢这就去打听消息。 | niángniang yīngmíng. núbì zhè jiù qù dǎting xiāoxi. | 마마 현명하십니다. 소인 바로 소식을 알아보겠습니다.
+* 娘娘 | niángniang | 마마 (비빈 호칭) |
+* 笑到最后 | xiào dào zuìhòu | 마지막에 웃다 |
+* 英明 | yīngmíng | 현명하시다 | 윗사람 칭송
+* 打听 | dǎting | 알아보다, 수소문하다 |
+
+@B3 신제품 발표 준비 | 비즈니스 · 마케팅
+A | 发布会的流程都确定了吗？ | fābùhuì de liúchéng dōu quèdìng le ma? | 발표회 진행 순서 다 확정됐어요?
+B | 基本定了，就是嘉宾名单还在调整。 | jīběn dìng le, jiùshì jiābīn míngdān hái zài tiáozhěng. | 거의 확정이고, 게스트 명단만 아직 조정 중이에요.
+A | 抓紧时间，细节决定成败。 | zhuājǐn shíjiān, xìjié juédìng chéngbài. | 서둘러요. 디테일이 성패를 좌우해요.
+* 发布会 | fābùhuì | 발표회, 런칭쇼 |
+* 流程 | liúchéng | 진행 순서, 프로세스 |
+* 抓紧时间 | zhuājǐn shíjiān | 서두르다 |
+* 细节决定成败 | xìjié juédìng chéngbài | 디테일이 성패를 결정한다 | 비즈니스 격언
+
+@D3 중고 거래 | 일상 · 쇼핑
+A | 这个二手相机几乎是全新的，你要的话八百块拿走。 | zhège èrshǒu xiàngjī jīhū shì quánxīn de, nǐ yào de huà bābǎi kuài ná zǒu. | 이 중고 카메라 거의 새거야. 원하면 800위안에 가져가.
+B | 有没有什么毛病？我可不想买个坑。 | yǒu méiyǒu shénme máobìng? wǒ kě bù xiǎng mǎi ge kēng. | 어디 문제 있는 거 아니지? 사기당하긴 싫어.
+A | 放心，不满意可以退。 | fàngxīn, bù mǎnyì kěyǐ tuì. | 걱정 마, 마음에 안 들면 환불해 줄게.
+* 二手 | èrshǒu | 중고 |
+* 毛病 | máobìng | 결함, 문제 |
+* 坑 | kēng | 함정, 바가지 | 被坑了 = 당했다
+* 放心 | fàngxīn | 안심하다 |
+
+@M3 중드 형사물: 수사 회의 | 드라마&영화 · 수사
+A | 监控显示，嫌疑人案发前一个小时就离开了小区。 | jiānkòng xiǎnshì, xiányírén ànfā qián yí ge xiǎoshí jiù líkāi le xiǎoqū. | CCTV를 보면 용의자는 사건 한 시간 전에 단지를 떠났어요.
+B | 那他的不在场证明就成立了？ | nà tā de bú zài chǎng zhèngmíng jiù chénglì le? | 그럼 알리바이가 성립되는 건가?
+A | 未必，他完全可能找了帮手。 | wèibì, tā wánquán kěnéng zhǎo le bāngshou. | 꼭 그렇진 않아요. 공범을 구했을 수도 있죠.
+* 监控 | jiānkòng | CCTV, 감시 카메라 |
+* 嫌疑人 | xiányírén | 용의자 |
+* 不在场证明 | bú zài chǎng zhèngmíng | 알리바이 |
+* 未必 | wèibì | 꼭 그렇지는 않다 |
+
+@B3 인사 평가 면담 | 비즈니스 · HR
+A | 你今年的业绩很突出，但团队合作方面还有提升空间。 | nǐ jīnnián de yèjì hěn tūchū, dàn tuánduì hézuò fāngmiàn hái yǒu tíshēng kōngjiān. | 올해 실적은 뛰어나지만, 팀워크 면에서는 아직 개선 여지가 있어요.
+B | 谢谢您的指点，我会多跟同事沟通的。 | xièxie nín de zhǐdiǎn, wǒ huì duō gēn tóngshì gōutōng de. | 지적 감사합니다. 동료들과 더 소통하겠습니다.
+* 业绩 | yèjì | 실적 |
+* 突出 | tūchū | 두드러지다 |
+* 提升空间 | tíshēng kōngjiān | 개선 여지 |
+* 沟通 | gōutōng | 소통하다 |
+
+@D3 친구 결혼식 | 일상 · 경조사
+A | 下个月小美结婚，你包多少红包？ | xià ge yuè Xiǎoměi jiéhūn, nǐ bāo duōshao hóngbāo? | 다음 달 샤오메이 결혼하는데, 축의금 얼마 할 거야?
+B | 关系这么好，至少八百吧，图个吉利。 | guānxi zhème hǎo, zhìshǎo bābǎi ba, tú ge jílì. | 이렇게 친한데 최소 800은 해야지. 좋은 숫자로.
+* 包红包 | bāo hóngbāo | 축의금(세뱃돈)을 넣다 |
+* 至少 | zhìshǎo | 적어도 |
+* 图个吉利 | tú ge jílì | 길한 의미로 | 8 = 发(돈 벌다)과 발음 비슷
+
+@T3 여행 중 분실 | 여행 · 긴급
+A | 我的钱包好像在出租车上丢了，怎么办？ | wǒ de qiánbāo hǎoxiàng zài chūzūchē shang diū le, zěnme bàn? | 지갑을 택시에 두고 내린 것 같아요, 어떡하죠?
+B | 您有没有打车的发票？上面有车牌号，可以联系司机。 | nín yǒu méiyǒu dǎchē de fāpiào? shàngmiàn yǒu chēpái hào, kěyǐ liánxì sījī. | 택시 영수증 있으세요? 차 번호가 있어서 기사님께 연락할 수 있어요.
+* 丢了 | diū le | 잃어버렸다 |
+* 发票 | fāpiào | 영수증 |
+* 车牌号 | chēpái hào | 차 번호판 |
+* 联系 | liánxì | 연락하다 |
+
+@S3 오리지널 C-pop: 城市的晚风 | 노래 · 발라드 스타일 (오리지널 가사)
+♪ | 城市的晚风吹过街角， | chéngshì de wǎn fēng chuī guò jiējiǎo, | 도시의 저녁 바람이 골목을 스치고
+♪ | 霓虹灯下我们慢慢走。 | níhóngdēng xià wǒmen mànmàn zǒu. | 네온사인 아래 우리는 천천히 걸어
+♪ | 不说再见，只说明天见， | bù shuō zàijiàn, zhǐ shuō míngtiān jiàn, | 안녕이라 말하지 않고, 내일 보자고만 해
+♪ | 因为想你是我每天的习惯。 | yīnwèi xiǎng nǐ shì wǒ měitiān de xíguàn. | 너를 그리워하는 게 내 매일의 습관이니까
+* 晚风 | wǎn fēng | 저녁 바람 |
+* 霓虹灯 | níhóngdēng | 네온사인 |
+* 习惯 | xíguàn | 습관 |
+
+@M3 중드: 창업 드라마 | 드라마&영화 · 성장
+A | 我们公司账上只剩三个月的钱了。 | wǒmen gōngsī zhàng shang zhǐ shèng sān ge yuè de qián le. | 회사 통장에 석 달 치 돈밖에 안 남았어.
+B | 那就破釜沉舟，把所有资源都押在这个产品上。 | nà jiù pò fǔ chén zhōu, bǎ suǒyǒu zīyuán dōu yā zài zhège chǎnpǐn shang. | 그럼 배수진을 치고 모든 자원을 이 제품에 걸자.
+* 账上 | zhàng shang | 장부상, 통장에 |
+* 剩 | shèng | 남다 |
+* 破釜沉舟 | pò fǔ chén zhōu | 배수진을 치다 | 성어 — 솥을 깨고 배를 가라앉히다
+* 押 | yā | 걸다, 담보하다 |
+
+@B3 계약서 검토 | 비즈니스 · 법무
+A | 合同第五条的付款方式，我们希望改成分期付款。 | hétong dì wǔ tiáo de fùkuǎn fāngshì, wǒmen xīwàng gǎi chéng fēnqī fùkuǎn. | 계약서 5조 지불 방식을 분할 지급으로 바꾸고 싶습니다.
+B | 可以考虑，但首付比例不能低于百分之三十。 | kěyǐ kǎolǜ, dàn shǒufù bǐlì bù néng dī yú bǎi fēn zhī sānshí. | 고려해 볼 수 있지만, 선지급 비율은 30% 밑으로는 안 됩니다.
+* 合同 | hétong | 계약서 |
+* 分期付款 | fēnqī fùkuǎn | 분할 지급 |
+* 首付 | shǒufù | 선금, 계약금 |
+* 不能低于 | bù néng dī yú | ~보다 낮을 수 없다 |
+
+@D3 운전 연수 | 일상 · 생활
+A | 我刚拿到驾照，上路还是有点儿紧张。 | wǒ gāng ná dào jiàzhào, shànglù háishi yǒudiǎnr jǐnzhāng. | 면허 막 땄는데 도로 나가는 건 아직 좀 긴장돼.
+B | 新手都这样，多练几次就熟了。 | xīnshǒu dōu zhèyàng, duō liàn jǐ cì jiù shú le. | 초보는 다 그래. 몇 번 연습하면 익숙해져.
+* 驾照 | jiàzhào | 운전면허 |
+* 上路 | shànglù | 도로에 나가다 |
+* 新手 | xīnshǒu | 초보자 |
+* 熟 | shú | 익숙하다 |

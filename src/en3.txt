@@ -1,0 +1,224 @@
+# English — Level 3 (중급): 은유 표현·비즈니스 구동사·긴 문장
+@B3 로펌 회의실의 협상 전략 | 비즈니스 · Suits 스타일
+A | The client wants an answer by Friday. Can you handle it? | 고객이 금요일까지 답을 원해. 처리할 수 있겠어?
+B | I'm on it. But they're playing hardball on the price. | 바로 할게요. 근데 가격에서 강하게 나오고 있어요.
+A | Then we don't back down. We call the shots here. | 그럼 물러서지 마. 여기선 우리가 결정권자야.
+B | Got it. I'll go over the numbers again tonight. | 알겠습니다. 오늘 밤 숫자 다시 검토할게요.
+A | Don't cut corners. If this falls through, it's on us. | 대충 하지 마. 이거 무산되면 우리 책임이야.
+* I'm on it. | 바로 할게요 | 지시에 대한 가장 자연스러운 대답
+* play hardball | 강경하게 나오다 | 은유
+* call the shots | 결정권을 쥐다 | 은유
+* cut corners | 대충 하다, 편법 쓰다 |
+* fall through | 무산되다 | The deal fell through.
+
+@M3 마감 전날 밤의 사무실 | 드라마&영화 · The Office 스타일
+A | Who dropped the ball on the report? | 보고서 누가 펑크 낸 거야?
+B | Don't look at me. I'm not throwing anyone under the bus. | 날 보지 마. 난 누구한테 덮어씌우진 않을 거야.
+A | Fine. Looks like we're pulling an all-nighter. | 알았어. 밤새야 할 것 같네.
+B | I'll cover for you at the morning meeting if you need some sleep. | 잠 좀 자야 하면 아침 회의는 내가 커버할게.
+A | You're a lifesaver. Let's just wrap this up and call it a day. | 넌 구세주야. 이것만 마무리하고 끝내자.
+* drop the ball | 실수로 일을 망치다 | 은유
+* throw (someone) under the bus | 책임을 떠넘기다 | 은유
+* pull an all-nighter | 밤새우다 |
+* cover for | 대신 맡아 주다 |
+* call it a day | 오늘은 그만하다 |
+
+@B3 스타트업 투자 피칭 | 비즈니스 · Silicon Valley 스타일
+A | Thanks for squeezing us in. Let me cut to the chase. | 시간 내주셔서 감사합니다. 본론부터 말씀드릴게요.
+B | Please. We've heard a lot of pitches this week. | 그러세요. 이번 주에 피칭을 많이 들었거든요.
+A | We're burning through cash, but our users doubled last quarter. | 현금 소진이 빠르지만 지난 분기 사용자가 두 배가 됐습니다.
+B | What's your plan if growth levels off? | 성장이 정체되면 계획이 뭐죠?
+A | We'd pivot to enterprise. That's the low-hanging fruit. | 기업 고객으로 전환할 겁니다. 가장 쉬운 기회죠.
+* cut to the chase | 본론으로 들어가다 | 은유
+* burn through (cash) | 돈을 빠르게 써 버리다 |
+* level off | 정체되다 |
+* low-hanging fruit | 손쉬운 성과 | 은유
+
+@D3 집 계약 문제 | 일상 · 부동산
+A | The landlord wants to raise the rent by ten percent. | 집주인이 월세를 10% 올리고 싶대.
+B | That's steep. Is that even allowed under your lease? | 많이 오르네. 그게 계약상 가능하긴 해?
+A | I need to read the fine print, but I might push back. | 깨알 같은 조항을 읽어 봐야겠지만 반박해 볼까 해.
+* raise the rent | 월세를 올리다 |
+* steep | (가격이) 터무니없이 비싼 | 가파른 경사에서
+* the fine print | 계약서의 작은 글씨 조항 |
+* push back | 반발하다, 이의를 제기하다 |
+
+@M3 로맨스: 오해 풀기 | 드라마&영화 · 로맨스
+A | I saw you with her last night. Were you ever going to tell me? | 어젯밤 너 그 여자랑 있는 거 봤어. 말할 생각이긴 했어?
+B | It's not what it looks like. She's my cousin. | 보이는 그런 거 아니야. 사촌이야.
+A | Your cousin? Then why did you look so guilty? | 사촌? 그럼 왜 그렇게 찔리는 표정이었어?
+B | Because I was planning your birthday surprise with her. | 그 애랑 네 생일 서프라이즈를 준비하고 있었거든.
+* It's not what it looks like. | 보이는 그런 거 아니야 | 로맨스 드라마 최다 대사
+* look guilty | 찔리는 표정이다 |
+* Were you ever going to ~? | ~할 생각이긴 했어? | 서운함 표현
+
+@B3 MBA 네트워킹 파티 | 비즈니스 · 네트워킹
+A | Mind if I join you? I'm terrible at breaking the ice. | 합류해도 될까요? 어색함 깨는 걸 잘 못해서요.
+B | Not at all. So, what brings you here? | 물론이죠. 여긴 어떻게 오셨어요?
+A | A friend dragged me along. I'm in consulting, mostly fintech. | 친구가 끌고 왔어요. 컨설팅 하는데 주로 핀테크예요.
+B | Small world! We should definitely keep in touch. | 세상 좁네요! 꼭 계속 연락해요.
+A | Absolutely. Can I take a rain check on that drink, though? | 물론이죠. 그 한잔은 다음으로 미뤄도 될까요?
+* Mind if I join you? | 합류해도 될까요? | 대답 Not at all = 괜찮아요
+* break the ice | 어색함을 깨다 | 은유
+* What brings you here? | 여긴 어쩐 일로? |
+* take a rain check | 다음으로 미루다 | 은유
+
+@T3 비행기 연착과 환승 | 여행 · 공항
+A | My flight was delayed, and I missed my connection to Boston. | 비행기가 연착돼서 보스턴 환승편을 놓쳤어요.
+B | Let me see what I can do. There's a flight at 8, but it's overbooked. | 확인해 볼게요. 8시 비행기가 있는데 초과 예약이에요.
+A | Can you put me on standby? And will the airline cover a hotel if I'm stuck overnight? | 대기 명단에 올려 주실래요? 밤새 발이 묶이면 항공사가 호텔 비용을 내주나요?
+* miss a connection | 환승편을 놓치다 |
+* overbooked | 초과 예약된 |
+* standby | 대기 (명단) |
+* be stuck | 발이 묶이다 |
+
+@M3 범죄 수사극: 심문실 | 드라마&영화 · 수사물
+A | You can keep playing dumb, but your alibi doesn't hold water. | 계속 모르는 척해도 되는데, 당신 알리바이는 앞뒤가 안 맞아.
+B | I want my lawyer. | 변호사 불러 줘요.
+A | Fine. But the clock is ticking. Your partner's already talking. | 좋아. 하지만 시간이 없어. 당신 파트너는 벌써 불고 있거든.
+* play dumb | 모르는 척하다 |
+* hold water | (논리가) 앞뒤가 맞다 | 은유 — 물이 새지 않다
+* The clock is ticking. | 시간이 없다 | 은유
+* talk | (수사물에서) 자백하다 |
+
+@B3 예산 삭감 회의 | 비즈니스 · 재무
+A | Bottom line, we need to cut costs by fifteen percent. | 결론적으로 비용을 15% 줄여야 합니다.
+B | That's a tall order. Where do you suggest we start? | 쉽지 않은 요구네요. 어디서부터 시작하자는 거죠?
+A | Let's start by scaling back travel and freezing new hires. | 출장을 줄이고 신규 채용을 동결하는 것부터 시작하죠.
+* bottom line | 결론적으로, 핵심은 | 손익계산서 맨 아랫줄에서
+* a tall order | 무리한 요구 |
+* scale back | 축소하다 |
+* freeze hiring | 채용을 동결하다 |
+
+@S3 Amazing Grace | 노래 · 찬송가 (John Newton, 1779)
+♪ | Amazing grace, how sweet the sound | 놀라운 은혜, 그 얼마나 달콤한 소리인가
+♪ | That saved a wretch like me. | 나 같은 죄인을 구한
+♪ | I once was lost, but now am found, | 한때 길을 잃었으나 이제 찾았고
+♪ | Was blind, but now I see. | 눈멀었으나 이제는 보네
+* how sweet the sound | 얼마나 달콤한 소리인가 | 감탄 어순
+* wretch | 비참한 사람 | 옛 표현
+* I once was ~, but now ~ | 한때는 ~였으나 지금은 ~ | 대조 구문 — 연설에도 응용
+
+@D3 가족 상의 | 일상 · 가족
+A | We need to talk about where we're spending the holidays. | 연휴를 어디서 보낼지 얘기해야 해.
+B | Your parents again? We went there last year, too. | 또 너희 부모님 댁? 작년에도 갔잖아.
+A | I know, but my mom's been dropping hints all month. | 알아, 근데 엄마가 한 달 내내 은근히 눈치를 주셔.
+B | Fine, but we're doing my family's place for New Year's. Deal? | 알았어, 대신 새해는 우리 집이야. 콜?
+* drop hints | 은근히 눈치 주다 |
+* ~'s place | ~의 집 |
+* Deal? | 콜? 그렇게 할래? |
+
+@M3 의학 드라마: 응급 상황 | 드라마&영화 · 병원
+A | We're running out of time. His blood pressure is dropping fast. | 시간이 없어. 혈압이 빠르게 떨어지고 있어.
+B | Should we call the attending? | 담당 전문의 불러야 할까요?
+A | No time. You're gonna have to step up and do this yourself. | 시간 없어. 네가 나서서 직접 해야 해.
+* run out of time | 시간이 다 되다 |
+* the attending | 담당 전문의 | 의학 드라마 용어
+* step up | 나서다, 책임지고 하다 |
+
+@B3 고객 불만 처리 | 비즈니스 · 고객
+A | I understand your frustration, and I apologize for the inconvenience. | 답답하신 마음 이해하고, 불편을 드려 죄송합니다.
+B | This is the third time it's happened. | 이게 벌써 세 번째예요.
+A | You're right, and that's on us. Let me make it right with a full refund. | 맞습니다, 저희 잘못입니다. 전액 환불로 바로잡겠습니다.
+* I understand your frustration | 답답하신 마음 이해합니다 |
+* That's on us. | 저희 책임입니다 |
+* make it right | 바로잡다 |
+
+@T3 레스토랑 컴플레인 | 여행 · 식당
+A | Excuse me, I ordered my steak medium-rare, but this is well-done. | 실례지만 미디엄 레어로 시켰는데 웰던이네요.
+B | I'm so sorry about that. Let me take it back and have the chef redo it. | 정말 죄송합니다. 다시 가져가서 새로 해 드릴게요.
+A | Thank you. And could we get the check after that? | 감사해요. 그리고 그다음에 계산서 주시겠어요?
+* I ordered ~, but ~ | ~시켰는데 ~ | 정중한 불만 패턴
+* redo | 다시 하다 |
+* the check | 계산서 | 영국은 the bill
+
+@M3 시트콤: 비밀 들킴 | 드라마&영화 · 코미디
+A | Wait, you told Mom about the car? I trusted you! | 잠깐, 엄마한테 차 얘기했어? 믿었는데!
+B | It just slipped out! She gave me that look. | 그냥 튀어나왔어! 엄마가 그 눈빛을 했단 말이야.
+A | Unbelievable. You can't keep a secret to save your life. | 어이없다. 넌 죽어도 비밀을 못 지키는구나.
+* slip out | (말이) 튀어나오다 |
+* give (someone) that look | 그 눈빛을 보내다 |
+* to save your life | 죽어도 (못 하다) | 과장 표현
+
+@B3 업무 위임 | 비즈니스 · 리더십
+A | I'd like you to take the lead on the Tokyo project. | 도쿄 프로젝트를 주도해 줬으면 해요.
+B | I appreciate the trust. Who will I be reporting to? | 믿어 주셔서 감사해요. 누구에게 보고하면 되나요?
+A | Directly to me. Just keep me in the loop on anything major. | 저한테 직접요. 중요한 건 계속 공유해 주세요.
+* take the lead | 주도하다 |
+* report to | ~에게 보고하다, ~ 밑에서 일하다 |
+* keep (someone) in the loop | 계속 공유하다 | 은유 — 반대: out of the loop
+
+@D3 친구의 고민 상담 | 일상 · 친구
+A | I'm torn between taking the job in Singapore and staying here. | 싱가포르 일자리랑 여기 남는 것 사이에서 갈등 중이야.
+B | What's your gut telling you? | 네 직감은 뭐라고 해?
+A | My gut says go, but my head says it's too risky. | 직감은 가라는데, 머리는 너무 위험하대.
+* be torn between A and B | A와 B 사이에서 갈등하다 |
+* gut | 직감 | gut feeling
+* my head says ~ | 이성적으로는 ~ | heart vs head
+
+@M3 전쟁 영화: 작전 전야 | 드라마&영화 · 전쟁
+A | Get some rest. We move out at dawn. | 좀 쉬어. 새벽에 출발한다.
+B | Sir, what are our odds? | 대장님, 성공 확률이 어느 정도입니까?
+A | Doesn't matter. We have a job to do, and we're doing it together. | 상관없어. 해야 할 일이 있고, 우린 함께 해낸다.
+* move out | 출발하다 (군대) | 이사 나가다라는 뜻도
+* odds | 확률, 가능성 | The odds are against us.
+* Doesn't matter. | 상관없어 |
+
+@B3 연봉 협상 | 비즈니스 · 커리어
+A | Based on my research, the market rate for this role is higher. | 제가 조사한 바로는 이 직무 시장 연봉이 더 높습니다.
+B | I hear you, but our budget is tight this year. | 무슨 말인지 알지만, 올해 예산이 빠듯해요.
+A | Is there any wiggle room on the signing bonus, then? | 그렇다면 입사 보너스에 협상 여지가 있을까요?
+* based on ~ | ~에 근거하면 |
+* I hear you | 무슨 말인지 알아요 | 공감하되 동의는 아님
+* wiggle room | 협상 여지 | 꿈틀거릴 공간
+
+@T3 숙소 업그레이드 요청 | 여행 · 호텔
+A | We're celebrating our anniversary. Is there any chance of an upgrade? | 결혼기념일이라서요. 혹시 업그레이드 가능할까요?
+B | Let me check. We have an ocean-view suite available for a small fee. | 확인해 볼게요. 약간의 요금으로 오션뷰 스위트가 가능해요.
+A | That sounds worth it. We'll take it. | 그럴 가치가 있겠네요. 그걸로 할게요.
+* Is there any chance of ~? | 혹시 ~가능할까요? |
+* for a small fee | 약간의 요금으로 |
+* worth it | 그만한 가치가 있는 |
+
+@M3 판타지: 예언 | 드라마&영화 · 판타지
+A | The prophecy said a stranger would come from the north. | 예언에 따르면 북쪽에서 이방인이 온다고 했다.
+B | And you think it's me? I'm just a farmer. | 그게 저라는 거예요? 전 그냥 농부인데요.
+A | Heroes rarely see themselves coming. | 영웅은 대개 자신이 영웅인 줄 모르지.
+* prophecy | 예언 | 프라퍼시
+* stranger | 낯선 사람, 이방인 |
+* rarely | 좀처럼 ~않다 |
+
+@B3 분기 실적 발표 | 비즈니스 · 보고
+A | We beat our targets this quarter, mostly thanks to the new product line. | 이번 분기 목표를 초과 달성했는데, 주로 신제품 덕분입니다.
+B | Nice work. Is that momentum sustainable? | 잘했어요. 그 기세가 지속 가능한가요?
+A | We expect some headwinds in Q4, but we're on track for the year. | 4분기에 역풍이 좀 예상되지만 연간 목표는 순조롭습니다.
+* beat targets | 목표를 초과 달성하다 |
+* momentum | 기세, 추진력 |
+* headwinds | 역풍, 악재 | 은유 — 반대: tailwinds
+* on track | 순조롭게 진행 중인 |
+
+@D3 이웃과 주차 문제 | 일상 · 이웃
+A | I hate to be that guy, but you've been parking in my spot. | 이런 말 하기 싫은데, 계속 제 자리에 주차하시네요.
+B | Oh no, I had no idea it was assigned. My bad. | 어머, 지정석인 줄 몰랐어요. 제 실수예요.
+A | No harm done. Just wanted to give you a heads-up. | 괜찮아요. 그냥 미리 알려 드리고 싶었어요.
+* I hate to be that guy, but ~ | 이런 말 하기 싫지만 | 불편한 말 쿠션어
+* My bad. | 내 실수 |
+* give (someone) a heads-up | 미리 알려 주다 |
+
+@S3 Auld Lang Syne | 노래 · 송년가 (Robert Burns, 1788)
+♪ | Should old acquaintance be forgot, | 옛 친구를 잊어야 할까
+♪ | And never brought to mind? | 그리고 다시는 떠올리지 않아야 할까?
+♪ | We'll take a cup of kindness yet, | 우리 아직 우정의 잔을 들자
+♪ | For auld lang syne. | 그리운 옛날을 위하여
+* acquaintance | 아는 사람, 지인 |
+* bring to mind | 떠올리다 |
+* auld lang syne | 그리운 옛날 (스코틀랜드어) | = old long since. 새해 카운트다운 노래
+
+@T3 국경 세관 신고 | 여행 · 입국
+A | Do you have anything to declare? | 신고할 물건 있으세요?
+B | Just some gifts and a bottle of wine. | 선물 몇 개랑 와인 한 병이요.
+A | What's the purpose of your visit, and how long are you staying? | 방문 목적과 체류 기간은요?
+B | I'm here on business for about a week. | 업무로 일주일 정도 있어요.
+* declare | (세관에) 신고하다 |
+* the purpose of your visit | 방문 목적 |
+* on business | 업무차 | for pleasure = 관광

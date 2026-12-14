@@ -1,0 +1,197 @@
+# English — Level 1 (입문): 짧은 문장, 기본 표현
+@D1 아침 인사와 안부 | 일상 · 인사
+A | Morning! How's it going? | 좋은 아침! 어떻게 지내?
+B | Not bad. A little tired, though. | 나쁘지 않아. 근데 좀 피곤해.
+A | Same here. Coffee first! | 나도. 일단 커피부터!
+* How's it going? | 잘 지내? | How are you?보다 캐주얼. 발음: 하우짓고잉
+* though | (문장 끝) 그래도, 근데 | 말끝에 붙이는 구어체 습관
+* Same here. | 나도 그래. | Me too.와 같은 뜻
+
+@T1 커피 주문하기 | 여행 · 카페
+A | Hi, what can I get for you? | 안녕하세요, 뭘 드릴까요?
+B | Can I get a medium latte, please? | 미디엄 라떼 하나 주시겠어요?
+A | For here or to go? | 드시고 가세요, 가져가세요?
+B | To go, please. | 가져갈게요.
+* What can I get for you? | 뭘 드릴까요? | 점원 단골 문장 — 왓캔아이겟포유
+* Can I get ~? | ~주시겠어요? | 주문 만능 패턴
+* For here or to go? | 매장에서? 포장? | 포장 = to go (미국)
+
+@D1 이름 묻기 | 일상 · 소개
+A | Sorry, what was your name again? | 미안, 이름이 뭐였더라?
+B | It's Min. Nice to meet you. | 민이에요. 만나서 반가워요.
+A | Nice to meet you too, Min. | 저도 반가워요, 민.
+* What was your name again? | 이름이 뭐였죠? | 잊어버렸을 때 공손하게 — again이 핵심
+* Nice to meet you. | 만나서 반가워요. | 헤어질 땐 Nice meeting you.
+
+@M1 시트콤: 늦잠 잔 룸메이트 | 드라마&영화 · 시트콤
+A | Wake up! You're gonna be late! | 일어나! 너 늦겠다!
+B | Five more minutes... | 5분만 더…
+A | You said that an hour ago. | 그 말 한 시간 전에도 했거든.
+* gonna | going to의 구어 | 미드 리스닝 필수 — 거나
+* Five more minutes. | 5분만 더. | 시트콤 단골 대사
+* ago | ~전에 | an hour ago = 한 시간 전
+
+@S1 Twinkle, Twinkle, Little Star | 노래 · 동요 (Jane Taylor, 1806)
+♪ | Twinkle, twinkle, little star, | 반짝반짝 작은 별
+♪ | How I wonder what you are! | 네가 무엇인지 너무 궁금해!
+♪ | Up above the world so high, | 세상 위 저 높은 곳에
+♪ | Like a diamond in the sky. | 하늘의 다이아몬드처럼
+* twinkle | 반짝이다 | 트윙클 — w 발음 살리기
+* I wonder ~ | ~가 궁금하다 | I wonder why. = 왜 그런지 궁금해
+* up above | 저 위에 | 운율: star/are, high/sky
+
+@B1 전화 받기 | 비즈니스 · 전화
+A | Hello, this is Min speaking. | 여보세요, 민입니다.
+B | Hi, Min. It's Sarah from ABC. | 안녕하세요, ABC의 사라예요.
+A | Oh, hi Sarah! What can I do for you? | 아, 사라! 무엇을 도와드릴까요?
+* This is ~ speaking. | ~입니다 (전화) | 전화에서는 I am 대신 This is
+* It's ~ from ... | …의 ~입니다 | 회사명과 함께 자기소개
+* What can I do for you? | 무엇을 도와드릴까요? | 용건 묻기
+
+@T1 길 묻기 | 여행 · 길
+A | Excuse me, where's the subway station? | 실례합니다, 지하철역이 어디예요?
+B | Go straight and turn left at the corner. | 쭉 가서 모퉁이에서 왼쪽으로 도세요.
+A | Thanks a lot! | 정말 고마워요!
+* Excuse me | 실례합니다 | 말 걸 때 첫마디
+* go straight | 직진하다 |
+* turn left at ~ | ~에서 좌회전 | at the light = 신호등에서
+
+@D1 날씨 이야기 | 일상 · 스몰토크
+A | It's freezing today! | 오늘 엄청 춥다!
+B | Yeah, I should've worn a jacket. | 응, 재킷 입고 올걸.
+* freezing | 꽁꽁 얼 정도로 추운 | cold보다 훨씬 강함
+* should've p.p. | ~할걸 그랬다 | 슈르브 — 후회 표현, 리스닝 주의
+
+@M1 로맨스: 첫 데이트 신청 | 드라마&영화 · 로맨스
+A | So... are you free this Saturday? | 그래서… 이번 토요일에 시간 돼?
+B | Maybe. Why? | 아마도. 왜?
+A | I was wondering if you'd like to grab dinner. | 저녁 같이 먹을래 싶어서.
+B | I'd love to. | 좋아.
+* Are you free ~? | ~에 시간 돼? | 약속 잡기 기본
+* I was wondering if ~ | 혹시 ~할까 해서 | 아주 공손한 부탁·제안
+* I'd love to. | 기꺼이. 좋아. | 수락의 정석
+
+@B1 자기소개 (회사) | 비즈니스 · 소개
+A | I work in finance at a bank in Seoul. | 서울의 은행 재무 쪽에서 일해요.
+B | Oh, how long have you been there? | 아, 거기서 얼마나 일하셨어요?
+A | About ten years now. | 이제 10년쯤 됐어요.
+* I work in ~ | ~분야에서 일해요 | in = 분야, at = 회사
+* How long have you been ~? | 얼마나 ~했어요? | 현재완료 질문
+* about ~ now | 이제 ~쯤 |
+
+@T1 호텔 체크인 | 여행 · 호텔
+A | Hi, I have a reservation under Kim. | 안녕하세요, 김으로 예약했어요.
+B | Welcome! Can I see your ID, please? | 환영합니다! 신분증 볼 수 있을까요?
+A | Sure, here you go. | 네, 여기요.
+* I have a reservation under ~ | ~이름으로 예약했어요 | under + 이름
+* Here you go. | 여기 있어요. | 물건 건넬 때
+* ID | 신분증 | 아이디 — 여권은 passport
+
+@D1 마트에서 | 일상 · 쇼핑
+A | Do you have any oat milk? | 귀리 우유 있어요?
+B | Aisle five, on the bottom shelf. | 5번 통로 맨 아래 칸이요.
+* Do you have any ~? | ~있어요? |
+* aisle | 통로 | 발음: 아일 (s 묵음!)
+* shelf | 선반, 칸 | top/middle/bottom shelf
+
+@S1 Row, Row, Row Your Boat | 노래 · 동요 (전래, 1852)
+♪ | Row, row, row your boat | 저어라, 저어라, 배를 저어라
+♪ | Gently down the stream. | 물결 따라 살살
+♪ | Merrily, merrily, merrily, merrily, | 즐겁게, 즐겁게
+♪ | Life is but a dream. | 인생은 꿈일 뿐
+* row | (노를) 젓다 | 로우 — 줄(row)과 철자 같음
+* gently | 부드럽게 |
+* but a dream | 단지 꿈일 뿐 | but = only (옛 표현)
+
+@M1 액션 영화: 탈출 | 드라마&영화 · 액션
+A | We need to get out of here. Now! | 여기서 나가야 해. 당장!
+B | The door's locked! | 문이 잠겼어!
+A | Then we'll take the window. | 그럼 창문으로 가자.
+* get out of here | 여기서 나가다 | 겟아우러히어 — 놀람 표현으로도 씀 (말도 안 돼!)
+* take the window | 창문으로 나가다 | take = 경로를 택하다
+* Now! | 당장! |
+
+@B1 회의 시간 잡기 | 비즈니스 · 일정
+A | Does 2 p.m. tomorrow work for you? | 내일 오후 2시 괜찮으세요?
+B | That works. See you then. | 좋아요. 그때 봬요.
+* Does ~ work for you? | ~괜찮으세요? | 일정 조율 1순위 표현
+* That works. | 괜찮아요. | That works for me.
+* See you then. | 그때 봬요. |
+
+@T1 식당 예약 | 여행 · 식당
+A | Table for two, please. | 두 명이요.
+B | Do you have a reservation? | 예약하셨어요?
+A | No, we don't. Is there a wait? | 아뇨. 기다려야 하나요?
+B | About fifteen minutes. | 15분 정도요.
+* Table for two | 두 명 자리 |
+* Is there a wait? | 대기 있어요? |
+* about ~ minutes | 약 ~분 |
+
+@D1 집안일 부탁 | 일상 · 가족
+A | Can you take out the trash? | 쓰레기 좀 버려 줄래?
+B | Sure, I'll do it after dinner. | 응, 저녁 먹고 할게.
+* take out the trash | 쓰레기를 내다 버리다 | 미국 가정 단골 표현
+* I'll do it after ~ | ~하고 나서 할게 |
+
+@M1 코미디: 이상한 선물 | 드라마&영화 · 코미디
+A | Uh... thanks. What is it? | 어… 고마워. 이게 뭐야?
+B | It's a sweater for your cat. | 네 고양이 스웨터야.
+A | I don't have a cat. | 나 고양이 없는데.
+B | Well, now you have a reason to get one. | 그럼 이제 키울 이유가 생겼네.
+* What is it? | 이게 뭐야? |
+* a reason to ~ | ~할 이유 |
+* get one | 하나 들이다/사다 | one = 앞의 명사 대신
+
+@B1 이메일 확인 | 비즈니스 · 메일
+A | Did you get my email? | 제 메일 받으셨어요?
+B | Yes, I'll get back to you by noon. | 네, 정오까지 답 드릴게요.
+* Did you get ~? | ~받았어요? |
+* get back to (someone) | 나중에 답을 주다 | 비즈니스 필수 구동사
+* by noon | 정오까지 | by = 기한
+
+@T1 공항 체크인 | 여행 · 공항
+A | Window or aisle? | 창가요, 통로요?
+B | Aisle, please. And can I check this bag? | 통로요. 그리고 이 가방 부칠 수 있나요?
+A | Sure. Put it on the scale. | 네. 저울에 올려 주세요.
+* window or aisle | 창가 or 통로 | aisle = 아일
+* check a bag | 짐을 부치다 | carry-on = 기내 반입
+* scale | 저울 |
+
+@D1 약속 취소 | 일상 · 친구
+A | Sorry, something came up. Can we do it another day? | 미안, 일이 생겼어. 다른 날 할까?
+B | No worries. Just text me. | 괜찮아. 문자 줘.
+* Something came up. | 일이 생겼어. | 이유 말하기 곤란할 때 만능
+* No worries. | 괜찮아. |
+* text me | 문자 해 |
+
+@M1 가족 드라마: 엄마의 잔소리 | 드라마&영화 · 가족
+A | Did you eat? You look thin. | 밥은 먹었니? 말라 보이네.
+B | Mom, I'm fine. Really. | 엄마, 나 괜찮아. 진짜로.
+A | That's what you always say. | 너는 맨날 그렇게 말하지.
+* You look ~ | ~해 보여 |
+* Really. | 진짜로. | 강조
+* That's what you always say. | 넌 늘 그 말이야. | 미드 단골 대사
+
+@S1 My Bonnie Lies over the Ocean | 노래 · 민요 (스코틀랜드 전래)
+♪ | My Bonnie lies over the ocean, | 내 사랑은 바다 건너에 있네
+♪ | My Bonnie lies over the sea. | 내 사랑은 바다 저편에
+♪ | Oh, bring back my Bonnie to me. | 오, 내 사랑을 돌려 주오
+* bonnie | 아름다운 (사람), 연인 | 스코틀랜드 영어
+* lie over | 저편에 있다 | lie = 놓여 있다
+* bring back | 돌려주다, 데려오다 |
+
+@B1 동료에게 도움 요청 | 비즈니스 · 동료
+A | Got a minute? | 잠깐 시간 돼요?
+B | Sure, what's up? | 그럼요, 무슨 일이에요?
+A | Could you take a look at this slide? | 이 슬라이드 좀 봐 줄래요?
+* Got a minute? | 잠깐 시간 돼? | Do you have a minute? 축약
+* What's up? | 무슨 일이야? |
+* take a look at | ~를 한번 보다 |
+
+@T1 택시 타기 | 여행 · 교통
+A | Can you take me to this address? | 이 주소로 가 주시겠어요?
+B | Sure. Traffic's bad, though. | 네. 근데 차가 막혀요.
+A | That's okay. I'm not in a hurry. | 괜찮아요. 급하지 않아요.
+* take me to ~ | ~로 데려다주세요 |
+* Traffic's bad. | 차가 막혀요. | traffic jam
+* in a hurry | 급한 |

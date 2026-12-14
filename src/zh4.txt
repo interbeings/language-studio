@@ -1,0 +1,238 @@
+# 中文 — Level 4 (고급): 긴 문장·격식 표현·성어
+@B4 전략 회의: 시장 진출 | 비즈니스 · 전략
+A | 东南亚市场潜力很大，但竞争对手已经抢先一步布局了，我们必须加快节奏。 | Dōngnányà shìchǎng qiánlì hěn dà, dàn jìngzhēng duìshǒu yǐjīng qiǎngxiān yí bù bùjú le, wǒmen bìxū jiākuài jiézòu. | 동남아 시장은 잠재력이 크지만 경쟁사가 이미 한발 앞서 포석을 깔았어요. 속도를 높여야 합니다.
+B | 我同意，不过盲目扩张风险太大，建议先在越南试点，积累经验后再全面铺开。 | wǒ tóngyì, búguò mángmù kuòzhāng fēngxiǎn tài dà, jiànyì xiān zài Yuènán shìdiǎn, jīlěi jīngyàn hòu zài quánmiàn pūkāi. | 동의합니다. 다만 무작정 확장하면 위험이 크니 베트남에서 먼저 시범 운영하고 경험을 쌓은 뒤 전면 확대하는 걸 제안합니다.
+A | 好，就这么定了。下个月拿出具体方案，要有数据支撑。 | hǎo, jiù zhème dìng le. xià ge yuè ná chū jùtǐ fāng'àn, yào yǒu shùjù zhīchēng. | 좋아요, 그렇게 정하죠. 다음 달까지 구체적인 방안을 내되, 데이터 근거가 있어야 해요.
+* 抢先一步 | qiǎngxiān yí bù | 한발 앞서다 |
+* 布局 | bùjú | 포석을 깔다, 전략적 배치 | 비즈니스 핵심어
+* 试点 | shìdiǎn | 시범 운영(하다) |
+* 全面铺开 | quánmiàn pūkāi | 전면 확대하다 |
+* 数据支撑 | shùjù zhīchēng | 데이터 근거 |
+
+@B4 합작 계약 서명식 | 비즈니스 · 의전
+A | 今天我们两家企业正式签约，标志着双方的合作迈上了一个新台阶。 | jīntiān wǒmen liǎng jiā qǐyè zhèngshì qiānyuē, biāozhì zhe shuāngfāng de hézuò mài shàng le yí ge xīn táijiē. | 오늘 양사가 정식 계약을 체결함으로써 양측의 협력이 새로운 단계로 올라섰음을 의미합니다.
+B | 感谢贵方的信任。我们相信，强强联合一定能实现互利共赢。 | gǎnxiè guìfāng de xìnrèn. wǒmen xiāngxìn, qiáng qiáng liánhé yídìng néng shíxiàn hùlì gòngyíng. | 귀측의 신뢰에 감사드립니다. 강자 간의 연합이 반드시 상호 이익과 공동 번영을 이룰 것이라 믿습니다.
+* 签约 | qiānyuē | 계약을 체결하다 |
+* 标志着 | biāozhì zhe | ~를 의미하다, 상징하다 | 연설 단골
+* 迈上新台阶 | mài shàng xīn táijiē | 새로운 단계로 올라서다 |
+* 强强联合 | qiáng qiáng liánhé | 강자끼리의 연합 |
+* 互利共赢 | hùlì gòngyíng | 상호 이익, 공동 번영 | 공식 문구
+
+@D4 부모님 노후 대화 | 일상 · 가족
+A | 爸妈年纪越来越大了，我一直在想要不要把他们接过来一起住。 | bà mā niánjì yuè lái yuè dà le, wǒ yìzhí zài xiǎng yào bu yào bǎ tāmen jiē guòlái yìqǐ zhù. | 부모님 연세가 점점 많아지셔서, 모셔 와서 같이 살까 계속 생각 중이야.
+B | 想法是好的，可老人习惯了老家的生活，未必愿意离开熟悉的环境。 | xiǎngfǎ shì hǎo de, kě lǎorén xíguàn le lǎojiā de shēnghuó, wèibì yuànyì líkāi shúxi de huánjìng. | 생각은 좋은데, 어르신들은 고향 생활에 익숙하셔서 익숙한 환경을 떠나고 싶어 하실지 모르겠어.
+A | 你说得有道理，还是先问问他们自己的意思吧。 | nǐ shuō de yǒu dàolǐ, háishi xiān wènwen tāmen zìjǐ de yìsi ba. | 일리 있네. 그래도 먼저 부모님 의견부터 여쭤봐야겠다.
+* 越来越 | yuè lái yuè | 점점 더 |
+* 接过来 | jiē guòlái | 모셔 오다 |
+* 未必愿意 | wèibì yuànyì | 원하실지 모르겠다 |
+* 有道理 | yǒu dàolǐ | 일리 있다 |
+
+@M4 중드 장편 드라마: 가업 승계 | 드라마&영화 · 가족 비즈니스
+A | 这个家族企业是你爷爷一手创办的，传到你手里，绝不能毁在你身上。 | zhège jiāzú qǐyè shì nǐ yéye yìshǒu chuàngbàn de, chuán dào nǐ shǒu li, jué bù néng huǐ zài nǐ shēnshang. | 이 가업은 네 할아버지가 손수 일군 거다. 네 손에 넘어왔으니 절대 너 때문에 무너져선 안 돼.
+B | 爸，时代变了。如果一味守旧，早晚会被市场淘汰。 | bà, shídài biàn le. rúguǒ yíwèi shǒujiù, zǎowǎn huì bèi shìchǎng táotài. | 아버지, 시대가 변했어요. 무작정 옛것만 지키면 조만간 시장에서 도태될 거예요.
+A | 创新可以，但不能忘本。你记住这句话。 | chuàngxīn kěyǐ, dàn bù néng wàng běn. nǐ jìzhù zhè jù huà. | 혁신은 좋다. 하지만 근본을 잊어선 안 돼. 이 말 명심해라.
+* 一手创办 | yìshǒu chuàngbàn | 손수 창업하다 |
+* 毁 | huǐ | 망치다, 무너뜨리다 |
+* 一味守旧 | yíwèi shǒujiù | 무작정 옛것을 고수하다 |
+* 被~淘汰 | bèi ~ táotài | ~에 의해 도태되다 |
+* 忘本 | wàng běn | 근본을 잊다 |
+
+@T4 여행 일정 변경 협상 | 여행 · 여행사
+A | 由于台风，我们原定的海岛行程被取消了，旅行社能不能给个合理的解决方案？ | yóuyú táifēng, wǒmen yuándìng de hǎidǎo xíngchéng bèi qǔxiāo le, lǚxíngshè néng bu néng gěi ge hélǐ de jiějué fāng'àn? | 태풍 때문에 원래 예정된 섬 일정이 취소됐는데, 여행사에서 합리적인 해결책을 줄 수 있나요?
+B | 非常抱歉。我们可以全额退款，或者免费改到桂林，并额外赠送一晚住宿。 | fēicháng bàoqiàn. wǒmen kěyǐ quán'é tuìkuǎn, huòzhě miǎnfèi gǎi dào Guìlín, bìng éwài zèngsòng yì wǎn zhùsù. | 정말 죄송합니다. 전액 환불해 드리거나, 무료로 구이린으로 변경하고 1박을 추가로 드릴 수 있습니다.
+* 由于 | yóuyú | ~로 인해 | 격식체
+* 原定 | yuándìng | 원래 예정된 |
+* 全额退款 | quán'é tuìkuǎn | 전액 환불 |
+* 额外赠送 | éwài zèngsòng | 추가로 증정하다 |
+
+@B4 위기 관리: 언론 대응 | 비즈니스 · 홍보
+A | 关于网上流传的产品质量问题，公司高度重视，已第一时间成立调查小组。 | guānyú wǎngshàng liúchuán de chǎnpǐn zhìliàng wèntí, gōngsī gāodù zhòngshì, yǐ dì yī shíjiān chénglì diàochá xiǎozǔ. | 온라인에 퍼진 제품 품질 문제에 대해 회사는 매우 중시하고 있으며, 즉시 조사팀을 구성했습니다.
+A | 一旦核实，我们将承担全部责任，并给消费者一个满意的交代。 | yídàn héshí, wǒmen jiāng chéngdān quánbù zérèn, bìng gěi xiāofèizhě yí ge mǎnyì de jiāodài. | 사실이 확인되면 모든 책임을 지고 소비자께 납득할 만한 설명을 드리겠습니다.
+* 高度重视 | gāodù zhòngshì | 매우 중시하다 | 공식 성명 단골
+* 第一时间 | dì yī shíjiān | 즉시, 가장 먼저 |
+* 核实 | héshí | 사실 확인하다 |
+* 给~一个交代 | gěi ~ yí ge jiāodài | ~에게 해명·책임 있는 답을 주다 |
+
+@D4 진로 상담 | 일상 · 인생
+A | 我在一家大公司干了十年，稳定是稳定，可总觉得自己在原地踏步。 | wǒ zài yì jiā dà gōngsī gàn le shí nián, wěndìng shì wěndìng, kě zǒng juéde zìjǐ zài yuándì tàbù. | 대기업에서 10년 일했는데, 안정적이긴 하지만 늘 제자리걸음 하는 느낌이야.
+B | 人到中年想改变很正常，但别为了跳槽而跳槽，先想清楚自己真正想要什么。 | rén dào zhōngnián xiǎng gǎibiàn hěn zhèngcháng, dàn bié wèile tiàocáo ér tiàocáo, xiān xiǎng qīngchu zìjǐ zhēnzhèng xiǎng yào shénme. | 중년에 변화를 원하는 건 당연해. 근데 이직을 위한 이직은 하지 말고, 진짜 원하는 걸 먼저 확실히 생각해.
+* A是A，可~ | A shì A, kě | A하긴 A한데 ~ | 양보 구문
+* 原地踏步 | yuándì tàbù | 제자리걸음 |
+* 跳槽 | tiàocáo | 이직하다 |
+* 为了A而A | wèile ~ ér | A를 위한 A |
+
+@M4 중드 법정극: 최후 진술 | 드라마&영화 · 법정
+A | 审判长，被告人当时完全是出于自卫，现场证据也清楚地证明了这一点。 | shěnpànzhǎng, bèigàorén dāngshí wánquán shì chūyú zìwèi, xiànchǎng zhèngjù yě qīngchu de zhèngmíng le zhè yì diǎn. | 재판장님, 피고인은 당시 전적으로 정당방위였고, 현장 증거도 이를 명확히 증명합니다.
+A | 法律不仅要惩恶，更要保护那些在危急关头挺身而出的普通人。 | fǎlǜ bùjǐn yào chéng è, gèng yào bǎohù nàxiē zài wēijí guāntóu tǐngshēn ér chū de pǔtōng rén. | 법은 악을 벌할 뿐 아니라, 위급한 순간에 용감히 나선 보통 사람들을 더욱 보호해야 합니다.
+* 审判长 | shěnpànzhǎng | 재판장 |
+* 出于自卫 | chūyú zìwèi | 정당방위에서 비롯되다 |
+* 不仅~更 | bùjǐn ~ gèng | ~할 뿐 아니라 더욱 |
+* 挺身而出 | tǐngshēn ér chū | 용감하게 나서다 | 성어
+
+@B4 투자 설명회 | 비즈니스 · 투자
+A | 过去三年，我们的年复合增长率保持在百分之四十以上，客户留存率也稳居行业前列。 | guòqù sān nián, wǒmen de nián fùhé zēngzhǎng lǜ bǎochí zài bǎi fēn zhī sìshí yǐshàng, kèhù liúcún lǜ yě wěn jū hángyè qiánliè. | 지난 3년간 연평균 성장률을 40% 이상 유지했고, 고객 유지율도 업계 선두권을 지키고 있습니다.
+B | 数据很漂亮，但你们的盈利模式能不能持续？毕竟烧钱换来的增长并不可靠。 | shùjù hěn piàoliang, dàn nǐmen de yínglì móshì néng bu néng chíxù? bìjìng shāo qián huàn lái de zēngzhǎng bìng bù kěkào. | 숫자는 훌륭한데, 수익 모델이 지속 가능합니까? 결국 돈을 태워서 얻은 성장은 믿을 수 없거든요.
+* 年复合增长率 | nián fùhé zēngzhǎng lǜ | 연평균 성장률(CAGR) |
+* 稳居前列 | wěn jū qiánliè | 선두권을 굳건히 지키다 |
+* 盈利模式 | yínglì móshì | 수익 모델 |
+* 烧钱 | shāo qián | 돈을 태우다 (적자 투자) |
+
+@S4 水调歌头·明月几时有 | 노래 · 송사 (苏轼)
+♪ | 明月几时有？把酒问青天。 | míng yuè jǐ shí yǒu? bǎ jiǔ wèn qīngtiān. | 밝은 달은 언제부터 있었나? 술잔 들고 푸른 하늘에 묻노라
+♪ | 不知天上宫阙，今夕是何年。 | bù zhī tiān shang gōngquè, jīn xī shì hé nián. | 하늘 위 궁궐에선 오늘 밤이 어느 해인지 모르겠구나
+♪ | 但愿人长久，千里共婵娟。 | dàn yuàn rén chángjiǔ, qiānlǐ gòng chánjuān. | 다만 바라노니 사람들 오래 건강하여, 천 리 떨어져도 같은 달을 보기를
+* 几时 | jǐ shí | 언제 | 고어
+* 把酒 | bǎ jiǔ | 술잔을 들다 |
+* 但愿人长久 | dàn yuàn rén chángjiǔ | 모두 오래 건강하길 | 중추절 덕담으로 인용
+* 婵娟 | chánjuān | 달 (아름다운 것) |
+
+@D4 사회 이슈 토론 | 일상 · 토론
+A | 现在年轻人不愿意结婚生孩子，你觉得主要原因是什么？ | xiànzài niánqīng rén bú yuànyì jiéhūn shēng háizi, nǐ juéde zhǔyào yuányīn shì shénme? | 요즘 젊은이들이 결혼하고 아이 낳기를 원치 않는데, 주된 이유가 뭐라고 생각해?
+B | 我觉得是多方面的：房价高、工作压力大，再加上观念也在变化。 | wǒ juéde shì duō fāngmiàn de: fángjià gāo, gōngzuò yālì dà, zài jiā shang guānniàn yě zài biànhuà. | 여러 면이 있다고 봐. 집값이 높고, 업무 스트레스가 크고, 게다가 가치관도 변하고 있지.
+A | 确实，光靠鼓励是不够的，得从根本上解决问题。 | quèshí, guāng kào gǔlì shì bú gòu de, děi cóng gēnběn shang jiějué wèntí. | 맞아. 장려만으로는 부족하고 근본적으로 문제를 해결해야 해.
+* 多方面的 | duō fāngmiàn de | 여러 측면의 |
+* 再加上 | zài jiā shang | 게다가 |
+* 观念 | guānniàn | 가치관, 관념 |
+* 从根本上 | cóng gēnběn shang | 근본적으로 |
+
+@M4 중드 첩보물: 정체 발각 | 드라마&영화 · 첩보
+A | 你潜伏在我身边三年，我竟然一点儿都没察觉。 | nǐ qiánfú zài wǒ shēnbiān sān nián, wǒ jìngrán yìdiǎnr dōu méi chájué. | 3년이나 내 곁에 잠복해 있었는데 난 전혀 눈치채지 못했군.
+B | 各为其主罢了。今天落在你手里，要杀要剐随你便。 | gè wèi qí zhǔ bà le. jīntiān luò zài nǐ shǒu li, yào shā yào guǎ suí nǐ biàn. | 각자 주인을 섬겼을 뿐이오. 오늘 당신 손에 떨어졌으니 죽이든 살리든 마음대로 하시오.
+A | 我不杀你。我要你帮我把背后的人引出来。 | wǒ bù shā nǐ. wǒ yào nǐ bāng wǒ bǎ bèihòu de rén yǐn chūlái. | 널 죽이진 않겠다. 배후를 끌어내는 걸 도와줘야겠어.
+* 潜伏 | qiánfú | 잠복하다 |
+* 竟然 | jìngrán | 뜻밖에도 |
+* 各为其主 | gè wèi qí zhǔ | 각자 제 주인을 위하다 | 성어
+* 随你便 | suí nǐ biàn | 마음대로 해 |
+
+@B4 연말 성과 연설 | 비즈니스 · 연설
+A | 回顾这一年，我们经历了市场的寒冬，也收获了意想不到的突破。 | huígù zhè yì nián, wǒmen jīnglì le shìchǎng de hándōng, yě shōuhuò le yìxiǎng bú dào de tūpò. | 올 한 해를 돌아보면, 우리는 시장의 혹한기를 겪었고 뜻밖의 돌파구도 얻었습니다.
+A | 成绩属于每一位并肩作战的同事。新的一年，让我们继续携手同行，再创佳绩！ | chéngjì shǔyú měi yí wèi bìngjiān zuòzhàn de tóngshì. xīn de yì nián, ràng wǒmen jìxù xiéshǒu tóngxíng, zài chuàng jiājì! | 이 성과는 어깨를 나란히 싸운 모든 동료의 것입니다. 새해에도 손잡고 함께 나아가 더 좋은 성과를 만듭시다!
+* 回顾 | huígù | 돌아보다 |
+* 寒冬 | hándōng | 혹한기 (불황 은유) |
+* 并肩作战 | bìngjiān zuòzhàn | 어깨를 나란히 하고 싸우다 |
+* 携手同行 | xiéshǒu tóngxíng | 손잡고 함께 가다 |
+* 再创佳绩 | zài chuàng jiājì | 다시 좋은 성과를 내다 | 연말 연설 필수
+
+@D4 이웃 갈등 중재 | 일상 · 커뮤니티
+A | 楼上装修噪音太大，已经影响到大家休息了，咱们得找物业好好谈谈。 | lóushàng zhuāngxiū zàoyīn tài dà, yǐjīng yǐngxiǎng dào dàjiā xiūxi le, zánmen děi zhǎo wùyè hǎohāo tántan. | 위층 인테리어 소음이 너무 커서 다들 쉬지를 못해요. 관리사무소에 제대로 얘기해야겠어요.
+B | 不过也要讲道理，装修是人家的权利，我们可以要求他们规定时间施工。 | búguò yě yào jiǎng dàolǐ, zhuāngxiū shì rénjiā de quánlì, wǒmen kěyǐ yāoqiú tāmen guīdìng shíjiān shīgōng. | 그래도 합리적이어야 해요. 인테리어는 그분들 권리니까, 정해진 시간에 공사하도록 요구할 수 있죠.
+* 装修 | zhuāngxiū | 인테리어 공사 |
+* 物业 | wùyè | 관리사무소 |
+* 讲道理 | jiǎng dàolǐ | 이치를 따지다, 합리적이다 |
+* 人家 | rénjiā | 남, 그 사람 |
+
+@T4 의료 관광 상담 | 여행 · 상담
+A | 我想利用这次假期顺便做个全面体检，贵院可以提供外语服务吗？ | wǒ xiǎng lìyòng zhè cì jiàqī shùnbiàn zuò ge quánmiàn tǐjiǎn, guì yuàn kěyǐ tígōng wàiyǔ fúwù ma? | 이번 휴가를 이용해 종합 검진도 받고 싶은데, 귀 병원에서 외국어 서비스가 되나요?
+B | 可以，我们有专门的国际部，全程有翻译陪同，报告也可以出英文版。 | kěyǐ, wǒmen yǒu zhuānmén de guójì bù, quánchéng yǒu fānyì péitóng, bàogào yě kěyǐ chū Yīngwén bǎn. | 네, 전담 국제부가 있어서 통역이 전 과정 동행하고, 결과지도 영문판으로 드릴 수 있어요.
+* 利用 | lìyòng | 이용하다 |
+* 体检 | tǐjiǎn | 건강검진 |
+* 全程陪同 | quánchéng péitóng | 전 과정 동행 |
+* 出~版 | chū ~ bǎn | ~판으로 발행하다 |
+
+@M4 중드 멜로: 이별 | 드라마&영화 · 멜로
+A | 我们之间，也许从一开始就是个错误。 | wǒmen zhījiān, yěxǔ cóng yì kāishǐ jiù shì ge cuòwù. | 우리 사이는 어쩌면 처음부터 잘못이었는지도 몰라.
+B | 你可以说我们不合适，但别说我们的过去是错误。那些日子，我是真心的。 | nǐ kěyǐ shuō wǒmen bù héshì, dàn bié shuō wǒmen de guòqù shì cuòwù. nàxiē rìzi, wǒ shì zhēnxīn de. | 우리가 안 맞는다고는 해도, 우리 과거가 잘못이었다고는 하지 마. 그 시절 난 진심이었어.
+A | 正因为是真心的，所以才更舍不得放手。 | zhèng yīnwèi shì zhēnxīn de, suǒyǐ cái gèng shěbude fàngshǒu. | 진심이었기 때문에 더 놓기가 아쉬운 거야.
+* 从一开始 | cóng yì kāishǐ | 처음부터 |
+* 真心 | zhēnxīn | 진심 |
+* 正因为~所以才 | zhèng yīnwèi ~ suǒyǐ cái | 바로 ~이기 때문에 |
+* 舍不得 | shěbude | 아까워서 ~못 하다, 아쉽다 |
+
+@B4 공급망 리스크 회의 | 비즈니스 · 운영
+A | 单一供应商的风险已经暴露出来了，一旦断供，整条生产线都会停摆。 | dānyī gōngyìngshāng de fēngxiǎn yǐjīng bàolù chūlái le, yídàn duàngōng, zhěng tiáo shēngchǎnxiàn dōu huì tíngbǎi. | 단일 공급업체 리스크가 이미 드러났어요. 공급이 끊기면 생산 라인 전체가 멈춥니다.
+B | 所以我建议引入第二家供应商，虽然短期成本会上升，但能大大降低风险。 | suǒyǐ wǒ jiànyì yǐnrù dì èr jiā gōngyìngshāng, suīrán duǎnqī chéngběn huì shàngshēng, dàn néng dàdà jiàngdī fēngxiǎn. | 그래서 두 번째 공급업체 도입을 제안합니다. 단기 비용은 오르겠지만 리스크를 크게 낮출 수 있어요.
+* 供应商 | gōngyìngshāng | 공급업체 |
+* 断供 | duàngōng | 공급 중단 |
+* 停摆 | tíngbǎi | 멈추다, 마비되다 |
+* 虽然~但 | suīrán ~ dàn | 비록 ~지만 |
+
+@D4 명절 귀성 | 일상 · 명절
+A | 春运的票太难抢了，我定了好几个闹钟，最后还是只抢到站票。 | chūnyùn de piào tài nán qiǎng le, wǒ dìng le hǎo jǐ ge nàozhōng, zuìhòu háishi zhǐ qiǎng dào zhànpiào. | 춘절 귀성표는 너무 구하기 힘들어. 알람을 몇 개나 맞췄는데 결국 입석표만 구했어.
+B | 站十几个小时？太辛苦了。要不咱们拼车回去，路上还能轮流开。 | zhàn shí jǐ ge xiǎoshí? tài xīnkǔ le. yàobù zánmen pīnchē huíqù, lùshang hái néng lúnliú kāi. | 십몇 시간을 서서? 너무 힘들다. 차라리 우리 카풀해서 가자. 가는 길에 교대로 운전하고.
+* 春运 | chūnyùn | 춘절 특별 수송 기간 |
+* 抢票 | qiǎng piào | 표를 쟁탈하다 |
+* 站票 | zhànpiào | 입석표 |
+* 拼车 | pīnchē | 카풀하다 |
+* 轮流 | lúnliú | 교대로 |
+
+@S4 오리지널 C-pop: 追光的人 | 노래 · 응원가 스타일 (오리지널 가사)
+♪ | 就算全世界都说我不行， | jiùsuàn quán shìjiè dōu shuō wǒ bù xíng, | 온 세상이 내가 안 된다고 해도
+♪ | 我也要坚持走到黎明。 | wǒ yě yào jiānchí zǒu dào límíng. | 나는 끝까지 새벽까지 걸어갈 거야
+♪ | 每一次跌倒都是勋章， | měi yí cì diēdǎo dōu shì xūnzhāng, | 넘어질 때마다 그건 훈장이고
+♪ | 追光的人，终会被光照亮。 | zhuī guāng de rén, zhōng huì bèi guāng zhàoliàng. | 빛을 쫓는 사람은 결국 빛에 비춰지리라
+* 就算~也 | jiùsuàn ~ yě | 설령 ~하더라도 |
+* 黎明 | límíng | 새벽, 여명 |
+* 跌倒 | diēdǎo | 넘어지다 |
+* 勋章 | xūnzhāng | 훈장 |
+
+@M4 중드 사극: 충신의 간언 | 드라마&영화 · 사극
+A | 陛下，臣斗胆直言：如今国库空虚，若再大兴土木，恐怕会民怨沸腾。 | bìxià, chén dǒudǎn zhíyán: rújīn guókù kōngxū, ruò zài dà xīng tǔmù, kǒngpà huì mínyuàn fèiténg. | 폐하, 신이 감히 직언드리옵니다. 지금 국고가 비었는데 또 대규모 토목 공사를 벌이시면 백성의 원성이 들끓을까 두렵사옵니다.
+B | 大胆！你是在教朕做事吗？ | dàdǎn! nǐ shì zài jiāo zhèn zuò shì ma? | 무엄하다! 지금 짐을 가르치려는 것이냐?
+A | 臣不敢。臣只求陛下以天下苍生为重。 | chén bù gǎn. chén zhǐ qiú bìxià yǐ tiānxià cāngshēng wéi zhòng. | 신이 어찌 감히. 다만 폐하께서 천하 백성을 중히 여기시길 바랄 뿐이옵니다.
+* 斗胆 | dǒudǎn | 감히 |
+* 大兴土木 | dà xīng tǔmù | 대규모 토목 공사를 벌이다 | 성어
+* 民怨沸腾 | mínyuàn fèiténg | 백성의 원성이 들끓다 | 성어
+* 以~为重 | yǐ ~ wéi zhòng | ~를 중시하다 |
+
+@B4 디지털 전환 제안 | 비즈니스 · 혁신
+A | 传统渠道的增长已经见顶，数字化转型不是选择题，而是生存题。 | chuántǒng qúdào de zēngzhǎng yǐjīng jiàn dǐng, shùzìhuà zhuǎnxíng bú shì xuǎnzé tí, ér shì shēngcún tí. | 전통 채널의 성장은 이미 정점을 찍었습니다. 디지털 전환은 선택이 아니라 생존의 문제입니다.
+B | 道理大家都懂，关键是怎么落地。员工的抵触情绪怎么化解？ | dàolǐ dàjiā dōu dǒng, guānjiàn shì zěnme luòdì. yuángōng de dǐchù qíngxù zěnme huàjiě? | 이치는 다 알죠. 관건은 어떻게 실행하느냐예요. 직원들의 반감은 어떻게 풀 겁니까?
+A | 先从痛点最明显的部门入手，用实际效果说服大家。 | xiān cóng tòngdiǎn zuì míngxiǎn de bùmén rùshǒu, yòng shíjì xiàoguǒ shuōfú dàjiā. | 페인 포인트가 가장 뚜렷한 부서부터 착수해서 실제 효과로 설득하겠습니다.
+* 见顶 | jiàn dǐng | 정점을 찍다 |
+* 不是A，而是B | bú shì ~ ér shì | A가 아니라 B |
+* 落地 | luòdì | 실행하다, 현실화하다 | 비즈니스 유행어
+* 痛点 | tòngdiǎn | 페인 포인트 |
+* 入手 | rùshǒu | 착수하다 |
+
+@D4 노후 재테크 이야기 | 일상 · 재테크
+A | 光靠退休金肯定不够，我打算每个月定投一部分基金，细水长流。 | guāng kào tuìxiūjīn kěndìng bú gòu, wǒ dǎsuàn měi ge yuè dìngtóu yí bùfen jījīn, xì shuǐ cháng liú. | 퇴직금만으론 분명 부족해. 매달 일부를 펀드에 적립식으로 넣을 생각이야, 조금씩 꾸준히.
+B | 思路是对的，不过别把鸡蛋放在同一个篮子里，要分散投资。 | sīlù shì duì de, búguò bié bǎ jīdàn fàng zài tóng yí ge lánzi li, yào fēnsàn tóuzī. | 방향은 맞아. 근데 달걀을 한 바구니에 담지 말고 분산 투자해야 해.
+* 定投 | dìngtóu | 적립식 투자 |
+* 细水长流 | xì shuǐ cháng liú | 조금씩 오래 | 성어
+* 别把鸡蛋放在同一个篮子里 | bié bǎ jīdàn fàng zài tóng yí ge lánzi li | 달걀을 한 바구니에 담지 마라 |
+* 分散投资 | fēnsàn tóuzī | 분산 투자 |
+
+@S4 오리지널 중국 민요풍: 故乡的月 | 노래 · 민요 스타일 (오리지널 가사)
+♪ | 故乡的月亮挂在老槐树梢， | gùxiāng de yuèliang guà zài lǎo huáishù shāo, | 고향의 달은 늙은 회화나무 끝에 걸려 있고
+♪ | 妈妈的灯火总在窗前等我回家。 | māma de dēnghuǒ zǒng zài chuāng qián děng wǒ huíjiā. | 엄마의 등불은 늘 창가에서 나를 기다리네
+♪ | 走过千山万水，才明白， | zǒu guò qiān shān wàn shuǐ, cái míngbai, | 천산만수를 지나고서야 알았네
+♪ | 最暖的地方，叫做家。 | zuì nuǎn de dìfang, jiàozuò jiā. | 가장 따뜻한 곳의 이름은 집이라는 걸
+* 树梢 | shùshāo | 나무 끝 |
+* 千山万水 | qiān shān wàn shuǐ | 머나먼 길 | 성어
+* 才明白 | cái míngbai | 그제야 알았다 |
+* 叫做 | jiàozuò | ~라고 부르다 |
+
+@T4 렌터카 사고 처리 | 여행 · 긴급
+A | 我在高速上被后车追尾了，对方坚持说是我突然刹车造成的。 | wǒ zài gāosù shang bèi hòu chē zhuīwěi le, duìfāng jiānchí shuō shì wǒ tūrán shāchē zàochéng de. | 고속도로에서 뒤차에 추돌당했는데, 상대방이 제가 갑자기 브레이크를 밟아서 그랬다고 우겨요.
+B | 先别争执，打开双闪，放好警示牌，然后报警并通知保险公司。行车记录仪的视频一定要保存好。 | xiān bié zhēngzhí, dǎkāi shuāngshǎn, fàng hǎo jǐngshì pái, ránhòu bàojǐng bìng tōngzhī bǎoxiǎn gōngsī. xíngchē jìlùyí de shìpín yídìng yào bǎocún hǎo. | 일단 다투지 말고 비상등 켜고 경고판 세운 다음, 경찰에 신고하고 보험사에 알리세요. 블랙박스 영상은 꼭 저장해 두시고요.
+* 追尾 | zhuīwěi | 추돌하다 |
+* 双闪 | shuāngshǎn | 비상등 |
+* 报警 | bàojǐng | 경찰에 신고하다 |
+* 行车记录仪 | xíngchē jìlùyí | 블랙박스 |
+
+@M4 중드: 기업 인수전 | 드라마&영화 · 비즈니스
+A | 你以为低价收购我们公司就能高枕无忧了？我们的核心团队可不会跟着你走。 | nǐ yǐwéi dījià shōugòu wǒmen gōngsī jiù néng gāo zhěn wú yōu le? wǒmen de héxīn tuánduì kě bú huì gēnzhe nǐ zǒu. | 우리 회사를 헐값에 인수하면 마음 놓을 수 있을 줄 알았어? 우리 핵심 팀은 너를 따라가지 않을 거야.
+B | 商场如战场，没有永远的朋友，只有永远的利益。 | shāngchǎng rú zhànchǎng, méiyǒu yǒngyuǎn de péngyou, zhǐ yǒu yǒngyuǎn de lìyì. | 비즈니스는 전쟁터야. 영원한 친구는 없고 영원한 이익만 있을 뿐이지.
+* 收购 | shōugòu | 인수하다 |
+* 高枕无忧 | gāo zhěn wú yōu | 베개를 높이 하고 근심 없다 | 성어
+* 商场如战场 | shāngchǎng rú zhànchǎng | 비즈니스는 전쟁터 |
+* 利益 | lìyì | 이익 |
+
+@D4 자원봉사 경험 | 일상 · 사회
+A | 去年我去山区支教了一个月，那段经历彻底改变了我对生活的看法。 | qùnián wǒ qù shānqū zhījiào le yí ge yuè, nà duàn jīnglì chèdǐ gǎibiàn le wǒ duì shēnghuó de kànfǎ. | 작년에 산간 지역에 한 달간 교육 봉사를 갔는데, 그 경험이 삶에 대한 내 시각을 완전히 바꿔 놨어.
+B | 能具体说说吗？是什么让你感触最深？ | néng jùtǐ shuōshuo ma? shì shénme ràng nǐ gǎnchù zuì shēn? | 구체적으로 얘기해 줄 수 있어? 뭐가 가장 와닿았어?
+A | 孩子们条件那么艰苦，眼里却充满了对知识的渴望。 | háizimen tiáojiàn nàme jiānkǔ, yǎn li què chōngmǎn le duì zhīshi de kěwàng. | 아이들 환경은 그렇게 열악한데, 눈에는 지식에 대한 갈망이 가득했어.
+* 支教 | zhījiào | 교육 봉사하다 |
+* 彻底 | chèdǐ | 철저히, 완전히 |
+* 感触最深 | gǎnchù zuì shēn | 가장 깊이 와닿다 |
+* 却 | què | 오히려, 그런데 |
+* 渴望 | kěwàng | 갈망 |
+
+@B4 해외 법인장 취임사 | 비즈니스 · 연설
+A | 承蒙总部信任，我有幸担任中国区负责人。我深知肩上的担子不轻。 | chéngméng zǒngbù xìnrèn, wǒ yǒuxìng dānrèn Zhōngguó qū fùzérén. wǒ shēnzhī jiān shang de dànzi bù qīng. | 본사의 신뢰를 받아 영광스럽게도 중국 지역 책임자를 맡게 되었습니다. 어깨 위의 짐이 가볍지 않음을 잘 압니다.
+A | 我将坚持本土化战略，尊重中国市场的规律，与各位同事一起打造一支有战斗力的团队。 | wǒ jiāng jiānchí běntǔhuà zhànlüè, zūnzhòng Zhōngguó shìchǎng de guīlǜ, yǔ gèwèi tóngshì yìqǐ dǎzào yì zhī yǒu zhàndòulì de tuánduì. | 현지화 전략을 견지하고 중국 시장의 법칙을 존중하며, 동료 여러분과 함께 전투력 있는 팀을 만들겠습니다.
+* 承蒙 | chéngméng | ~을 입어, ~덕분에 (겸양) | 격식체
+* 有幸 | yǒuxìng | 영광스럽게도 |
+* 肩上的担子 | jiān shang de dànzi | 어깨 위의 짐(책임) |
+* 本土化 | běntǔhuà | 현지화 |
+* 打造 | dǎzào | 만들어 내다 |
