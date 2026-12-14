@@ -313,12 +313,25 @@ function go(o){stopSpeak();stopRec();Object.assign(R,o);render();if(!o.keepScrol
 function setAcc(l){const m=l?META[l]:{c1:"#4263eb",c2:"#7950f2"};document.documentElement.style.setProperty("--acc",m.c1);document.documentElement.style.setProperty("--acc2",m.c2);}
 function render(){
   setAcc(R.lang);const app=$("#app");
-  const V={home:Home,lang:Lang,unit:Unit,quiz:QuizShell,favs:Favs,hist:History}[R.view];
-  app.innerHTML=V();
-  if(R.view==="unit")bindUnit();
-  if(R.view==="quiz")startQuiz();
-  if(R.view==="hist")loadHistory();
+  try{
+    if(R.view==="unit"&&(!R.lang||!DATA[R.lang]||!curUnit())){const l=R.lang&&DATA[R.lang]?R.lang:"en";R={view:"unit",lang:l,uid:nextUnit(l).id,tab:"listen",cat:"ALL"};}
+    const V={home:Home,lang:Lang,unit:Unit,quiz:QuizShell,favs:Favs,hist:History}[R.view]||Home;
+    app.innerHTML=V();
+    if(R.view==="unit")bindUnit();
+    if(R.view==="quiz")startQuiz();
+    if(R.view==="hist")loadHistory();
+  }catch(e){showErr(e);}
 }
+function showErr(e){
+  const msg=(e&&(e.message||e.reason&&e.reason.message))||String(e);
+  if(/NotAllowedError|AbortError|interrupted|^Script error|ResizeObserver/i.test(msg+" "+(e&&e.name||"")))return;
+  const app=$("#app");if(!app)return;
+  app.insertAdjacentHTML("afterbegin",`<div class="card" style="border:2px solid var(--bad);margin-top:12px"><b>⚠️ 오류가 났어요</b><div class="muted" style="margin:6px 0;word-break:break-all">${esc(msg)} ${e&&e.lineno?"(줄 "+e.lineno+")":""}<br>화면: ${esc(R.view)} ${esc(R.lang||"")} ${esc(R.uid||"")} ${esc(R.tab||"")}</div><button class="btn sm" onclick="R={view:'home',lang:null,uid:null,tab:'listen',cat:'ALL'};render()">홈으로</button> <span class="muted">이 문구를 캡처해서 보내 주세요.</span></div>`);
+  window.scrollTo(0,0);
+}
+window.addEventListener("error",e=>showErr(e));
+window.addEventListener("unhandledrejection",e=>showErr(e.reason||e));
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".cont");if(!b)return;e.preventDefault();e.stopPropagation();go({view:"unit",lang:b.dataset.cl,uid:b.dataset.cu,tab:"listen",cat:"ALL"});},true);
 
 /* ---------- 홈 ---------- */
 function Home(){
@@ -332,7 +345,7 @@ function Home(){
     h+=`<div class="lcard" onclick="go({view:'lang',lang:'${l}',cat:'ALL'})">${sceneSVG(l,200)}${l==="ja"?petals(8):""}
     <div class="info"><div class="big">${M.ko}<small>${M.name}</small></div><div class="goal">${M.goal}</div>
     <div class="foot"><div class="ring" style="--p:${p}"><b>${p}%</b></div><div style="font-size:12.5px;line-height:1.35"><b>${DATA[l].length}개 장면</b><br><span style="opacity:.85">다음: ${esc(nx.title)}</span></div>
-    <button class="cont" onclick="event.stopPropagation();go({view:'unit',lang:'${l}',uid:'${nx.id}',tab:'listen'})">이어서 ▶</button></div></div></div>`;
+    <button class="cont" data-cl="${l}" data-cu="${nx.id}">이어서 ▶</button></div></div></div>`;
   }
   h+=`<div class="tip" style="border-left-color:#7950f2">🎧 음성은 기기 내장 원어민 음성을 사용해요. 🎤 발음 코칭은 크롬(안드로이드·PC)과 최신 사파리에서 동작하며, 처음 한 번 마이크 허용이 필요해요.</div>`;
   return h;
