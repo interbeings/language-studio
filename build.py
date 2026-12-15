@@ -37,10 +37,12 @@ def parse(lang):
             if cur is None:
                 sys.exit(f"content before header {where}")
             if line.startswith("%"):  # 명대사 메타: 작품 | 연도 | 장면 설명 | 유튜브 검색어 | 이모지
+                # 6번째(선택): 유튜브 영상 주소, 7번째(선택): 사진 주소
                 f5 = [p.strip() for p in line[1:].split("|")]
-                if len(f5) != 5:
-                    sys.exit(f"bad film meta {where}: {line}")
-                cur["film"] = {"work": f5[0], "year": f5[1], "scene": f5[2], "yt": f5[3], "emoji": f5[4]}
+                if not 5 <= len(f5) <= 7:
+                    sys.exit(f"bad film meta (5~7 fields) {where}: {line}")
+                f5 += [""] * (7 - len(f5))
+                cur["film"] = {"work": f5[0], "year": f5[1], "scene": f5[2], "yt": f5[3], "emoji": f5[4], "video": f5[5], "image": f5[6]}
                 continue
             is_key = line.startswith("*")
             parts = [p.strip() for p in line.lstrip("*").split("|")]
