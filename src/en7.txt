@@ -255,3 +255,115 @@ Mary | Then let's not waste this one. Coffee? | 그럼 오늘도 낭비하지 �
 * every day of our lives | 우리 삶의 하루하루 | 함께하는 매일을 소중히
 * don't want to miss ~ | ~을 놓치고 싶지 않다 | I don't want to miss any of it.
 * notice the little things | 작은 것들을 알아차리다 | 일상의 소소한 행복
+
+@F3 It's not personal, Sonny. It's strictly business. | 대부 · 철저히 사업일 뿐
+% The Godfather | 1972 | 아버지가 습격당한 뒤, 가업과 거리를 두던 막내 마이클이 형 소니와 고문 변호사 톰 앞에서 직접 나서겠다고 말하는 장면. | The Godfather it's not personal Sonny it's strictly business | 🍷 | https://youtu.be/cOfThIzLDsI
+Michael | It's not personal, Sonny. It's strictly business. | 개인적인 감정이 아니야, 소니. 철저히 사업이야.
+Sonny | You? You were never part of the family business. | 네가? 넌 집안일에 한 번도 끼지 않았잖아.
+Tom | Mike, think about it. This isn't the army. | 마이크, 잘 생각해. 여긴 군대가 아니야.
+Michael | I know. That's why they won't expect it from me. | 알아. 그래서 그들이 나는 예상 못 할 거야.
+Sonny | Pop is in the hospital, and you want me to stay calm? | 아버지는 병원에 계신데 나보고 침착하라고?
+Michael | Getting angry is exactly what they want. | 화내는 게 바로 그들이 원하는 거야.
+Tom | He has a point, Sonny. Let's hear him out. | 일리가 있어, 소니. 끝까지 들어 보자.
+Michael | Set up the meeting. Somewhere public. | 만남을 잡아. 사람 많은 곳으로.
+Sonny | Look at you, college boy. All grown up. | 이것 봐라, 대학생 도련님. 다 컸네.
+Michael | Somebody has to protect this family. | 누군가는 이 가족을 지켜야 해.
+* It's strictly business. | 사적인 감정 없는 일일 뿐이야 | 비즈니스에서 냉정한 결정을 설명할 때
+* hear someone out | 끝까지 들어 주다 | Just hear me out.
+* have a point | 일리가 있다 | You have a point.
+
+@F3 Keep your friends close, but your enemies closer. | 대부 2 · 적은 더 가까이
+% The Godfather Part II | 1974 | 네바다 저택 서재에서, 가문을 이끄는 마이클이 아버지에게 배운 교훈을 떠올리며 측근 프랭키에게 당분간 적과 손잡으라고 설득하는 장면. | Godfather Part II keep your friends close but your enemies closer | ♟️ | https://youtu.be/a6ihtvtWGBw
+Michael | Keep your friends close, but your enemies closer. | 친구는 가까이, 적은 더 가까이 둬라.
+Frankie | Mike, you want me to make peace with those brothers? | 마이크, 그 형제들이랑 화해하라는 거야?
+Michael | For now. I need them to think we're weak. | 당분간은. 그들이 우리가 약하다고 생각하게 해야 해.
+Frankie | They've been pushing into my neighborhood for months. | 몇 달째 내 구역을 넘보고 있다고.
+Michael | I know. Be patient a little longer. | 알아. 조금만 더 참아.
+Frankie | Your father never asked me to be patient. | 자네 아버지는 나한테 참으라고 한 적이 없어.
+Michael | My father had different enemies. | 아버지의 적은 달랐지.
+Frankie | All right, Mike. I'll trust you on this. | 알았어, 마이크. 이번엔 자넬 믿겠네.
+Michael | Good. Say nothing to anyone. | 좋아. 아무에게도 말하지 마.
+Frankie | My lips are sealed. | 입 꾹 다물지.
+* keep ~ close | ~을 가까이 두다 | Keep your friends close.
+* be patient | 참다, 인내하다 | Please be patient.
+* My lips are sealed. | 비밀 지킬게 | 입에 지퍼를 채우는 제스처와 함께
+
+@F2 Live together, die alone. | 로스트 · 함께 살지 않으면
+% Lost | 2004 | 추락 6일째, 물과 식량 문제로 생존자들이 다투자 의사 잭이 리더로 나서 모두를 한데 모으는 장면. | Lost live together die alone Jack speech | 🏝️ | https://youtu.be/R1RU67r4MPI
+Jack | Live together, die alone. | 함께 살지 않으면 혼자 죽는다.
+Kate | Jack, everyone is fighting over the last bottles of water. | 잭, 다들 마지막 물병을 두고 싸우고 있어.
+Jack | Then we need to find fresh water today. | 그럼 오늘 안에 깨끗한 물을 찾아야 해.
+Sawyer | Who made you the boss, doc? | 누가 당신을 대장으로 만들었지, 의사 양반?
+Jack | Nobody. But somebody has to organize this. | 아무도. 하지만 누군가는 이걸 정리해야 해.
+Locke | There are caves in the valley. I saw water there. | 계곡에 동굴이 있어. 거기서 물을 봤어.
+Kate | Caves would also protect us from the rain. | 동굴이면 비도 피할 수 있겠다.
+Sawyer | And what if rescue comes to the beach? | 해변으로 구조대가 오면?
+Jack | It's been six days. We can't just wait anymore. | 벌써 6일이야. 더는 그냥 기다릴 수 없어.
+Kate | I'm with you. Let's go. | 난 네 편이야. 가자.
+* Live together, die alone. | 함께 살지 않으면 혼자 죽는다 | 협력이 곧 생존이라는 뜻
+* Who made you the boss? | 누가 너를 대장 시켰어? | 나서는 사람에게 반발할 때
+* I'm with you. | 나도 같은 생각이야, 네 편이야 | 동의·지지
+
+@F2 We have to go back! | 로스트 · 돌아가야 해
+% Lost | 2007 | 섬을 떠난 뒤 괴로워하던 잭이 밤의 공항 근처에서 케이트를 붙잡고 섬으로 돌아가야 한다고 호소하는 장면. | Lost we have to go back Kate scene | ✈️ | https://youtu.be/qg2HhxTZV84
+Jack | We have to go back! | 우린 돌아가야 해!
+Kate | Jack, you look terrible. Have you been sleeping? | 잭, 얼굴이 엉망이야. 잠은 자고 있어?
+Jack | I can't sleep. I keep dreaming about the island. | 잠을 못 자. 계속 섬 꿈을 꿔.
+Kate | We got off. That's what we wanted. | 우린 빠져나왔잖아. 그게 우리가 원한 거였고.
+Jack | We left people behind. That was a mistake. | 사람들을 두고 왔어. 그건 실수였어.
+Kate | You can't change what happened. | 일어난 일은 바꿀 수 없어.
+Jack | Maybe not, but I can try to fix it. | 그럴지도. 하지만 바로잡으려고 해 볼 순 있어.
+Kate | I have to go. Someone is waiting for me. | 가야 해. 누가 날 기다려.
+Jack | Kate, please. Just listen to me. | 케이트, 제발. 내 말 좀 들어 줘.
+Kate | Goodbye, Jack. Take care of yourself. | 잘 있어, 잭. 몸 조심해.
+* We have to go back! | 돌아가야 해! | 과거·예전 장소로 돌아가자는 외침
+* leave ~ behind | ~을 두고 떠나다 | Don't leave anyone behind.
+* fix it | 바로잡다, 고치다 | I can try to fix it.
+
+@F2 See you in another life, brother. | 로스트 · 다음 생에 보자
+% Lost | 2005 | 밤의 운동장에서 우연히 만난 잭과 데스몬드가 짧은 대화를 나눈 뒤 헤어지며 남긴 작별 인사. 훗날 섬에서 다시 만나며 두 사람을 잇는 말이 돼요. | Lost Desmond see you in another life brother | 🏟️ | https://youtu.be/WqiByYcwSJc
+Desmond | See you in another life, brother. | 다음 생에 보자, 친구.
+Desmond | You all right there? You went down hard. | 괜찮아? 세게 넘어졌네.
+Jack | It's just my ankle. I'll be fine. | 발목일 뿐이야. 괜찮을 거야.
+Desmond | You run here every night? | 매일 밤 여기서 뛰어?
+Jack | When I can't stop thinking, yeah. | 생각이 멈추지 않을 때는.
+Desmond | Same here. I'm training for a race around the world. | 나도. 세계 일주 경주를 준비 중이거든.
+Jack | Around the world? That's a long way. | 세계 일주? 먼 길이네.
+Desmond | I've got something to prove. | 증명할 게 있어서.
+Jack | Well, good luck with that. | 음, 행운을 빌어.
+Desmond | Thanks. Take it easy on that ankle. | 고마워. 그 발목 무리하지 마.
+* See you in another life. | 다음 생에 보자 / 언젠가 또 보자 | 친한 사람과 헤어질 때
+* go down hard | 세게 넘어지다 | He went down hard.
+* take it easy on ~ | ~을 무리하지 않다 | Take it easy on your knee.
+
+@F2 I'm getting you out of here. | 프리즌 브레이크 · 여기서 꺼내 줄게
+% Prison Break | 2005 | 일부러 같은 교도소에 들어온 동생 마이클이 사형수 형 링컨과 처음 마주쳐, 반드시 탈옥시키겠다고 말하는 장면. | Prison Break Michael Lincoln I'm getting you out of here | ⛓️ | https://youtu.be/LSd6pk3IuWk
+Michael | I'm getting you out of here. | 형을 여기서 꺼내 줄게.
+Lincoln | Michael? What are you doing in here? | 마이클? 네가 왜 여기 있어?
+Michael | Keep your voice down. The guards are watching. | 목소리 낮춰. 교도관들이 보고 있어.
+Lincoln | You robbed a bank to get in here? Are you crazy? | 여기 들어오려고 은행을 털었다고? 미쳤어?
+Michael | It was the only way to get close to you. | 형한테 가까이 갈 유일한 방법이었어.
+Lincoln | I've got one month left, Michael. | 한 달 남았어, 마이클.
+Michael | That's enough time. I have a plan. | 그거면 충분해. 계획이 있어.
+Lincoln | Nobody breaks out of Fox River. | 폭스 리버에서 탈옥한 사람은 없어.
+Michael | Then we'll be the first. | 그럼 우리가 처음이 되는 거지.
+Lincoln | You should never have come here. | 넌 여기 오지 말았어야 했어.
+* get ~ out of here | ~을 여기서 빼내다 | I'm getting you out of here.
+* Keep your voice down. | 목소리 낮춰 | 조용히 하라고 할 때
+* break out of ~ | ~에서 탈출하다 | break out of prison
+
+@F3 Preparation can only take you so far. | 프리즌 브레이크 · 준비는 거기까지
+% Prison Break | 2005 | 탈옥 전날 밤, 감방 동료 수크레가 불안해하자 마이클이 계획과 믿음에 대해 이야기하는 장면. | Prison Break preparation can only take you so far leap of faith | 🗺️
+Michael | Preparation can only take you so far. | 준비로 갈 수 있는 데는 한계가 있어.
+Sucre | Papi, are you sure this is going to work tonight? | 파피, 오늘 밤 이게 정말 될까?
+Michael | I've checked every pipe and every wall a hundred times. | 모든 배관과 벽을 백 번은 확인했어.
+Sucre | But what if something goes wrong? | 하지만 뭔가 잘못되면?
+Michael | Something always goes wrong. What matters is how we react. | 뭔가는 늘 잘못돼. 중요한 건 우리가 어떻게 대처하느냐야.
+Sucre | That doesn't make me feel better, man. | 그 말 들으니 하나도 안 나아지는데.
+Michael | After a certain point, you just have to trust the plan. | 어느 순간부터는 그냥 계획을 믿어야 해.
+Sucre | And trust you. | 그리고 너를 믿어야 하고.
+Michael | And trust each other. | 그리고 서로를 믿어야 하지.
+Sucre | All right. For Maricruz, I'm in. | 좋아. 마리크루즈를 위해서라면, 나도 할게.
+* take you so far | 어느 정도까지만 도움이 되다 | Talent can only take you so far.
+* go wrong | 잘못되다 | What if something goes wrong?
+* I'm in. | 나도 할게, 끼워 줘 | 참여 의사를 밝힐 때
