@@ -1,257 +1,257 @@
 # English — 명대사 (영화·드라마): 짧은 명대사 1줄 + 그 표현을 쓰는 오리지널 생활 대화
 # % 작품 | 연도 | 장면 설명(직접 요약) | 유튜브 검색어 | 이모지
 @F2 Here's looking at you, kid. | 카사블랑카 · 건배 인사
-% Casablanca | 1942 | 릭이 일사와 술잔을 들며 건네는 건배 인사. 영화 전체에 걸쳐 두 사람의 추억을 상징하는 말로 반복돼요. | Casablanca Here's looking at you kid scene | 🥂 | https://youtu.be/ToqlshgXpcc
+% Casablanca | 1942 | 안개 낀 공항에서 릭이 사랑하는 일사를 떠나보내며 건네는 작별 인사. 두 사람의 추억을 상징하는 말로 영화 속에서 여러 번 나와요. | Casablanca Here's looking at you kid scene | 🥂 | https://youtu.be/ToqlshgXpcc
 Rick | Here's looking at you, kid. | 그대 눈동자에 건배.
-A | Cheers to our first reunion in ten years! | 10년 만의 첫 동창회를 위해 건배!
-B | Here's looking at you, kid. Just like in Casablanca. | 그대 눈동자에 건배. 카사블랑카에서처럼.
-A | You've seen that old movie? | 그 옛날 영화 봤어?
-B | Of course. It's a classic. My dad loves it. | 당연하지. 고전이잖아. 우리 아빠가 정말 좋아해.
-A | I've never seen it. Is it worth watching? | 난 한 번도 안 봤어. 볼 만해?
-B | Absolutely. The ending is unforgettable. | 완전. 결말이 잊을 수가 없어.
-A | Then let's watch it together this weekend. | 그럼 이번 주말에 같이 보자.
-B | Deal. I'll bring the popcorn. | 좋아. 팝콘은 내가 가져갈게.
-A | And I'll bring the wine. Cheers again! | 그럼 와인은 내가. 다시 건배!
-* Here's looking at you, kid. | 그대 눈동자에 건배 (건배 인사) | 친한 사이의 건배 농담으로 지금도 씀
-* Cheers to ~ | ~를 위해 건배 | Cheers to us!
-* worth watching | 볼 만한 | worth + -ing
+Ilsa | The plane is about to leave, Rick. I can hear the engines. | 비행기가 곧 떠나요, 릭. 엔진 소리가 들려요.
+Rick | Then there's no time to argue. You're getting on it. | 그럼 따질 시간 없어. 당신은 저걸 타는 거야.
+Ilsa | But what about you? What about us? | 하지만 당신은요? 우리는요?
+Rick | Some things are bigger than the two of us. | 세상엔 우리 둘보다 더 큰 일도 있어.
+Ilsa | You're saying goodbye, aren't you? | 작별 인사를 하는 거죠, 그렇죠?
+Rick | I'm saying he needs you more than I do. | 그 사람에겐 나보다 당신이 더 필요하다는 거야.
+Ilsa | I'll never forget those days in Paris. | 파리에서의 그날들을 절대 잊지 못할 거예요.
+Rick | Neither will I. Now, chin up. | 나도 그래. 자, 고개 들어.
+Ilsa | Goodbye, Rick. Take care of yourself. | 안녕, 릭. 몸 조심해요.
+* Here's looking at you, kid. | 그대 눈동자에 건배 / 잘 지내 | 건배나 작별 때 쓰는 다정한 말
+* bigger than ~ | ~보다 더 중요한 | Some things are bigger than us.
+* chin up | 기운 내, 고개 들어 | 낙담한 사람을 격려할 때
 
 @F2 May the Force be with you. | 스타워즈 · 행운을 빌어
-% Star Wars | 1977 | 반란군이 결전을 앞두고 서로에게 건네는 작별 인사. 이후 시리즈 전체의 상징적인 인사말이 됐어요. | Star Wars May the Force be with you scene | 🌌 | https://youtu.be/pOVnogzqkXw
-General | May the Force be with you. | 포스가 함께하기를.
-A | My big presentation is in ten minutes. | 큰 발표가 10분 남았어.
-B | You'll be great. May the Force be with you! | 잘할 거야. 포스가 함께하길!
-A | Ha! Thanks, Master Yoda. | 하! 고마워요, 요다 마스터.
-B | Seriously, take a deep breath. You prepared well. | 진짜로, 심호흡해. 준비 잘했잖아.
-A | I'm just worried about the Q&A. | 질의응답이 걱정돼서.
-B | If you don't know something, just say you'll follow up. | 모르는 게 있으면 나중에 답하겠다고 하면 돼.
-A | Good tip. Okay, I'm going in. | 좋은 팁이야. 좋아, 들어간다.
-B | Go get them! | 가서 보여 줘!
-A | See you on the other side. | 끝나고 보자.
+% Star Wars | 1977 | 반란군의 데스스타 공격 직전, 보상만 받고 떠나려던 한 솔로가 출격하는 루크에게 건네는 작별 인사. | Star Wars May the Force be with you scene | 🌌 | https://youtu.be/pOVnogzqkXw
+Han | May the Force be with you. | 포스가 함께하기를.
+Luke | You're really leaving, Han? Right before the attack? | 정말 떠나는 거야, 한? 공격 바로 직전에?
+Han | I got paid. I've got debts to take care of. | 돈은 받았어. 처리할 빚이 있거든.
+Luke | We could use a good pilot like you. | 너 같은 좋은 조종사가 있으면 큰 힘이 될 텐데.
+Han | Flying straight at that station? That's a bad bet, kid. | 저 기지로 곧장 날아간다고? 승산 없는 내기야, 꼬마.
+Luke | Somebody has to do it. | 누군가는 해야 해.
+Han | Well, don't do anything stupid out there. | 그럼 거기서 무모한 짓은 하지 마.
+Luke | You too. I hope you find what you're looking for. | 너도. 네가 찾는 걸 찾길 바라.
+Han | Hey, kid... good luck. | 이봐, 꼬마… 행운을 빌어.
+Luke | Thanks, Han. I'll see you when it's over. | 고마워, 한. 끝나면 보자.
 * May the Force be with you. | 행운을 빌어 (스타워즈식) | 5월 4일은 'May the 4th be with you' 데이
-* follow up | 후속 조치하다, 나중에 답하다 | I'll follow up by email.
-* Go get them! | 가서 보여 줘! | 응원 표현, 보통 Go get 'em!
+* could use | ~가 있으면 좋겠다 | We could use some help.
+* a bad bet | 승산 없는 선택 | That's a bad bet.
 
 @F1 I'll be back. | 터미네이터 · 곧 돌아올게
 % The Terminator | 1984 | 경찰서 접수대에서 출입을 거절당한 터미네이터가 무표정하게 남기는 한마디. 잠시 뒤 정말로 '돌아옵니다'. | The Terminator I'll be back scene | 🤖 | https://youtu.be/Lj5bciUc1G0
 Terminator | I'll be back. | 다시 올 거다.
-A | Excuse me, the store is closing now. | 실례합니다, 이제 가게 문 닫아요.
-B | Oh no, I didn't find the size I wanted. | 아, 원하는 사이즈를 못 찾았는데.
-A | We'll get new stock tomorrow morning. | 내일 아침에 새 물건이 들어와요.
-B | Okay. I'll be back! | 알겠어요. 다시 올게요!
-A | Ha, you sound like the Terminator. | 하, 터미네이터 같네요.
-B | That's the idea. What time do you open? | 노린 거예요. 몇 시에 열어요?
-A | Ten a.m. Come early for the best choice. | 오전 10시요. 일찍 오시면 고르기 좋아요.
-B | I will. Thanks for your help. | 그럴게요. 도와주셔서 감사해요.
-A | See you tomorrow! | 내일 봬요!
-* I'll be back. | 다시 올게 | 영화 명대사라 장난스럽게 쓰기 좋음
-* new stock | 신규 입고 상품 | in stock = 재고 있음
-* That's the idea. | 그게 목적이야, 노린 거야 |
+Sergeant | Sir, visiting hours are over. | 선생님, 면회 시간 끝났어요.
+Terminator | I'm here to see Sarah Connor. | 사라 코너를 만나러 왔다.
+Sergeant | She's giving a statement right now. Nobody goes in. | 지금 진술 중이에요. 아무도 못 들어가요.
+Terminator | How long will it take? | 얼마나 걸리지?
+Sergeant | Could be hours. Have a seat if you want to wait. | 몇 시간 걸릴 수도 있어요. 기다리실 거면 앉으세요.
+Terminator | I don't have hours. | 몇 시간이나 기다릴 수 없다.
+Sergeant | Then come back tomorrow, pal. | 그럼 내일 다시 와요, 친구.
+Terminator | Understood. | 알겠다.
+Sergeant | Wait... what's that noise outside? | 잠깐… 밖에서 무슨 소리지?
+* I'll be back. | 다시 올게 | 잠깐 자리 비울 때 농담으로도 씀
+* visiting hours | 면회 시간 | Visiting hours are over.
+* have a seat | 앉으세요 | 정중하게 자리를 권할 때
 
 @F3 You can't handle the truth! | 어 퓨 굿 맨 · 법정 대치
 % A Few Good Men | 1992 | 법정에서 젊은 변호사가 진실을 요구하자, 증언대의 대령이 분노하며 외치는 장면. 법정 영화 최고의 대치 장면으로 꼽혀요. | A Few Good Men You can't handle the truth scene | ⚖️ | https://youtu.be/zNOO10tF4yQ
 Colonel | You can't handle the truth! | 넌 진실을 감당 못 해!
-A | So, did you read my report? Be honest. | 그래서 내 보고서 읽어 봤어? 솔직하게.
-B | Are you sure? You can't handle the truth! | 진짜? 넌 진실을 감당 못 할걸!
-A | Ha, try me. | 하, 말해 봐.
-B | Okay. The data is strong, but the conclusion is weak. | 좋아. 데이터는 탄탄한데 결론이 약해.
-A | Weak how? | 어떻게 약한데?
-B | You never say what we should actually do next. | 우리가 다음에 뭘 해야 하는지 전혀 말하지 않잖아.
-A | That's fair. I'll add clear recommendations. | 맞는 말이야. 명확한 제안을 추가할게.
-B | See? You handled the truth pretty well. | 봐. 진실 꽤 잘 감당하네.
-A | Thanks for being honest with me. | 솔직하게 말해 줘서 고마워.
-* You can't handle the truth! | 넌 진실을 감당 못 해! | 농담으로 '솔직히 말하면 충격받을걸'
-* Try me. | 말해 봐, 해 봐 (도전) |
-* That's fair. | 일리 있어 |
+Kaffee | Colonel, did you order the Code Red? | 대령님, 코드 레드를 명령하셨습니까?
+Judge | You'll answer the question, Colonel. | 질문에 답하세요, 대령.
+Colonel | I've served this country for thirty years, Lieutenant. | 나는 30년간 이 나라를 위해 복무했네, 중위.
+Kaffee | With respect, sir, that's not what I asked. | 외람되지만, 그건 제가 여쭌 게 아닙니다.
+Colonel | Where I work, one mistake can cost lives. | 내가 일하는 곳에선 실수 하나가 목숨을 앗아 가네.
+Kaffee | Two Marines are on trial for following orders. Whose orders? | 해병 두 명이 명령을 따른 죄로 재판 중입니다. 누구의 명령이었습니까?
+Colonel | Orders are given for a reason. | 명령에는 이유가 있는 법이야.
+Kaffee | So you admit you gave one? | 그럼 명령을 내리셨다고 인정하시는 겁니까?
+Colonel | I did my job, and I'd do it again. | 난 내 일을 했고, 다시 해도 똑같이 할 거네.
+* You can't handle the truth! | 넌 진실을 감당 못 해! | 과장된 농담으로도 씀
+* With respect | 외람되지만 (반대 의견 앞) | With all due respect, ...
+* on trial | 재판 중인 | He's on trial for fraud.
 
 @F2 Life was like a box of chocolates. | 포레스트 검프 · 인생은 초콜릿 상자
-% Forrest Gump | 1994 | 버스 정류장 벤치에 앉은 포레스트가 옆 사람에게 어머니가 해 준 인생 이야기를 꺼내는 장면이에요. | Forrest Gump box of chocolates scene | 🍫 | https://youtu.be/vdtqSaJO-iM
+% Forrest Gump | 1994 | 버스 정류장 벤치에서 포레스트가 옆자리 사람에게 초콜릿을 권하며 엄마에게 들은 말을 들려주는 장면. | Forrest Gump box of chocolates scene | 🍫 | https://youtu.be/vdtqSaJO-iM
 Forrest | Life was like a box of chocolates. | 인생은 초콜릿 상자 같은 거래요.
-A | I can't believe I got transferred to the Busan office. | 부산 지사로 발령 났다니 믿기지 않아.
-B | Life is like a box of chocolates, right? | 인생은 초콜릿 상자 같은 거잖아?
-A | You never know what you're gonna get. | 뭘 고를지 아무도 모르지.
-B | Exactly. Maybe it'll be a good one. | 바로 그거야. 좋은 걸 고른 걸 수도 있어.
-A | The seafood is amazing there, at least. | 적어도 거기 해산물은 끝내주지.
-B | And the beach is right there. | 바다도 바로 앞이고.
-A | You're right. I'll try to see it as an adventure. | 맞아. 모험이라고 생각해 볼게.
-B | That's the spirit. I'll visit you every summer. | 그 마음가짐이야. 여름마다 놀러 갈게.
-A | Promise? | 약속해?
-* Life is like a box of chocolates. | 인생은 초콜릿 상자 같다 | 무엇이 나올지 모른다는 뜻
-* You never know what you're gonna get. | 뭐가 나올지 모른다 |
-* get transferred | 전근 가다 |
+Woman | Excuse me, is this seat taken? | 실례지만, 이 자리 비었나요?
+Forrest | No, ma'am. Would you like a chocolate? | 아니요, 부인. 초콜릿 드실래요?
+Woman | Oh, no, thank you. I'm waiting for the number nine bus. | 아, 괜찮아요. 9번 버스 기다리는 중이에요.
+Forrest | My mama said you never know what you're gonna get. | 우리 엄마는 뭐가 걸릴지 아무도 모른다고 하셨어요.
+Woman | That's a sweet thing to say. | 참 다정한 말이네요.
+Forrest | She was a smart lady. I miss her a lot. | 엄마는 똑똑한 분이셨어요. 많이 보고 싶어요.
+Woman | Where are you headed today? | 오늘 어디 가세요?
+Forrest | To see a friend. I haven't seen her in a long time. | 친구 만나러요. 오랫동안 못 봤어요.
+Woman | Well, I hope it goes well. | 잘되길 바랄게요.
+* Life was like a box of chocolates. | 인생은 초콜릿 상자 같은 것 | 앞일은 알 수 없다는 뜻
+* Is this seat taken? | 이 자리 비었나요? | 대중교통·카페에서 필수
+* Where are you headed? | 어디 가세요? | head = 향하다
 
 @F2 Show me the money! | 제리 맥과이어 · 돈을 보여 줘
-% Jerry Maguire | 1996 | 위기에 빠진 스포츠 에이전트에게 고객인 미식축구 선수가 전화로 외치게 시키는 장면. 계약 협상의 상징이 됐어요. | Jerry Maguire Show me the money scene | 💰 | https://youtu.be/FCgy0dphOGc
+% Jerry Maguire | 1996 | 해고된 에이전트 제리가 하나 남은 고객 로드에게 전화로 매달리자, 로드가 진심을 증명하라며 이 말을 외치게 하는 장면. | Jerry Maguire Show me the money scene | 💰 | https://youtu.be/FCgy0dphOGc
 Rod | Show me the money! | 돈을 보여 줘!
-A | The startup wants me to join as their marketing director. | 그 스타트업이 나를 마케팅 이사로 원해.
-B | Great! What's the salary? | 좋다! 연봉은?
-A | They're offering stock options instead of a big salary. | 연봉 대신 스톡옵션을 준대.
-B | Hmm. Show me the money! | 음. 돈을 보여 줘야지!
-A | That's exactly what I told them. | 나도 딱 그렇게 말했어.
-B | And what did they say? | 그랬더니 뭐래?
-A | They'll send a revised offer tomorrow. | 내일 수정 제안을 보내겠대.
-B | Good. Don't sign until the numbers make sense. | 좋아. 숫자가 말이 될 때까지 서명하지 마.
-A | Don't worry. I've learned that lesson. | 걱정 마. 그 교훈은 배웠어.
-* Show me the money! | 돈(조건)을 보여 줘! | 말보다 실제 보상을 요구할 때
-* stock options | 스톡옵션 |
-* revised offer | 수정 제안 |
+Jerry | Rod, it's Jerry. I need to know you're staying with me. | 로드, 제리야. 네가 나랑 계속 갈 건지 알아야 해.
+Rod | Jerry, my man! First, let me ask you something. | 제리, 친구! 먼저 하나 물어보자.
+Jerry | Anything. Go ahead. | 뭐든지. 말해 봐.
+Rod | Are you gonna get me the contract I deserve? | 내가 받을 만한 계약을 따다 줄 거야?
+Jerry | I'll fight for every dollar. You have my word. | 1달러까지 싸워서 받아 낼게. 약속해.
+Rod | Words are cheap, man. I want to hear some energy! | 말은 쉽지. 열정 좀 들어 보자!
+Jerry | Okay, okay. What do you want me to say? | 알았어, 알았어. 뭐라고 하면 돼?
+Rod | You know what to say. Say it loud! | 뭘 말해야 하는지 알잖아. 크게 말해!
+Jerry | Fine! I'm yelling it right now! | 좋아! 지금 소리 지른다!
+* Show me the money! | 돈을 보여 줘! / 말 말고 결과로 보여 줘 | 성과·보상을 요구할 때
+* You have my word. | 약속할게 | 내 말을 걸고 약속
+* Words are cheap. | 말은 쉽다 | 행동이 중요하다는 뜻
 
 @F1 I'm the king of the world! | 타이타닉 · 세상의 왕
-% Titanic | 1997 | 잭이 배 뱃머리 난간에 올라서서 두 팔을 벌리고 바다를 향해 기쁨을 외치는 장면이에요. | Titanic I'm the king of the world scene | 🚢 | https://youtu.be/ItjXTieWKyI
+% Titanic | 1997 | 출항한 타이타닉의 뱃머리에서 잭이 친구 파브리지오와 바닷바람을 맞으며 외치는 장면. | Titanic I'm the king of the world scene | 🚢 | https://youtu.be/ItjXTieWKyI
 Jack | I'm the king of the world! | 내가 세상의 왕이다!
-A | I finally passed my driving test! | 드디어 운전면허 시험 붙었어!
-B | Congratulations! How do you feel? | 축하해! 기분이 어때?
-A | I'm the king of the world! | 내가 세상의 왕이야!
-B | Ha! Easy there, Jack. | 하! 진정해, 잭.
-A | I failed twice before, so this feels amazing. | 전에 두 번 떨어져서 너무 기분 좋아.
-B | Third time's the charm. | 세 번째엔 된다니까.
-A | Let's celebrate. Dinner's on me. | 축하하자. 저녁은 내가 살게.
-B | Can you drive us there? | 거기까지 운전해 줄 수 있어?
-A | Maybe next week. Let's take a taxi tonight! | 다음 주에. 오늘 밤은 택시 타자!
-* I'm the king of the world! | 최고로 기분 좋다! | 큰 성취 후 과장된 기쁨 표현
-* Easy there. | 진정해 |
-* Third time's the charm. | 세 번째엔 된다 | 삼세번
+Fabrizio | Jack, look! Dolphins next to the ship! | 잭, 저기 봐! 배 옆에 돌고래야!
+Jack | I see them! Come up here to the front! | 보여! 이리 앞쪽으로 올라와!
+Fabrizio | Are you crazy? We'll fall! | 미쳤어? 떨어진다고!
+Jack | Hold on to the rail. You won't fall. | 난간 꽉 잡아. 안 떨어져.
+Fabrizio | Wow, I can see all the way to the horizon! | 와, 수평선 끝까지 보여!
+Jack | Can you believe we won these tickets in a card game? | 이 표를 카드 게임으로 땄다는 게 믿겨져?
+Fabrizio | It's the luckiest day of my life! | 내 인생 최고의 행운의 날이야!
+Jack | Next stop, America! | 다음 목적지는 미국이야!
+Fabrizio | I feel like I'm flying! | 하늘을 나는 기분이야!
+* I'm the king of the world! | 내가 세상의 왕이다! | 최고로 신날 때 농담으로
+* hold on to ~ | ~을 꽉 잡다 | Hold on to the rail.
+* all the way to ~ | ~까지 쭉 | all the way to the horizon
 
 @F2 Houston, we have a problem. | 아폴로 13 · 문제가 생겼다
-% Apollo 13 | 1995 | 우주선에 사고가 나자 우주비행사가 지상 관제 센터에 침착하게 보고하는 장면. 지금도 '문제 발생'을 알리는 말로 써요. | Apollo 13 Houston we have a problem scene | 🚀 | https://youtu.be/C3J1AO9z0tA
+% Apollo 13 | 1995 | 산소 탱크가 폭발한 직후, 사령관 짐 러벨이 침착하게 휴스턴 관제센터에 상황을 보고하는 장면. | Apollo 13 Houston we have a problem scene | 🚀 | https://youtu.be/C3J1AO9z0tA
 Jim | Houston, we have a problem. | 휴스턴, 문제가 생겼다.
-A | Houston, we have a problem. | 휴스턴, 문제가 생겼어.
-B | What happened? | 무슨 일이야?
-A | The projector won't connect to my laptop. | 프로젝터가 노트북이랑 연결이 안 돼.
-B | The client arrives in five minutes! | 고객이 5분 후에 도착하는데!
-A | I know. Do you have an HDMI adapter? | 알아. HDMI 어댑터 있어?
-B | Let me check my bag. Got it! | 가방 확인해 볼게. 있다!
-A | You saved my life. | 네가 날 살렸다.
-B | Mission accomplished. | 임무 완수.
-A | Next time, I'll test everything an hour early. | 다음엔 한 시간 전에 다 테스트할게.
-* Houston, we have a problem. | 문제가 생겼어 (유머러스하게) |
-* won't connect | 연결이 안 된다 | won't = 도무지 ~하지 않는다
-* Mission accomplished. | 임무 완수 |
+Jack | What was that bang? | 방금 그 쾅 소리 뭐야?
+Fred | The ship just shook. Check the gauges! | 우주선이 흔들렸어. 계기판 확인해!
+Houston | This is Houston. Say again, please. | 여기는 휴스턴. 다시 말해 주세요.
+Jim | We're losing power, and the oxygen level is dropping. | 전력이 떨어지고 있고, 산소 수치도 내려가고 있다.
+Houston | Copy that. Stay calm. We're working on it. | 알았다. 침착하게. 지금 해결 중이다.
+Fred | Jim, look out the window. Something is leaking. | 짐, 창밖을 봐. 뭔가 새어 나가고 있어.
+Jim | Houston, we're venting gas into space. | 휴스턴, 가스가 우주로 새어 나가고 있다.
+Houston | Understood. Shut down everything you don't need. | 알았다. 필요 없는 건 전부 끄도록.
+Jim | Roger. We're going to get home, guys. | 알았다. 우린 집에 돌아간다, 친구들.
+* Houston, we have a problem. | 문제가 생겼어 | 일이 틀어졌을 때 농담으로
+* Copy that. | 알았다, 수신 완료 | 무전·업무 메신저에서
+* work on it | 해결 중이다 | We're working on it.
 
 @F1 Just keep swimming. | 니모를 찾아서 · 계속 헤엄쳐
-% Finding Nemo | 2003 | 건망증 있는 물고기 도리가 지친 친구를 격려하며 흥얼거리는 말이에요. | Finding Nemo Just keep swimming scene | 🐠 | https://youtu.be/y9FGsJ3PYVw
+% Finding Nemo | 2003 | 넓은 바다에서 길을 잃고 낙담한 말린에게 도리가 노래하듯 힘을 북돋우는 장면. | Finding Nemo Just keep swimming scene | 🐠 | https://youtu.be/y9FGsJ3PYVw
 Dory | Just keep swimming. | 그냥 계속 헤엄쳐.
-A | This marathon training is killing me. | 마라톤 훈련 때문에 죽겠어.
-B | How many weeks are left? | 몇 주 남았어?
-A | Six more weeks. I want to give up. | 6주 더. 포기하고 싶어.
-B | Just keep swimming! Or running, in your case. | 그냥 계속 헤엄쳐! 너는 달리기겠지만.
-A | Ha, thanks, Dory. | 하, 고마워, 도리.
-B | Seriously, you've come so far. | 진짜로, 여기까지 왔잖아.
-A | You're right. I ran twenty kilometers last week. | 맞아. 지난주에 20킬로 뛰었어.
-B | See? Don't stop now. | 봐. 지금 멈추지 마.
-A | Okay. One step at a time. | 좋아. 한 걸음씩.
-* Just keep swimming. | 포기하지 말고 계속해 | 힘들 때 귀엽게 격려
-* in your case | 너의 경우에는 |
-* one step at a time | 한 걸음씩 |
+Marlin | It's hopeless. We'll never find my son. | 희망이 없어. 우린 절대 내 아들을 못 찾을 거야.
+Dory | Hey, cheer up, mister! Don't give up! | 이봐요, 기운 내요, 아저씨! 포기하지 마요!
+Marlin | Don't you see? We're lost in the middle of the ocean. | 모르겠어? 우린 바다 한가운데서 길을 잃었다고.
+Dory | When things get hard, do you know what I do? | 힘들 때 내가 뭘 하는지 알아요?
+Marlin | No, and I'm afraid to ask. | 아니, 묻기도 겁나.
+Dory | I sing a little song and keep going! | 작은 노래를 부르면서 계속 가요!
+Marlin | Singing won't help us find the way. | 노래한다고 길이 찾아지진 않아.
+Dory | Maybe not, but it helps me feel better. | 아닐지도 몰라요. 그래도 기분은 나아지잖아요.
+Marlin | Fine. Which way do we go? | 알았어. 어느 쪽으로 가?
+* Just keep swimming. | 그냥 계속 헤엄쳐 / 멈추지 말고 계속 가 | 힘든 사람을 응원할 때
+* give up | 포기하다 | Don't give up!
+* feel better | 기분이 나아지다 | I hope you feel better.
 
 @F2 Why so serious? | 다크 나이트 · 왜 그렇게 심각해
-% The Dark Knight | 2008 | 조커가 상대를 위협하며 섬뜩하게 던지는 질문. 악역의 광기를 보여 주는 대표 대사예요. | The Dark Knight Why so serious scene | 🃏 | https://youtu.be/zeUsI-duhgc
+% The Dark Knight | 2008 | 조커가 범죄 조직 보스들의 비밀 회의에 불쑥 나타나 분위기를 휘어잡는 장면. | The Dark Knight Why so serious scene | 🃏 | https://youtu.be/zeUsI-duhgc
 Joker | Why so serious? | 왜 그렇게 심각해?
-A | Why so serious? It's Friday! | 왜 그렇게 심각해? 금요일인데!
-B | I just got a big bill from the dentist. | 치과에서 비싼 청구서를 받았어.
-A | Ouch. How much? | 아이고. 얼마야?
-B | Eight hundred dollars for one tooth. | 이 하나에 800달러.
-A | That's painful in more ways than one. | 여러모로 아프겠다.
-B | Very funny. | 퍽이나 웃기다.
-A | Come on, let me buy you a drink. | 에이, 내가 한잔 살게.
-B | Okay, but just one. I need to save money now. | 좋아, 근데 딱 한 잔. 이제 돈 아껴야 해.
-A | Deal. Now smile! | 좋아. 이제 웃어!
-* Why so serious? | 왜 그렇게 심각해? | 친구에게 농담으로 쓰면 OK
-* in more ways than one | 여러 의미로 | 말장난에 자주 씀
-* Very funny. | 퍽이나 웃기네 (비꼼) |
+Boss | Who let this guy in here? | 누가 이 녀석을 들여보냈어?
+Joker | Relax, gentlemen. I'm here to help. | 진정해요, 신사분들. 도와주러 왔으니까.
+Boss | Help? You think this is funny? | 도와줘? 이게 웃기다고 생각해?
+Joker | A little bit, yes. Look at all these long faces. | 조금은요. 다들 이렇게 시무룩한 얼굴이라니.
+Boss | Our money is gone, and the police are after us. | 돈은 사라졌고 경찰은 우릴 쫓고 있어.
+Joker | That's exactly why you need me. | 그러니까 내가 필요한 거죠.
+Boss | And what do you want in return? | 그 대가로 뭘 원하는데?
+Joker | Half. And trust me, it's a bargain. | 절반. 그리고 믿어요, 이건 헐값이에요.
+Boss | You're out of your mind. | 너 제정신이 아니구나.
+* Why so serious? | 왜 그렇게 심각해? | 분위기 풀 때 농담으로
+* long face | 시무룩한 얼굴 | Why the long face?
+* out of one's mind | 제정신이 아닌 | You're out of your mind.
 
 @F3 Winter is coming. | 왕좌의 게임 · 겨울이 온다
-% Game of Thrones | 2011 | 북부 스타크 가문의 가훈으로, 다가올 위기에 대비하라는 경고의 뜻이에요. 첫 시즌부터 반복해서 등장해요. | Game of Thrones Winter is coming scene | ❄️ | https://youtu.be/3RDwECrNm7E
+% Game of Thrones | 2011 | 북부의 영주 네드 스타크가 아들들에게 다가올 위험에 대비하라며 집안의 가훈을 일러 주는 장면. | Game of Thrones Winter is coming scene | ❄️ | https://youtu.be/3RDwECrNm7E
 Ned | Winter is coming. | 겨울이 온다.
-A | Sales are good now, but the market might slow down next year. | 지금 매출은 좋은데 내년엔 시장이 둔화될 수도 있어.
-B | Winter is coming, huh? | 겨울이 온다, 이거지?
-A | Exactly. We should build up our cash reserves. | 바로 그거야. 현금 보유고를 늘려야 해.
-B | And maybe delay the new office. | 새 사무실도 미뤄야 할지도.
-A | Good idea. Let's prepare for the worst. | 좋은 생각이야. 최악에 대비하자.
-B | And hope for the best. | 그리고 최선을 바라고.
-A | I'll present this plan to the board. | 이 계획을 이사회에 보고할게.
-B | They'll appreciate a careful approach. | 신중한 접근을 좋게 볼 거야.
-A | Let's hope so. | 그러길 바라자.
-* Winter is coming. | 힘든 시기가 다가온다 (경고) | 비즈니스 농담으로도 씀
-* build up reserves | 비축을 늘리다 |
-* prepare for the worst and hope for the best | 최악에 대비하고 최선을 바라다 |
+Bran | Father, why do you always say that? | 아버지, 왜 늘 그 말을 하세요?
+Ned | Because the Starks must always be ready. | 스타크 가문은 늘 준비가 되어 있어야 하니까.
+Robb | The summer has lasted for years, though. | 그래도 여름이 몇 년째 계속됐잖아요.
+Ned | Summers never last forever. | 여름은 영원하지 않단다.
+Bran | Are you afraid of the winter? | 겨울이 무서우세요?
+Ned | Not afraid. But a wise man prepares before the storm. | 무섭진 않아. 하지만 현명한 사람은 폭풍 전에 대비하지.
+Robb | Then we'll fill the storehouses this autumn. | 그럼 이번 가을에 창고를 가득 채울게요.
+Ned | Good. Look after your brothers and sisters, Robb. | 좋다. 동생들을 잘 돌봐라, 롭.
+Robb | I will, Father. You have my word. | 그럴게요, 아버지. 약속해요.
+* Winter is coming. | 겨울이 온다 / 힘든 때가 다가온다 | 위기를 경고할 때 비유로
+* last forever | 영원히 지속되다 | Nothing lasts forever.
+* look after | 돌보다 | Look after your sister.
 
 @F1 How you doin'? | 프렌즈 · 조이의 작업 멘트
-% Friends | 1994 | 조이가 마음에 드는 상대에게 눈썹을 살짝 올리며 건네는 시그니처 인사. 시리즈 내내 웃음 포인트로 나와요. | Friends Joey How you doin scene | ☕ | https://youtu.be/-uLVRUA_IEI
+% Friends | 1994 | 조이가 길 건너 아파트 창문 너머로 매력적인 새 이웃에게 특유의 인사를 건네는 장면. | Friends Joey How you doin scene | ☕ | https://youtu.be/-uLVRUA_IEI
 Joey | How you doin'? | 잘 지내?
-A | Hey, how you doin'? | 안녕, 잘 지내?
-B | Ha! Are you doing a Joey impression? | 하! 조이 흉내 내는 거야?
-A | Was it that obvious? | 그렇게 티 났어?
-B | Totally. You even raised your eyebrows. | 완전. 눈썹까지 올렸잖아.
-A | I've been rewatching Friends to practice my listening. | 리스닝 연습하려고 프렌즈 다시 보고 있거든.
-B | Good idea. They talk so fast! | 좋은 생각이다. 엄청 빨리 말하잖아!
-A | I turn on English subtitles first, then watch again without them. | 먼저 영어 자막을 켜고 보고, 그다음엔 자막 없이 다시 봐.
-B | Smart. Which season are you on? | 똑똑하네. 몇 시즌 보고 있어?
-A | Season three. Ross and Rachel are on a break. | 시즌 3. 로스랑 레이첼이 잠시 헤어진 때.
-* How you doin'? | 잘 지내? (작업 멘트 느낌) | How are you doing의 구어
-* impression | 성대모사, 흉내 | do an impression of ~
-* on a break | 잠시 떨어져 지내는 | 프렌즈 최고 논쟁거리
+Ross | Joey, what are you doing at the window? | 조이, 창가에서 뭐 해?
+Joey | The new neighbor across the street just waved at me. | 길 건너 새 이웃이 방금 나한테 손 흔들었어.
+Chandler | Maybe she was waving at a bird. | 새한테 흔든 걸 수도 있지.
+Joey | Nope. She was definitely looking right at me. | 아니야. 확실히 나를 똑바로 봤어.
+Ross | So what's your plan? | 그래서 계획이 뭔데?
+Joey | Watch and learn. I've got a line that never fails. | 보고 배워. 절대 실패 안 하는 멘트가 있지.
+Chandler | Oh no. Not the line. | 오 안 돼. 그 멘트만은.
+Joey | She's smiling! See? Works every time. | 웃는다! 봤지? 매번 통한다니까.
+Ross | Unbelievable. | 믿을 수가 없네.
+* How you doin'? | 잘 지내? (조이식 작업 멘트) | you에 강세, 윙크와 함께
+* Watch and learn. | 보고 배워 | 자신만만할 때
+* Works every time. | 매번 통해 | It works every time.
 
 @F3 I'm gonna make him an offer he can't refuse. | 대부 · 거절할 수 없는 제안
-% The Godfather | 1972 | 대부가 조용한 목소리로 상대를 굴복시킬 계획을 말하는 장면. '압도적인 조건'을 뜻하는 표현이 됐어요. | The Godfather offer he can't refuse scene | 🌹 | https://youtu.be/jPMWw4S0IEM
+% The Godfather | 1972 | 딸의 결혼식 날, 비토 콜레오네가 서재에서 영화 배역을 놓친 대자 조니를 달래며 해결을 약속하는 장면. | The Godfather offer he can't refuse scene | 🌹 | https://youtu.be/jPMWw4S0IEM
 Vito | I'm gonna make him an offer he can't refuse. | 거절할 수 없는 제안을 하겠다.
-A | Our best engineer got an offer from a competitor. | 우리 최고 엔지니어가 경쟁사 제안을 받았대.
-B | Then we need to make her an offer she can't refuse. | 그럼 거절할 수 없는 제안을 해야지.
-A | Like what? A higher salary? | 예를 들면? 연봉 인상?
-B | Salary, plus a team of her own and flexible hours. | 연봉에 자기 팀, 그리고 유연근무까지.
-A | That's generous. Can we afford it? | 후하네. 감당할 수 있어?
-B | Losing her would cost us much more. | 그녀를 잃는 게 훨씬 큰 손해야.
-A | True. Let's talk to HR today. | 맞아. 오늘 인사팀이랑 얘기하자.
-B | And let's move fast before she decides. | 그리고 그녀가 결정하기 전에 빨리 움직이자.
-A | I'll set up a meeting with her tomorrow. | 내일 그녀와 미팅 잡을게.
-* an offer someone can't refuse | 거절할 수 없는 제안 | 좋은 조건을 농담처럼 말할 때
-* afford | 감당하다, 여유가 있다 |
-* flexible hours | 유연근무 |
+Johnny | Godfather, I don't know what to do anymore. | 대부님, 이제 어떻게 해야 할지 모르겠어요.
+Vito | Sit down. Tell me what happened. | 앉아라. 무슨 일인지 말해 봐.
+Johnny | There's a part in a new movie that's perfect for me. | 새 영화에 저한테 딱 맞는 배역이 있어요.
+Vito | So what's the problem? | 그래서 뭐가 문제냐?
+Johnny | The studio boss won't even talk to me. | 영화사 사장이 저랑 말도 안 하려고 해요.
+Vito | Leave it to me. I'll speak to him myself. | 나한테 맡겨라. 내가 직접 그와 얘기하지.
+Johnny | You think he'll change his mind? | 그가 마음을 바꿀까요?
+Vito | Go home, get some rest, and let me take care of it. | 집에 가서 좀 쉬어라. 그 일은 내가 처리하마.
+Johnny | Thank you, Godfather. I owe you one. | 감사합니다, 대부님. 신세 졌어요.
+* an offer he can't refuse | 거절할 수 없는 제안 | 조건이 너무 좋을 때 비유로
+* Leave it to me. | 나한테 맡겨 | 자신 있게 일을 맡을 때
+* change one's mind | 마음을 바꾸다 | She changed her mind.
 
 @F1 To infinity and beyond! | 토이 스토리 · 무한한 공간 저 너머로
-% Toy Story | 1995 | 우주 전사 장난감 버즈가 하늘을 향해 팔을 뻗으며 외치는 결의의 구호예요. | Toy Story To infinity and beyond scene | 🧸 | https://youtu.be/LdMb9D9WF5k
+% Toy Story | 1995 | 앤디의 방에 새로 온 버즈가 자신이 진짜 우주 전사라고 믿고, 장난감들 앞에서 '비행'을 선보이는 장면. | Toy Story To infinity and beyond scene | 🧸 | https://youtu.be/LdMb9D9WF5k
 Buzz | To infinity and beyond! | 무한한 공간 저 너머로!
-A | We just launched our new app! | 우리 새 앱 방금 출시했어!
-B | Congratulations! What's next? | 축하해! 다음은?
-A | First Korea, then Japan, then the world! | 먼저 한국, 그다음 일본, 그다음 전 세계!
-B | To infinity and beyond! | 무한한 공간 저 너머로!
-A | Ha, exactly. Dream big, right? | 하, 바로 그거야. 꿈은 크게, 그렇지?
-B | Absolutely. How many downloads so far? | 당연하지. 지금까지 다운로드 몇 건이야?
-A | Five hundred in the first hour. | 첫 한 시간에 500건.
-B | That's a great start! | 좋은 출발이다!
-A | Thanks. Now the real work begins. | 고마워. 이제 진짜 일이 시작이야.
-* To infinity and beyond! | 끝없이 나아가자! | 큰 목표를 응원할 때
-* Dream big. | 꿈은 크게 |
-* so far | 지금까지 |
+Woody | You can't fly. You're a toy! | 넌 못 날아. 장난감이잖아!
+Buzz | I'm a Space Ranger, and I can prove it. | 나는 우주 전사야. 증명해 보이지.
+Rex | Ooh, he's climbing to the top of the bed! | 우와, 침대 꼭대기로 올라간다!
+Woody | This I have to see. | 이건 꼭 봐야겠네.
+Buzz | Stand back, everyone. | 모두 뒤로 물러서.
+Hamm | Is he really going to jump? | 정말 뛰어내리는 거야?
+Rex | He did it! He flew around the room! | 해냈어! 방을 한 바퀴 날았어!
+Woody | That wasn't flying. He just bounced off a ball. | 그건 나는 게 아니야. 그냥 공에 튕긴 거라고.
+Buzz | Thank you, thank you. No autographs, please. | 고마워, 고마워. 사인은 사절이야.
+* To infinity and beyond! | 무한한 공간 저 너머로! | 큰 도전 앞에서 외치는 말
+* prove it | 증명하다 | Prove it!
+* stand back | 뒤로 물러서다 | Stand back, everyone.
 
 @F3 Carpe diem. Seize the day, boys. | 죽은 시인의 사회 · 오늘을 즐겨라
-% Dead Poets Society | 1989 | 키팅 선생님이 학생들을 오래된 졸업생 사진 앞에 세우고 인생의 유한함을 일깨우는 첫 수업 장면이에요. | Dead Poets Society Carpe diem scene | 📚 | https://youtu.be/vi0Lbjs5ECI
+% Dead Poets Society | 1989 | 키팅 선생님이 첫 수업에서 학생들을 트로피 진열장 앞으로 데려가 옛 졸업생 사진을 보여 주는 장면. | Dead Poets Society Carpe diem scene | 📚 | https://youtu.be/vi0Lbjs5ECI
 Keating | Carpe diem. Seize the day, boys. | 카르페 디엠. 오늘을 붙잡아라, 얘들아.
-A | I've always wanted to learn the piano, but I'm almost fifty. | 늘 피아노를 배우고 싶었는데 곧 쉰이야.
-B | So what? Carpe diem! | 그래서 뭐? 카르페 디엠!
-A | You think it's not too late? | 너무 늦지 않았다고 생각해?
-B | If you start now, in five years you'll play beautifully. | 지금 시작하면 5년 뒤엔 멋지게 칠 거야.
-A | And if I don't start, I'll just be five years older. | 시작 안 하면 그냥 다섯 살 더 먹는 거고.
-B | Exactly. Seize the day! | 바로 그거야. 오늘을 잡아!
-A | Okay, I'll look for a teacher this week. | 좋아, 이번 주에 선생님 찾아볼게.
-B | And invite me to your first recital. | 그리고 첫 연주회에 나 초대해.
-A | Deal. Front row seat for you. | 좋아. 맨 앞자리 줄게.
-* Carpe diem. | 오늘을 즐겨라 (라틴어) |
-* Seize the day. | 오늘을 붙잡아라 |
-* So what? | 그래서 뭐? |
+Keating | Gentlemen, come closer and look at these old photos. | 여러분, 가까이 와서 이 옛 사진들을 보세요.
+Todd | They're students from a long time ago. | 오래전 학생들이네요.
+Keating | They were just like you. Full of hope and big plans. | 그들도 여러분과 똑같았어요. 희망과 큰 계획으로 가득했죠.
+Neil | What happened to them? | 그분들은 어떻게 됐어요?
+Keating | Most of them are gone now. Time passes faster than you think. | 대부분 이제 세상에 없어요. 시간은 생각보다 빨리 흘러요.
+Charlie | So what should we do, Captain? | 그럼 우린 어떻게 해야 하죠, 캡틴?
+Keating | Don't wait for someday. Find your own voice now. | 언젠가를 기다리지 마세요. 지금 자신만의 목소리를 찾아요.
+Neil | Even if our parents don't agree? | 부모님이 반대하셔도요?
+Keating | Listen to them, but in the end, it's your life. | 그분들 말씀도 들어요. 하지만 결국 여러분의 인생이에요.
+* Carpe diem. | 오늘을 붙잡아라 | 라틴어, seize the day
+* find your own voice | 자신만의 목소리를 찾다 | 자기 생각과 개성을 찾다
+* in the end | 결국 | In the end, it's your choice.
 
 @F3 We're all traveling through time together, every day of our lives. | 어바웃 타임 · 함께하는 시간 여행
-% About Time | 2013 | 시간 여행 능력이 있는 주인공이 영화 마지막에 들려주는 내레이션. 평범한 하루를 소중히 살자는 메시지예요. | About Time ending scene traveling through time together | ⏳ | https://youtu.be/o9rvhmUhPnA
+% About Time | 2013 | 영화 마지막, 팀이 시간 여행 없이도 평범한 하루를 음미하며 사는 법을 깨닫고 아내 메리와 아침을 맞는 장면. | About Time ending scene traveling through time together | ⏳ | https://youtu.be/o9rvhmUhPnA
 Tim | We're all traveling through time together, every day of our lives. | 우리는 모두 삶의 매일을 함께 시간 여행하고 있어요.
-A | I took the long way home today, just to see the sunset. | 오늘 노을 보려고 일부러 집에 돌아서 갔어.
-B | That's so unlike you. You're always in a hurry. | 너답지 않다. 맨날 서두르잖아.
-A | I watched About Time last night. | 어젯밤에 어바웃 타임 봤거든.
-B | Ah, the ending speech. "We're all traveling through time together." | 아, 그 마지막 대사. "우리는 모두 함께 시간 여행 중이에요."
-A | Exactly. It made me want to enjoy ordinary days more. | 맞아. 평범한 날을 더 즐기고 싶어지더라.
-B | I love that message. Live each day as if it's the second time. | 그 메시지 정말 좋아. 매일을 두 번째인 것처럼 살라는 거.
-A | So tomorrow, let's have breakfast together, slowly. | 그러니까 내일은 같이 천천히 아침 먹자.
-B | No phones? | 휴대폰 없이?
-A | No phones. Just us and good coffee. | 휴대폰 없이. 우리랑 맛있는 커피만.
-* travel through time | 시간 여행을 하다 |
-* take the long way | 일부러 먼 길로 가다 |
-* unlike you | 너답지 않은 | That's so unlike you.
+Mary | You look happy this morning. | 오늘 아침 행복해 보이네.
+Tim | I am. I'm just enjoying an ordinary day. | 응. 평범한 하루를 즐기는 중이야.
+Mary | Even with the kids screaming at breakfast? | 아이들이 아침 먹으며 소리 지르는데도?
+Tim | Especially with that. I don't want to miss any of it. | 그래서 더. 하나도 놓치고 싶지 않아.
+Mary | You've changed lately, you know. | 당신 요즘 달라졌어.
+Tim | My dad told me to live each day as if I'd come back to enjoy it. | 아빠가 하루하루를 즐기러 다시 돌아온 것처럼 살라고 하셨거든.
+Mary | That's lovely. Did it work? | 멋지다. 효과 있었어?
+Tim | It did. Now I notice the little things. | 응. 이젠 작은 것들이 눈에 들어와.
+Mary | Then let's not waste this one. Coffee? | 그럼 오늘도 낭비하지 말자. 커피?
+* every day of our lives | 우리 삶의 하루하루 | 함께하는 매일을 소중히
+* don't want to miss ~ | ~을 놓치고 싶지 않다 | I don't want to miss any of it.
+* notice the little things | 작은 것들을 알아차리다 | 일상의 소소한 행복
