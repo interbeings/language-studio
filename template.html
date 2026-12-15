@@ -460,7 +460,7 @@ function Unit(){
 }
 function ytId(url){if(!url)return "";const m=String(url).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);return m?m[1]:(/^[\w-]{11}$/.test(url)?url:"");}
 function filmCard(u){
-  const f=u.film,q=encodeURIComponent(f.yt),vid=ytId(f.video),img=/^https?:\/\//.test(f.image||"")?f.image:"";
+  const f=u.film,q=encodeURIComponent(f.yt),fv=f.video||f.yt_url||"",fi=f.image||f.img_url||"",vid=ytId(fv),img=/^https?:\/\//.test(fi)?fi:"";
   const hue=[...f.work].reduce((a,c)=>a+c.charCodeAt(0),0)%360;
   return `<div class="film">
    <div class="fscene" style="background:radial-gradient(120% 120% at 20% 10%,hsl(${hue} 70% 55%),hsl(${(hue+40)%360} 60% 22%) 70%,#111)">
