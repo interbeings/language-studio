@@ -2,7 +2,7 @@
 import json, re, sys, pathlib, hashlib
 
 ROOT = pathlib.Path(__file__).parent
-CAT_OK = set("DTBMSNI")
+CAT_OK = set("DTBMSNIF")
 
 def parse(lang):
     units = []
@@ -36,6 +36,12 @@ def parse(lang):
                 continue
             if cur is None:
                 sys.exit(f"content before header {where}")
+            if line.startswith("%"):  # 명대사 메타: 작품 | 연도 | 장면 설명 | 유튜브 검색어 | 이모지
+                f5 = [p.strip() for p in line[1:].split("|")]
+                if len(f5) != 5:
+                    sys.exit(f"bad film meta {where}: {line}")
+                cur["film"] = {"work": f5[0], "year": f5[1], "scene": f5[2], "yt": f5[3], "emoji": f5[4]}
+                continue
             is_key = line.startswith("*")
             parts = [p.strip() for p in line.lstrip("*").split("|")]
             if lang == "en":
@@ -59,6 +65,8 @@ def parse(lang):
     short = [f'{u["title"]}({len(u["lines"])})' for u in units if len(u["lines"]) < 10]
     print(f"  {lang}: {len(short)} scenes under 10 lines")
     for u in units:
+        if u["cat"] == "F" and "film" not in u:
+            sys.exit(f"film scene without meta: {u['title']}")
         if not u["lines"] or len(u["keys"]) < 2:
             sys.exit(f"unit too small: {u['title']}")
     # 수준 순으로 정렬(같은 수준 안에서는 작성 순서 유지)

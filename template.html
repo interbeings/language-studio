@@ -173,6 +173,16 @@ canvas.pros{width:100%;height:150px;display:block;border-radius:14px;margin-top:
 .wv canvas{width:100%;height:84px;display:block;border-radius:12px;border:1px solid var(--line)}
 .wl{font-size:12px;font-weight:700;color:var(--sub);margin-bottom:3px;display:flex;align-items:center;gap:5px}
 .wl i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.film{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-bottom:12px;box-shadow:var(--shadow)}
+.fscene{position:relative;height:150px;color:#fff;overflow:hidden}
+.fstrip{position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,#111 0 14px,transparent 14px 26px);opacity:.55}
+.fstrip.b{top:auto;bottom:0}
+.femo{position:absolute;right:18px;top:24px;font-size:74px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.4))}
+.finfo{position:absolute;left:16px;top:24px;max-width:62%}
+.fwork{font-size:18px;font-weight:800;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.fyear{font-size:12px;opacity:.85;margin-top:2px}
+.fquote{position:absolute;left:16px;right:16px;bottom:22px;font-size:15px;font-weight:700;font-style:italic;text-shadow:0 2px 8px rgba(0,0,0,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fbody{padding:12px 14px 14px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#16172b;color:#fff;padding:11px 18px;border-radius:14px;font-size:14px;opacity:0;transition:all .25s;pointer-events:none;z-index:20;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .empty{text-align:center;padding:30px 10px;color:var(--sub)}
@@ -215,7 +225,8 @@ const CATS={
  M:{ko:"드라마&영화",ic:"🎬",g:"linear-gradient(135deg,#f06595,#c2255c)",s:"rgba(194,37,92,.6)"},
  S:{ko:"노래 가사",ic:"🎵",g:"linear-gradient(135deg,#fcc419,#f76707)",s:"rgba(247,103,7,.6)"},
  N:{ko:"내 표현 노트",ic:"📒",g:"linear-gradient(135deg,#15aabf,#0b7285)",s:"rgba(11,114,133,.6)"},
- I:{ko:"관용 표현 플러스",ic:"🧩",g:"linear-gradient(135deg,#94d82d,#2b8a3e)",s:"rgba(43,138,62,.6)"}
+ I:{ko:"관용 표현 플러스",ic:"🧩",g:"linear-gradient(135deg,#94d82d,#2b8a3e)",s:"rgba(43,138,62,.6)"},
+ F:{ko:"명대사 (영화·드라마)",ic:"🎞️",g:"linear-gradient(135deg,#343a40,#862e9c)",s:"rgba(134,46,156,.6)"}
 };
 const LV={1:{ko:"입문",ic:"🌱",d:"짧은 문장 · 기본 표현"},2:{ko:"초급",ic:"🌿",d:"관용 표현 · 3~5문장 대화"},3:{ko:"중급",ic:"🌳",d:"상황 대처 · 긴 문장"},4:{ko:"고급",ic:"🏆",d:"긴 문장 · 설득·연설·뉘앙스"}};
 const MODES=["listen","dict","keys","test","speak"];
@@ -325,7 +336,7 @@ const clean=s=>String(s).replace(/[~〜]/g,"").replace(/\(.*?\)|（.*?）/g,"").
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1700);}
-function norm(s,lang){s=String(s).toLowerCase().normalize("NFKC");if(lang==="en")return s.replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim();return s.replace(/[\s、。，．,.！!？?「」『』：:；;~〜…・'"“”♪—\-()（）]/g,"");}
+function norm(s,lang){s=String(s).toLowerCase().normalize("NFKC");if(lang==="en")return s.replace(/[’‘]/g,"'").replace(/[^a-z0-9' ]/g," ").replace(/\s+/g," ").trim();return s.replace(/[\s、。，．,.！!？?「」『』《》〈〉【】：:；;~〜…・'"“”♪—\-()（）]/g,"");}
 function stripTone(s){return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().replace(/[^a-z]/g,"");}
 function lev(a,b){const m=a.length,n=b.length;if(!m)return n;if(!n)return m;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c;}return p[n];}
 function sim(a,b){const L=Math.max(a.length,b.length);return L?Math.max(0,Math.round((1-lev(a,b)/L)*100)):0;}
@@ -413,15 +424,15 @@ function Lang(){
   <div class="banner">${sceneSVG(l,160)}${l==="ja"?petals(6):""}<div class="in"><h2>${M.ko} <span style="font-weight:500;font-size:16px;opacity:.85">${M.name}</span></h2><div style="font-size:13px;opacity:.9">${M.goal}</div>
   <div class="stat"><span class="pill">📚 ${us.length}개 장면</span><span class="pill">📈 진도 ${langPct(l)}%</span><button class="pill" style="cursor:pointer;color:#fff" onclick="go({view:'quiz'})">🎯 종합 퀴즈</button></div></div></div>
   <div class="tip">${M.tip}</div>
-  <div class="cats">${["ALL","N","I","D","T","B","M","S"].filter(c=>cnt[c]).map(c=>{const C=CATS[c];return `<button class="cat ${R.cat===c?"on":""}" style="${C?`--cc:${C.g};--ccs:${C.s}`:""}" onclick="go({cat:'${c}',keepScroll:true})">${C?C.ic:"✨"} ${C?C.ko:"전체"} <span class="n">${cnt[c]}</span></button>`;}).join("")}</div>`;
+  <div class="cats">${["ALL","F","N","I","D","T","B","M","S"].filter(c=>cnt[c]).map(c=>{const C=CATS[c];return `<button class="cat ${R.cat===c?"on":""}" style="${C?`--cc:${C.g};--ccs:${C.s}`:""}" onclick="go({cat:'${c}',keepScroll:true})">${C?C.ic:"✨"} ${C?C.ko:"전체"} <span class="n">${cnt[c]}</span></button>`;}).join("")}</div>`;
   for(const lv of [1,2,3,4]){
     const list=us.map((u,i)=>({u,i})).filter(o=>o.u.lv===lv&&(R.cat==="ALL"||o.u.cat===R.cat));
     if(!list.length)continue;
     h+=`<div class="lvhead"><div class="b">${LV[lv].ic}</div><div><h3>Lv.${lv} ${LV[lv].ko}</h3><div class="muted">${LV[lv].d} · ${list.length}개</div></div></div><div class="grid">`;
     list.forEach(({u,i})=>{const s=stars(u.id),C=CATS[u.cat];
-      h+=`<div class="unit ${s===MODES.length?"done":""}" onclick="go({view:'unit',uid:'${u.id}',tab:'listen'})"><div class="ic" style="background:${C.g}">${C.ic}</div>
+      h+=`<div class="unit ${s===MODES.length?"done":""}" onclick="go({view:'unit',uid:'${u.id}',tab:'listen'})"><div class="ic" style="background:${C.g}">${u.film?u.film.emoji:C.ic}</div>
       <div class="st">${"★".repeat(s)}<span style="color:#dee2e6">${"★".repeat(MODES.length-s)}</span></div>
-      <div class="no">#${i+1} · ${C.ko}</div><h4>${esc(u.title)}</h4><div class="tg">${esc(u.tag)}</div></div>`;});
+      <div class="no">#${i+1} · ${C.ko}</div><h4>${esc(u.title)}</h4><div class="tg">${u.film?esc(u.film.work)+" · "+esc(u.film.year):esc(u.tag)}</div></div>`;});
     h+=`</div>`;
   }
   return h;
@@ -436,11 +447,26 @@ function Unit(){
   let h=`<div class="top"><button class="iconbtn" onclick="go({view:'lang'})">←</button><h1>#${idx+1} ${esc(u.title)}</h1>
    ${prev?`<button class="iconbtn" onclick="go({uid:'${prev.id}'})">‹</button>`:""}${next?`<button class="iconbtn" onclick="go({uid:'${next.id}'})">›</button>`:""}</div>
   <div class="uhead" style="background:${C.g}"><div class="em">${C.ic}</div><div class="meta"><span>${C.ic} ${C.ko}</span><span>${LV[u.lv].ic} Lv.${u.lv} ${LV[u.lv].ko}</span><span>⭐ ${stars(u.id)}/${MODES.length}</span></div><h2>${esc(u.title)}</h2><div style="font-size:13px;opacity:.9;margin-top:2px">${esc(u.tag)}</div></div>
+  ${u.film?filmCard(u):""}
   <div class="tabs">${tabs.map(t=>`<button class="${R.tab===t[0]?"on":""}" onclick="go({tab:'${t[0]}',keepScroll:true})">${t[1]}${d[t[0]]?'<span class="ok">✅</span>':""}</button>`).join("")}</div>`;
   if(R.tab!=="test") h+=`<div class="ctrl"><span class="muted">속도</span><div class="seg">${[.6,.75,.85,1].map(r=>`<button class="${S.rate===r?"on":""}" onclick="S.rate=${r};save();go({keepScroll:true})">${r}x</button>`).join("")}</div>
    ${l!=="en"?`<div class="seg"><button class="${S.showRd?"on":""}" onclick="S.showRd=!S.showRd;save();go({keepScroll:true})">${l==="zh"?"병음":"읽기"} ${S.showRd?"ON":"OFF"}</button></div>`:""}</div>`;
   h+=`<div id="pane">${({listen:Listen,dict:Dict,keys:Keys,test:Test,speak:Speak})[R.tab](u)}</div>`;
   return h;
+}
+function filmCard(u){
+  const f=u.film,q=encodeURIComponent(f.yt);
+  const hue=[...f.work].reduce((a,c)=>a+c.charCodeAt(0),0)%360;
+  return `<div class="film">
+   <div class="fscene" style="background:radial-gradient(120% 120% at 20% 10%,hsl(${hue} 70% 55%),hsl(${(hue+40)%360} 60% 22%) 70%,#111)">
+     <div class="fstrip"></div><div class="fstrip b"></div>
+     <div class="femo">${f.emoji}</div>
+     <div class="finfo"><div class="fwork">${esc(f.work)}</div><div class="fyear">${esc(f.year)} · 명장면</div></div>
+     <div class="fquote">“${esc(u.lines[0].t)}”</div>
+   </div>
+   <div class="fbody"><div class="muted" style="font-size:13.5px;color:#495057">🎬 ${esc(f.scene)}</div>
+   <a class="btn sm" style="display:inline-flex;align-items:center;gap:6px;margin-top:10px;text-decoration:none;background:linear-gradient(135deg,#ff0000,#c92a2a)" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener">▶ 유튜브에서 이 장면 찾기</a>
+   <div class="muted" style="font-size:11.5px;margin-top:6px">장면 카드는 분위기를 표현한 일러스트예요. 링크는 해당 장면의 유튜브 검색 결과로 연결돼요.</div></div></div>`;
 }
 function rdHtml(x){return (R.lang!=="en"&&S.showRd&&x.rd)?`<div class="rd">${esc(x.rd)}</div>`:"";}
 function whoCls(x,i){return x.s==="♪"?"who song":"who "+(i%2?"b":"");}
