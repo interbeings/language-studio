@@ -187,6 +187,15 @@ canvas.pros{width:100%;height:150px;display:block;border-radius:14px;margin-top:
 .fshade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.1) 45%,rgba(0,0,0,.65))}
 .fvideo{position:relative;aspect-ratio:16/9;background:#000}
 .fvideo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.kara{background:#fff;border:1.5px solid color-mix(in srgb,var(--acc) 30%,#fff);border-radius:20px;padding:14px;margin-bottom:12px;text-align:center}
+.kmeta{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.kprev,.knext{font-size:14px;color:#adb5bd;min-height:21px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kcur{font-size:24px;font-weight:800;line-height:1.45;margin:6px 0;color:var(--ink);background:linear-gradient(90deg,color-mix(in srgb,var(--acc) 14%,#fff),#fff9db);border-radius:14px;padding:12px 10px;word-break:break-word}
+.kbtns{display:grid;grid-template-columns:52px 1fr 1fr 52px;gap:8px;margin-top:10px}
+.kbtns .btn{padding:11px 6px}
+.kl{padding:9px 10px;border-radius:10px;font-size:15px;cursor:pointer;color:#495057}
+.kl.on{background:color-mix(in srgb,var(--acc) 12%,#fff);color:var(--ink);font-weight:700}
+#kprac{text-align:left}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#16172b;color:#fff;padding:11px 18px;border-radius:14px;font-size:14px;opacity:0;transition:all .25s;pointer-events:none;z-index:20;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .empty{text-align:center;padding:30px 10px;color:var(--sub)}
@@ -364,9 +373,11 @@ function render(){
   setAcc(R.lang);const app=$("#app");
   try{
     if(R.view==="unit"&&(!R.lang||!DATA[R.lang]||!curUnit())){const l=R.lang&&DATA[R.lang]?R.lang:"en";R={view:"unit",lang:l,uid:nextUnit(l).id,tab:"listen",cat:"ALL"};}
-    const V={home:Home,lang:Lang,unit:Unit,quiz:QuizShell,favs:Favs,hist:History}[R.view]||Home;
+    const V={home:Home,lang:Lang,unit:Unit,quiz:QuizShell,favs:Favs,hist:History,song:SongView,addsong:AddSong}[R.view]||Home;
     app.innerHTML=V();
     if(R.view==="unit")bindUnit();
+    if(R.view==="song")bindLyrics(R.sid);
+    if(R.view==="addsong")bindAddSong();
     if(R.view==="quiz")startQuiz();
     if(R.view==="hist")loadHistory();
   }catch(e){showErr(e);}
@@ -429,6 +440,7 @@ function Lang(){
   <div class="stat"><span class="pill">📚 ${us.length}개 장면</span><span class="pill">📈 진도 ${langPct(l)}%</span><button class="pill" style="cursor:pointer;color:#fff" onclick="go({view:'quiz'})">🎯 종합 퀴즈</button></div></div></div>
   <div class="tip">${M.tip}</div>
   <div class="cats">${["ALL","F","N","I","D","T","B","M","S"].filter(c=>cnt[c]).map(c=>{const C=CATS[c];return `<button class="cat ${R.cat===c?"on":""}" style="${C?`--cc:${C.g};--ccs:${C.s}`:""}" onclick="go({cat:'${c}',keepScroll:true})">${C?C.ic:"✨"} ${C?C.ko:"전체"} <span class="n">${cnt[c]}</span></button>`;}).join("")}</div>`;
+  if(R.cat==="S")h+=mySongsSection(l);
   for(const lv of [1,2,3,4]){
     const list=us.map((u,i)=>({u,i})).filter(o=>o.u.lv===lv&&(R.cat==="ALL"||o.u.cat===R.cat));
     if(!list.length)continue;
@@ -442,11 +454,103 @@ function Lang(){
   return h;
 }
 
+
+/* ================= 내 가사 · 내 노래 (이 기기에만 저장) ================= */
+const LKEY="talk3-lyrics-v1";
+let LY={lyr:{},songs:[],pos:{}};
+try{const v=JSON.parse(localStorage.getItem(LKEY)||"null");if(v)LY=Object.assign(LY,v);}catch(e){}
+function saveLY(){try{localStorage.setItem(LKEY,JSON.stringify(LY));return true;}catch(e){toast("저장 공간이 부족해요");return false;}}
+function lyrLines(key){return String(LY.lyr[key]||"").split(/\r?\n/).map(t=>t.trim()).filter(Boolean).slice(0,400);}
+function songOf(id){return LY.songs.find(x=>x.id===id);}
+function mySongsSection(l){
+  const ss=LY.songs.filter(x=>x.lang===l);
+  return `<div class="lvhead"><div class="b">🎶</div><div><h3>내 노래</h3><div class="muted">직접 추가한 노래 · 이 기기에만 저장돼요</div></div></div>
+  <div class="grid">${ss.map(x=>`<div class="unit" onclick="go({view:'song',sid:'${x.id}'})"><div class="ic" style="background:${CATS.S.g}">🎤</div>
+   <div class="no">내 노래 · ${lyrLines(x.id).length}줄</div><h4>${esc(x.title)}</h4><div class="tg">${esc(x.artist||"")}</div></div>`).join("")}
+   <div class="unit" style="border-style:dashed" onclick="go({view:'addsong',editSid:null})"><div class="ic" style="background:#adb5bd">➕</div><div class="no">새 노래</div><h4>노래 추가하기</h4><div class="tg">제목 · 유튜브 주소 · 가사</div></div></div>`;
+}
+function LyricsPane(key){
+  const ls=lyrLines(key),M=META[R.lang];
+  if(!ls.length||R.lyEdit===key){
+    return `<div id="lyr"><div class="tip" style="border-left-color:#f59f00">🎶 <b>내 가사 붙여넣기</b><br>가사 사이트나 음반 속지에서 <b>직접 복사한 가사</b>를 아래에 붙여 넣으세요. 가사는 <b>이 기기의 브라우저에만</b> 저장되고, GitHub나 앱 파일에는 올라가지 않아요. 한 줄이 한 소절이 돼요.</div>
+    <textarea class="in" id="lyTa" rows="12" style="font-size:16px;line-height:1.6;resize:vertical" placeholder="여기에 가사를 붙여 넣으세요">${esc(LY.lyr[key]||"")}</textarea>
+    <div class="ctrl" style="margin-top:10px"><button class="btn" data-ly="save">💾 저장하고 연습하기</button>${ls.length?`<button class="btn ghost" data-ly="cancel">취소</button>`:""}</div></div>`;
+  }
+  let i=Math.min(LY.pos[key]||0,ls.length-1);
+  return `<div id="lyr"><div class="kara">
+   <div class="kmeta"><span class="qtype">${i+1} / ${ls.length}줄</span><span class="muted">${esc(M.ko)} 원어민 음성으로 읽어 줘요</span></div>
+   <div class="kprev">${esc(ls[i-1]||"")}</div>
+   <div class="kcur">${esc(ls[i])}</div>
+   <div class="knext">${esc(ls[i+1]||"")}</div>
+   <div class="kbtns"><button class="btn ghost" data-ly="prev">◀</button><button class="btn ghost" data-ly="say">🔊 듣기</button><button class="btn" data-ly="prac">🎤 따라 하기</button><button class="btn ghost" data-ly="next">▶</button></div>
+   <div id="kprac"></div></div>
+   <div class="card" style="padding:6px 8px;max-height:360px;overflow:auto" id="klist">${ls.map((t,k)=>`<div class="kl ${k===i?"on":""}" data-k="${k}">${esc(t)}</div>`).join("")}</div>
+   <div class="ctrl"><button class="btn sm ghost" data-ly="all">${playing?"■ 정지":"🔁 처음부터 읽기"}</button><button class="btn sm ghost" data-ly="edit">✏️ 가사 수정</button><button class="btn sm ghost" data-ly="del">🗑 가사 지우기</button></div>
+   <div class="muted" style="font-size:12px">💡 위의 영상을 재생해 두고, 줄을 넘기며 따라 불러 보세요. 줄을 누르면 그 줄로 이동해요. '따라 하기'는 원어민 음성 → 내 녹음 → 물결 비교·점수 순서로 진행돼요.</div></div>`;
+}
+function bindLyrics(key){
+  const box=$("#lyr");if(!box)return;
+  const rer=()=>{const p=$("#lyrwrap")||box.parentNode;p.innerHTML=LyricsPane(key);bindLyrics(key);};
+  const at=k=>{const ls=lyrLines(key);LY.pos[key]=Math.max(0,Math.min(ls.length-1,k));saveLY();stopRec();stopSpeak();rer();const on=document.querySelector("#klist .kl.on");if(on)on.scrollIntoView({block:"nearest"});};
+  box.parentNode.onclick=async e=>{
+    const kl=e.target.closest(".kl");if(kl){at(+kl.dataset.k);return;}
+    const b=e.target.closest("[data-ly]");if(!b)return;const a=b.dataset.ly,ls=lyrLines(key),i=Math.min(LY.pos[key]||0,Math.max(0,ls.length-1));
+    if(a==="save"){const v=$("#lyTa").value;if(!v.trim())return toast("가사를 붙여 넣어 주세요");LY.lyr[key]=v.slice(0,20000);LY.pos[key]=0;R.lyEdit=null;if(saveLY())toast("🎶 이 기기에 저장했어요");rer();}
+    if(a==="cancel"){R.lyEdit=null;rer();}
+    if(a==="edit"){stopSpeak();R.lyEdit=key;rer();}
+    if(a==="del"){if(!confirmDel(b))return;delete LY.lyr[key];delete LY.pos[key];saveLY();R.lyEdit=null;rer();toast("가사를 지웠어요");}
+    if(a==="prev")at(i-1);
+    if(a==="next")at(i+1);
+    if(a==="say"){stopSpeak();speak(ls[i],META[R.lang].tts);}
+    if(a==="prac"){runPractice($("#kprac"),i,{x:{t:ls[i],ko:"",s:""},uid:key});}
+    if(a==="all"){if(playing){stopSpeak();rer();return;}playing=true;b.textContent="■ 정지";
+      for(let k=i;k<ls.length&&playing;k++){if(k!==i){LY.pos[key]=k;saveLY();const c=document.querySelector(".kcur");if(c){c.textContent=ls[k];const pv=document.querySelector(".kprev"),nx=document.querySelector(".knext"),mt=document.querySelector(".kmeta .qtype");if(pv)pv.textContent=ls[k-1]||"";if(nx)nx.textContent=ls[k+1]||"";if(mt)mt.textContent=(k+1)+" / "+ls.length+"줄";document.querySelectorAll("#klist .kl").forEach((el,j)=>el.classList.toggle("on",j===k));}}
+        await speak(ls[k],META[R.lang].tts);await sleep(350);}
+      playing=false;const bb=document.querySelector('[data-ly="all"]');if(bb)bb.textContent="🔁 처음부터 읽기";}
+  };
+}
+function confirmDel(b){if(b.dataset.armed){return true;}b.dataset.armed="1";b.textContent="한 번 더 누르면 지워져요";setTimeout(()=>{if(b.isConnected){delete b.dataset.armed;b.textContent="🗑 지우기";}},3000);return false;}
+function SongView(){
+  const x=songOf(R.sid);if(!x)return `<div class="top"><button class="iconbtn" onclick="go({view:'lang',cat:'S'})">←</button><h1>노래</h1></div><div class="card empty"><div class="e">🎶</div>노래를 찾을 수 없어요.</div>`;
+  const vid=ytId(x.video||"");
+  return `<div class="top"><button class="iconbtn" onclick="go({view:'lang',cat:'S'})">←</button><h1>🎤 ${esc(x.title)}</h1></div>
+  <div class="uhead" style="background:${CATS.S.g}"><div class="em">🎶</div><div class="meta"><span>🎶 내 노래</span><span>이 기기에만 저장</span></div><h2>${esc(x.title)}</h2><div style="font-size:13px;opacity:.9;margin-top:2px">${esc(x.artist||"")}</div></div>
+  ${vid?`<div class="film"><div class="fvideo"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0&playsinline=1" title="${esc(x.title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+   <div class="fbody"><a class="btn sm ghost" style="display:inline-flex;text-decoration:none" href="https://www.youtube.com/watch?v=${vid}" target="_blank" rel="noopener">유튜브 앱으로 열기</a></div></div>`
+   :`<a class="btn sm" style="display:inline-flex;margin-bottom:12px;text-decoration:none;background:linear-gradient(135deg,#ff0000,#c92a2a)" href="https://www.youtube.com/results?search_query=${encodeURIComponent(x.title+" "+(x.artist||""))}" target="_blank" rel="noopener">▶ 유튜브에서 찾기</a>`}
+  <div class="ctrl"><span class="muted">속도</span><div class="seg">${[.6,.75,.85,1].map(r=>`<button class="${S.rate===r?"on":""}" onclick="S.rate=${r};save();go({keepScroll:true})">${r}x</button>`).join("")}</div>
+   <button class="btn sm ghost" onclick="go({view:'addsong',editSid:'${x.id}'})">✏️ 정보 수정</button><button class="btn sm ghost" id="sdel">🗑 노래 삭제</button></div>
+  <div id="lyrwrap">${LyricsPane(x.id)}</div>`;
+}
+function AddSong(){
+  const x=R.editSid?songOf(R.editSid):null;
+  return `<div class="top"><button class="iconbtn" onclick="go(${x?`{view:'song',sid:'${x.id}'}`:`{view:'lang',cat:'S'}`})">←</button><h1>${x?"노래 정보 수정":"➕ 노래 추가"} (${META[R.lang].ko})</h1></div>
+  <div class="tip" style="border-left-color:#f59f00">여기에 입력한 내용은 <b>이 기기의 브라우저에만</b> 저장돼요. 가사는 직접 복사해 붙여 넣으세요.</div>
+  <div class="card"><div class="muted">노래 제목</div><input class="in" id="asT" value="${esc(x?x.title:"")}" placeholder="예: 好きな歌">
+  <div class="muted" style="margin-top:10px">가수 (선택)</div><input class="in" id="asA" value="${esc(x?x.artist||"":"")}">
+  <div class="muted" style="margin-top:10px">유튜브 주소 (선택) — 공식 뮤직비디오를 넣으면 앱 안에서 재생돼요</div><input class="in" id="asV" value="${esc(x?x.video||"":"")}" placeholder="https://youtu.be/...">
+  ${x?"":`<div class="muted" style="margin-top:10px">가사 (선택, 나중에 넣어도 돼요)</div><textarea class="in" id="asL" rows="8" style="font-size:16px;line-height:1.6"></textarea>`}
+  <button class="btn wide" style="margin-top:12px" id="asSave">💾 저장</button></div>`;
+}
+function bindAddSong(){
+  const b=$("#asSave");if(!b)return;
+  b.onclick=()=>{const t=$("#asT").value.trim();if(!t)return toast("제목을 입력해 주세요");
+    const v=$("#asV").value.trim(),a=$("#asA").value.trim();
+    if(v&&!ytId(v))return toast("유튜브 주소 형식이 아니에요");
+    let x=R.editSid?songOf(R.editSid):null;
+    if(x){x.title=t.slice(0,80);x.artist=a.slice(0,60);x.video=v;}
+    else{x={id:"my"+Date.now().toString(36),lang:R.lang,title:t.slice(0,80),artist:a.slice(0,60),video:v,created:Date.now()};LY.songs.push(x);const L=$("#asL").value;if(L.trim())LY.lyr[x.id]=L.slice(0,20000);}
+    if(saveLY())toast("🎶 저장했어요");go({view:"song",sid:x.id,editSid:null});};
+}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#sdel");if(!b)return;if(!confirmDel(b))return;
+  const id=R.sid;LY.songs=LY.songs.filter(x=>x.id!==id);delete LY.lyr[id];delete LY.pos[id];saveLY();toast("노래를 삭제했어요");go({view:"lang",cat:"S"});});
+
 /* ---------- 장면 화면 ---------- */
 function curUnit(){return DATA[R.lang].find(u=>u.id===R.uid);}
 function Unit(){
   const l=R.lang,u=curUnit(),C=CATS[u.cat],idx=DATA[l].indexOf(u),d=S.done[u.id]||{};
-  const tabs=[["listen","🎧 듣기"],["dict","✍️ 받아쓰기"],["keys","📌 표현"],["test","📝 테스트"],["speak","🎤 발음"]];
+  const tabs=[["listen","🎧 듣기"],["dict","✍️ 받아쓰기"],["keys","📌 표현"],["test","📝 테스트"],["speak","🎤 발음"],...(u.cat==="S"?[["lyr","🎶 내 가사"]]:[])];
+  if(R.tab==="lyr"&&u.cat!=="S")R.tab="listen";
   const prev=DATA[l][idx-1],next=DATA[l][idx+1];
   let h=`<div class="top"><button class="iconbtn" onclick="go({view:'lang'})">←</button><h1>#${idx+1} ${esc(u.title)}</h1>
    ${prev?`<button class="iconbtn" onclick="go({uid:'${prev.id}'})">‹</button>`:""}${next?`<button class="iconbtn" onclick="go({uid:'${next.id}'})">›</button>`:""}</div>
@@ -455,7 +559,7 @@ function Unit(){
   <div class="tabs">${tabs.map(t=>`<button class="${R.tab===t[0]?"on":""}" onclick="go({tab:'${t[0]}',keepScroll:true})">${t[1]}${d[t[0]]?'<span class="ok">✅</span>':""}</button>`).join("")}</div>`;
   if(R.tab!=="test") h+=`<div class="ctrl"><span class="muted">속도</span><div class="seg">${[.6,.75,.85,1].map(r=>`<button class="${S.rate===r?"on":""}" onclick="S.rate=${r};save();go({keepScroll:true})">${r}x</button>`).join("")}</div>
    ${l!=="en"?`<div class="seg"><button class="${S.showRd?"on":""}" onclick="S.showRd=!S.showRd;save();go({keepScroll:true})">${l==="zh"?"병음":"읽기"} ${S.showRd?"ON":"OFF"}</button></div>`:""}</div>`;
-  h+=`<div id="pane">${({listen:Listen,dict:Dict,keys:Keys,test:Test,speak:Speak})[R.tab](u)}</div>`;
+  h+=`<div id="pane">${({listen:Listen,dict:Dict,keys:Keys,test:Test,speak:Speak,lyr:x=>LyricsPane(x.id)})[R.tab](u)}</div>`;
   return h;
 }
 function ytId(url){if(!url)return "";const m=String(url).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);return m?m[1]:(/^[\w-]{11}$/.test(url)?url:"");}
@@ -467,7 +571,7 @@ function filmCard(u){
      ${img?`<img class="fimg" src="${esc(img)}" alt="" referrerpolicy="no-referrer" onerror="const s=this.parentNode;s.querySelector('.femo').style.display='';s.querySelector('.fshade').remove();this.remove()"><div class="fshade"></div>`:""}
      <div class="fstrip"></div><div class="fstrip b"></div>
      <div class="femo" style="${img?"display:none":""}">${f.emoji}</div>
-     <div class="finfo"><div class="fwork">${esc(f.work)}</div><div class="fyear">${esc(f.year)} · 명장면</div></div>
+     <div class="finfo"><div class="fwork">${esc(f.work)}</div><div class="fyear">${esc(f.year)} · ${u.cat==="S"?"노래":"명장면"}</div></div>
      <div class="fquote">“${esc(u.lines[0].t)}”</div>
    </div>
    ${vid?`<div class="fvideo"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0&playsinline=1" title="${esc(f.work)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`:""}
@@ -742,10 +846,10 @@ function drawProsody(cv,cmp,meF,natF){
 }
 
 /* ================= 연습 흐름: 원어민 → 나 → 비교·점수 ================= */
-async function runPractice(box,li){
+async function runPractice(box,li,xo){
   stopSpeak();if(cur)cur.cancel=true;
   const ctx={cancel:false};cur=ctx;
-  const u=curUnit(),x=u.lines[li],l=R.lang,L=META[l];
+  const u=xo?null:curUnit(),x=xo?xo.x:u.lines[li],uid=xo?xo.uid:u.id,l=R.lang,L=META[l];
   box.innerHTML=`<div class="prac"><div class="pstep" id="pst">🔊 원어민 발음을 들어 보세요…</div>
    <div class="waves"><div class="wv"><div class="wl"><i style="background:var(--acc)"></i>원어민 물결</div><canvas id="wn"></canvas></div>
    <div class="wv"><div class="wl"><i style="background:#f76707"></i>내 물결</div><canvas id="wm"></canvas></div>
@@ -789,9 +893,9 @@ async function runPractice(box,li){
   const audio={voiced:meF?meF.dur:0,rms:meF?.05:0};
   const fb=teacherFeedback(x,l,tgt,best,audio);
   prosodyTips(fb,cmp,l,tgt);
-  const key=u.id+"|"+li;
-  if(parts.length){S.best[key]=Math.max(S.best[key]||0,total);if(total>=70&&u.lines.every((_,i)=>(S.best[u.id+"|"+i]||0)>=70))mark(u.id,"speak");save();}
-  if(res.blob&&res.blob.size)saveRec({key,lang:l,uid:u.id,li,text:x.t,score:total,heard:best.text,date:Date.now(),blob:res.blob});
+  const key=uid+"|"+(xo?"L":"")+li;
+  if(parts.length){S.best[key]=Math.max(S.best[key]||0,total);if(!xo&&total>=70&&u.lines.every((_,i)=>(S.best[u.id+"|"+i]||0)>=70))mark(u.id,"speak");save();}
+  if(res.blob&&res.blob.size)saveRec({key,lang:l,uid,li,text:x.t,score:total,heard:best.text,date:Date.now(),blob:res.blob});
   const myUrl=res.blob&&res.blob.size?URL.createObjectURL(res.blob):null,natUrl=natBlob&&natBlob.size&&natF?URL.createObjectURL(natBlob):null;
   const col=v=>v===null?"#adb5bd":v>=85?"var(--good)":v>=70?"#37b24d":v>=50?"var(--warn)":"var(--bad)";
   const sub=(lab,v,ic)=>`<div class="sub"><div class="si2">${ic}</div><div class="sl">${lab}</div><div class="sv" style="color:${col(v)}">${v===null?"–":v}</div><div class="sb"><i style="width:${v||0}%;background:${col(v)}"></i></div></div>`;
@@ -963,6 +1067,7 @@ function bindUnit(){
     };
   }
   if(R.tab==="test")drawTest();
+  if(R.tab==="lyr")bindLyrics(u.id);
   if(R.tab==="speak"){
     drawSpk();
     $("#sprev").onclick=()=>{stopRec();if(si>0){si--;drawSpk();}};
