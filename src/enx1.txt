@@ -38,14 +38,6 @@ A | Hey, don't blame me. Just get dressed! | 야, 내 탓 하지 마. 빨리 옷
 B | Where are my shoes? | 내 신발 어디 있어?
 A | Under the couch, where you always leave them. | 소파 밑에. 맨날 거기 두잖아.
 
-@+ Twinkle, Twinkle, Little Star
-A | I used to sing this song to my kids. | 우리 애들한테 이 노래 불러 줬었어.
-B | Me too! It's the first English song I learned. | 나도! 내가 처음 배운 영어 노래야.
-A | Did you know the words are over two hundred years old? | 가사가 200년도 넘었다는 거 알았어?
-B | Really? I had no idea. | 정말? 전혀 몰랐어.
-A | And the melody is the same as the ABC song. | 그리고 멜로디가 ABC 노래랑 똑같아.
-B | That's why it sounds so familiar! | 그래서 그렇게 익숙했구나!
-
 @+ 전화 받기
 B | I'm calling about the meeting next week. | 다음 주 회의 때문에 전화했어요.
 A | Sure. Is there a problem? | 네. 문제가 있나요?
@@ -109,14 +101,6 @@ A | Great deal! I'll take two. | 좋은데요! 두 개 살게요.
 B | Do you need a bag? | 봉투 필요하세요?
 A | No, I brought my own. | 아뇨, 가져왔어요.
 B | Perfect. Have a nice day! | 좋아요. 좋은 하루 보내세요!
-
-@+ Row, Row, Row Your Boat
-A | This is a fun song to sing in a round. | 이 노래는 돌림노래로 부르면 재밌어.
-B | What's a round? | 돌림노래가 뭐야?
-A | One person starts, then the next joins a little later. | 한 사람이 시작하고, 다음 사람이 조금 늦게 따라 부르는 거야.
-B | Oh, like a canon in music class! | 아, 음악 시간의 캐논 같은 거구나!
-A | Exactly. Let's try it. You go first. | 맞아. 해 보자. 네가 먼저 해.
-B | Okay! Row, row, row your boat... | 좋아! 로우, 로우, 로우 유어 보트…
 
 @+ 액션 영화: 탈출
 B | We're on the fifth floor! | 여긴 5층이야!

@@ -31,15 +31,6 @@ A | You said that an hour ago. | 그 말 한 시간 전에도 했거든.
 * Five more minutes. | 5분만 더. | 시트콤 단골 대사
 * ago | ~전에 | an hour ago = 한 시간 전
 
-@S1 Twinkle, Twinkle, Little Star | 노래 · 동요 (Jane Taylor, 1806)
-♪ | Twinkle, twinkle, little star, | 반짝반짝 작은 별
-♪ | How I wonder what you are! | 네가 무엇인지 너무 궁금해!
-♪ | Up above the world so high, | 세상 위 저 높은 곳에
-♪ | Like a diamond in the sky. | 하늘의 다이아몬드처럼
-* twinkle | 반짝이다 | 트윙클 — w 발음 살리기
-* I wonder ~ | ~가 궁금하다 | I wonder why. = 왜 그런지 궁금해
-* up above | 저 위에 | 운율: star/are, high/sky
-
 @B1 전화 받기 | 비즈니스 · 전화
 A | Hello, this is Min speaking. | 여보세요, 민입니다.
 B | Hi, Min. It's Sarah from ABC. | 안녕하세요, ABC의 사라예요.
@@ -93,15 +84,6 @@ B | Aisle five, on the bottom shelf. | 5번 통로 맨 아래 칸이요.
 * Do you have any ~? | ~있어요? |
 * aisle | 통로 | 발음: 아일 (s 묵음!)
 * shelf | 선반, 칸 | top/middle/bottom shelf
-
-@S1 Row, Row, Row Your Boat | 노래 · 동요 (전래, 1852)
-♪ | Row, row, row your boat | 저어라, 저어라, 배를 저어라
-♪ | Gently down the stream. | 물결 따라 살살
-♪ | Merrily, merrily, merrily, merrily, | 즐겁게, 즐겁게
-♪ | Life is but a dream. | 인생은 꿈일 뿐
-* row | (노를) 젓다 | 로우 — 줄(row)과 철자 같음
-* gently | 부드럽게 |
-* but a dream | 단지 꿈일 뿐 | but = only (옛 표현)
 
 @M1 액션 영화: 탈출 | 드라마&영화 · 액션
 A | We need to get out of here. Now! | 여기서 나가야 해. 당장!

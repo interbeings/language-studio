@@ -26,14 +26,6 @@ B | 可以，微信和支付宝都行。 | kěyǐ, Wēixìn hé Zhīfùbǎo dōu
 A | 好的，我扫好了。 | hǎo de, wǒ sǎo hǎo le. | 네, 스캔했어요.
 B | 请稍等，马上就好。 | qǐng shāo děng, mǎshàng jiù hǎo. | 잠시만요, 금방 돼요.
 
-@+ 两只老虎 (호랑이 두 마리)
-A | 这首歌中国小朋友都会唱。 | zhè shǒu gē Zhōngguó xiǎopéngyou dōu huì chàng. | 이 노래는 중국 아이들 다 부를 줄 알아.
-B | 旋律好熟悉啊！ | xuánlǜ hǎo shúxi a! | 멜로디가 엄청 익숙하다!
-A | 对，和法国儿歌是一样的。 | duì, hé Fǎguó érgē shì yíyàng de. | 응, 프랑스 동요랑 똑같아.
-B | 为什么老虎没有耳朵？ | wèishénme lǎohǔ méiyǒu ěrduo? | 왜 호랑이가 귀가 없어?
-A | 哈哈，就是为了好玩儿。 | hāhā, jiù shì wèile hǎowánr. | 하하, 그냥 재미있으라고.
-B | 我们一起唱一遍吧！ | wǒmen yìqǐ chàng yí biàn ba! | 우리 같이 한 번 불러 보자!
-
 @+ 명함 교환
 B | 哪里，您太客气了。这是我的名片。 | nǎli, nín tài kèqi le. zhè shì wǒ de míngpiàn. | 별말씀을요. 제 명함입니다.
 A | 王经理在上海工作多久了？ | Wáng jīnglǐ zài Shànghǎi gōngzuò duōjiǔ le? | 왕 매니저님은 상하이에서 일하신 지 얼마나 되셨어요?
@@ -108,14 +100,6 @@ A | 太好了，谢谢你！ | tài hǎo le, xièxie nǐ! | 잘됐다, 고마워
 B | 中午一起吃饭吧，我带你认识一下大家。 | zhōngwǔ yìqǐ chīfàn ba, wǒ dài nǐ rènshi yíxià dàjiā. | 점심 같이 먹어요. 다른 사람들 소개해 줄게요.
 A | 好啊，那中午见！ | hǎo a, nà zhōngwǔ jiàn! | 좋아요, 그럼 점심때 봐요!
 B | 中午见。 | zhōngwǔ jiàn. | 점심때 봐요.
-
-@+ 小星星 (작은 별)
-A | 这首歌的旋律和英文版一样吧？ | zhè shǒu gē de xuánlǜ hé Yīngwén bǎn yíyàng ba? | 이 노래 멜로디가 영어판이랑 똑같지?
-B | 对，歌词是翻译过来的。 | duì, gēcí shì fānyì guòlái de. | 응, 가사는 번역된 거야.
-A | "亮晶晶"这个词真可爱。 | "liàng jīngjīng" zhège cí zhēn kě'ài. | "亮晶晶"이라는 단어 정말 귀엽다.
-B | 中文有很多这样的叠词。 | Zhōngwén yǒu hěn duō zhèyàng de diécí. | 중국어엔 이런 반복 단어가 많아.
-A | 比如"绿油油""红彤彤"？ | bǐrú "lǜyóuyóu" "hóngtóngtóng"? | 예를 들면 "绿油油", "红彤彤"?
-B | 没错！你学得真快。 | méicuò! nǐ xué de zhēn kuài. | 맞아! 진짜 빨리 배운다.
 
 @+ 식당에서 주문
 B | 要不要来点儿喝的？ | yào bu yào lái diǎnr hē de? | 마실 것 좀 드릴까요?
