@@ -196,6 +196,17 @@ canvas.pros{width:100%;height:150px;display:block;border-radius:14px;margin-top:
 .kl{padding:9px 10px;border-radius:10px;font-size:15px;cursor:pointer;color:#495057}
 .kl.on{background:color-mix(in srgb,var(--acc) 12%,#fff);color:var(--ink);font-weight:700}
 #kprac{text-align:left}
+.dcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px;transition:box-shadow .2s,border-color .2s}
+.dcard.cur{border-color:var(--good);box-shadow:0 0 0 3px rgba(18,184,134,.2)}
+.dtop{display:flex;align-items:center;gap:8px}.dtop .e{flex:1;font-size:19px;font-weight:800;letter-spacing:-.2px}
+.dcount{font-size:12px;font-weight:800;color:#087f5b;background:#e6fcf5;border-radius:99px;padding:2px 9px;flex:none}
+.dline{margin-top:8px;background:#f8f7fd;border-radius:12px;padding:9px 11px}
+.dline .t2{font-size:16px;font-weight:600;line-height:1.55}
+.dline mark{background:#fff3bf;color:inherit;border-radius:4px;padding:0 2px}
+.dline[data-mode=blank] .rd,.dline[data-mode=ko] .rd{visibility:hidden}
+.dots{display:flex;gap:4px;margin:9px 0 2px}.dots i{width:16px;height:6px;border-radius:9px;background:#ecebf5}.dots i.on{background:var(--good)}
+.dbtns{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.dst{font-size:15px;font-weight:700}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:#16172b;color:#fff;padding:11px 18px;border-radius:14px;font-size:14px;opacity:0;transition:all .25s;pointer-events:none;z-index:20;box-shadow:var(--shadow)}
 .toast.show{opacity:1;transform:translateX(-50%)}
 .empty{text-align:center;padding:30px 10px;color:var(--sub)}
@@ -367,7 +378,7 @@ function align(target,heard){
 
 /* ================= 라우팅 ================= */
 let R={view:"home",lang:null,uid:null,tab:"listen",cat:"ALL"};
-function go(o){stopSpeak();stopRec();Object.assign(R,o);render();if(!o.keepScroll)window.scrollTo(0,0);}
+function go(o){DR.on=false;stopSpeak();stopRec();Object.assign(R,o);render();if(!o.keepScroll)window.scrollTo(0,0);}
 function setAcc(l){const m=l?META[l]:{c1:"#4263eb",c2:"#7950f2"};document.documentElement.style.setProperty("--acc",m.c1);document.documentElement.style.setProperty("--acc2",m.c2);}
 function render(){
   setAcc(R.lang);const app=$("#app");
@@ -376,6 +387,7 @@ function render(){
     const V={home:Home,lang:Lang,unit:Unit,quiz:QuizShell,favs:Favs,hist:History,song:SongView,addsong:AddSong}[R.view]||Home;
     app.innerHTML=V();
     if(R.view==="unit")bindUnit();
+    if(R.view==="favs"&&$("#drill"))bindDrill(favItems());
     if(R.view==="song")bindLyrics(R.sid);
     if(R.view==="addsong")bindAddSong();
     if(R.view==="quiz")startQuiz();
@@ -551,11 +563,111 @@ function bindAddSong(){
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#sdel");if(!b)return;if(!confirmDel(b))return;
   const id=R.sid;LY.songs=LY.songs.filter(x=>x.id!==id);delete LY.lyr[id];delete LY.pos[id];saveLY();toast("노래를 삭제했어요");go({view:"lang",cat:"S"});});
 
+
+/* ================= 🔁 반복 학습 (핵심 구문 반복) ================= */
+const DR={on:false,tok:null};
+function drillItem(u,k,i){
+  const base=clean(k.e).replace(/^[をにでがはへと～~]+/,"").trim();
+  const strip=t=>t.replace(/[?.!。？！、，,…]+$/,"").trim();
+  const cands=[base,strip(base),strip(base.split(/\s*(?:~|～|\b(?:one's|oneself|someone|somebody|something)\b)/)[0]),strip(base.split(/[／/]/)[0])].filter((c,x,arr)=>c&&c.length>1&&arr.indexOf(c)===x);
+  let core=cands[0]||base,li=-1;
+  for(const c of cands){const f=u.lines.findIndex(x=>x.t.toLowerCase().includes(c.toLowerCase()));if(f>=0){core=c;li=f;break;}}
+  return {id:u.id+"|"+i,u,k,core,line:li>=0?u.lines[li]:null};
+}
+function drillItems(u){return u.keys.map((k,i)=>drillItem(u,k,i));}
+function favItems(){return Object.keys(S.fav).map(id=>{const[uid,i]=id.split("|");const u=DATA[R.lang].find(x=>x.id===uid);return u&&u.keys[+i]?drillItem(u,u.keys[+i],+i):null;}).filter(Boolean);}
+function corePos(t,core){return core?t.toLowerCase().indexOf(core.toLowerCase()):-1;}
+function markCore(t,core){const p=corePos(t,core);if(p<0)return esc(t);return esc(t.slice(0,p))+"<mark>"+esc(t.slice(p,p+core.length))+"</mark>"+esc(t.slice(p+core.length));}
+function blankCore(t,core){const p=corePos(t,core);if(p<0)return esc(t);return esc(t.slice(0,p))+'<span class="blank">&nbsp;&nbsp;&nbsp;</span>'+esc(t.slice(p+core.length));}
+function repN(id){return (S.reps||{})[id]||0;}
+function setLine(j,it,mode){const dl=$("#dl"+j);if(!dl||!it.line)return;dl.dataset.mode=mode;
+  dl.querySelector(".t2").innerHTML=mode==="show"?markCore(it.line.t,it.core):mode==="blank"?blankCore(it.line.t,it.core):'<span class="muted">🇰🇷 아래 뜻만 보고 문장을 떠올려 보세요</span>';}
+function drillCard(it,j,showUnit){
+  const n=repN(it.id);
+  return `<div class="dcard" id="dc${j}">
+   <div class="dtop"><div class="e">${esc(it.k.e)}</div><span class="dcount">🔁 ${n}회</span></div>
+   ${rdHtml(it.k)}<div class="m">${esc(it.k.m)}</div>
+   ${it.line?`<div class="dline" id="dl${j}" data-mode="show"><div class="t2">${markCore(it.line.t,it.core)}</div>${R.lang!=="en"&&S.showRd&&it.line.rd?`<div class="rd">${esc(it.line.rd)}</div>`:""}<div class="ko">${esc(it.line.ko)}</div></div>`:""}
+   <div class="dots" title="10회 반복하면 가득 차요">${Array.from({length:10},(_,q)=>`<i class="${q<Math.min(10,n)?"on":""}"></i>`).join("")}</div>
+   ${showUnit?`<div class="muted" style="font-size:12px">${CATS[it.u.cat].ic} ${esc(it.u.title)}</div>`:""}
+   <div class="dbtns"><button class="btn sm ghost" data-dact="e" data-dj="${j}">🔊 구문</button>${it.line?`<button class="btn sm ghost" data-dact="l" data-dj="${j}">🔊 예문</button><button class="btn sm ghost" data-dact="q" data-dj="${j}">🙈 빈칸</button>`:""}<button class="btn sm ghost" data-dact="s" data-dj="${j}">🎤 말해 보기</button></div>
+   <div id="dp${j}"></div></div>`;
+}
+function drillPanel(items,showUnit){
+  S.drill=S.drill||{rounds:5,gap:1.5};
+  if(!items.length)return `<div class="card empty"><div class="e">🔁</div>반복할 구문이 없어요.</div>`;
+  return `<div id="drill">
+  <div class="tip" style="border-left-color:#12b886">🔁 <b>반복 학습</b> — 핵심 구문을 <b>구문 듣기 → 따라 말하기 → 예문 듣기 → 따라 말하기</b> 순서로 여러 번 돌려요. 회차가 올라갈수록 예문이 <b>빈칸 → 한국어 뜻만</b> 보이게 바뀌어서, 떠올리며 말하는 연습이 돼요. 화면을 켜 두고 소리 내어 따라 하기만 하면 돼요.</div>
+  <div class="card">
+   <div class="ctrl" style="margin:0 0 8px"><span class="muted">반복</span><div class="seg" id="drR">${[3,5,10].map(r=>`<button data-r="${r}" class="${S.drill.rounds===r?"on":""}">${r}회</button>`).join("")}</div>
+   <span class="muted">말할 시간</span><div class="seg" id="drG">${[[1,"짧게"],[1.5,"보통"],[2.2,"넉넉히"]].map(([g,t])=>`<button data-g="${g}" class="${S.drill.gap===g?"on":""}">${t}</button>`).join("")}</div></div>
+   <button class="btn wide" id="drGo">▶ 핸즈프리 반복 시작 (${items.length}개 구문)</button>
+   <div id="drStat" style="display:none;margin-top:10px"><div class="dst" id="drStage"></div><div class="meter"><i id="drBar" style="background:var(--good)"></i></div><div class="muted" id="drRound" style="font-size:12.5px;margin-top:4px"></div></div>
+  </div>
+  ${items.map((it,j)=>drillCard(it,j,showUnit)).join("")}</div>`;
+}
+function bumpRep(it,j){S.reps=S.reps||{};S.reps[it.id]=(S.reps[it.id]||0)+1;save();const card=$("#dc"+j);if(!card)return;
+  card.querySelector(".dcount").textContent="🔁 "+S.reps[it.id]+"회";card.querySelectorAll(".dots i").forEach((d,q)=>d.classList.toggle("on",q<Math.min(10,S.reps[it.id])));}
+async function runDrill(items){
+  const L=META[R.lang],tok={};DR.on=true;DR.tok=tok;
+  const btn=$("#drGo"),label=btn.textContent;btn.textContent="■ 반복 멈추기";$("#drStat").style.display="";
+  let wl=null;try{if(navigator.wakeLock)wl=await navigator.wakeLock.request("screen");}catch(e){}
+  const alive=()=>DR.on&&DR.tok===tok&&!!$("#drill");
+  const stage=t=>{const x=$("#drStage");if(x)x.innerHTML=t;};
+  const turn=async text=>{const r=S.rate,base=nativeDur[text]?nativeDur[text]/r:Math.max(1200,text.length*(R.lang==="en"?75:230)/r);
+    const ms=base*S.drill.gap+700,t0=performance.now();
+    while(alive()){const pr=(performance.now()-t0)/ms,bar=$("#drBar");if(bar)bar.style.width=Math.min(100,pr*100)+"%";if(pr>=1)break;await sleep(60);}
+    const bar=$("#drBar");if(bar)bar.style.width="0";};
+  const N=S.drill.rounds;
+  outer:for(let r=1;r<=N;r++){
+    for(let j=0;j<items.length;j++){
+      if(!alive())break outer;
+      const it=items[j],card=$("#dc"+j),e=clean(it.k.e);
+      document.querySelectorAll(".dcard").forEach(c=>c.classList.toggle("cur",c===card));
+      if(card)card.scrollIntoView({block:"center",behavior:"smooth"});
+      const rr=$("#drRound");if(rr)rr.textContent=`${r} / ${N}회차 · 구문 ${j+1} / ${items.length}`;
+      const mode=r===1?"show":(N>=3&&r===N)?"ko":"blank";
+      setLine(j,it,mode);
+      stage("① 🔊 구문 듣기");await speak(e,L.tts);if(!alive())break outer;
+      stage("② 🗣️ 따라 말해 보세요");await turn(e);if(!alive())break outer;
+      if(it.line){
+        if(mode!=="show"){stage(mode==="blank"?"③ 🤔 빈칸에 들어갈 구문을 떠올려 보세요":"③ 🤔 뜻만 보고 문장을 말해 보세요");await sleep(1600*S.drill.gap);if(!alive())break outer;}
+        setLine(j,it,"show");stage("③ 🔊 예문 듣기");await speak(it.line.t,L.tts);if(!alive())break outer;
+        stage("④ 🗣️ 예문을 따라 말해 보세요");await turn(it.line.t);if(!alive())break outer;
+      }
+      bumpRep(it,j);await sleep(350);
+    }
+  }
+  const finished=DR.tok===tok&&DR.on;
+  if(DR.tok===tok)DR.on=false;
+  try{wl&&wl.release();}catch(e){}
+  items.forEach((it,j)=>setLine(j,it,"show"));
+  document.querySelectorAll(".dcard").forEach(c=>c.classList.remove("cur"));
+  const b2=$("#drGo");if(b2)b2.textContent=label;
+  stage(finished?"🎉 반복 완료! 잘했어요.":"⏸ 멈췄어요");
+  if(finished)toast("🎉 반복 학습 완료!");
+}
+function bindDrill(items){
+  const box=$("#drill");if(!box)return;
+  box.onclick=e=>{
+    const rb=e.target.closest("#drR button"),gb=e.target.closest("#drG button");
+    if(rb||gb){if(rb)S.drill.rounds=+rb.dataset.r;if(gb)S.drill.gap=+gb.dataset.g;save();(rb||gb).parentNode.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===(rb||gb)));return;}
+    if(e.target.closest("#drGo")){if(DR.on){DR.on=false;stopSpeak();}else{stopSpeak();runDrill(items);}return;}
+    const b=e.target.closest("[data-dact]");if(!b)return;
+    const j=+b.dataset.dj,it=items[j],L=META[R.lang];
+    if(DR.on){DR.on=false;}stopSpeak();
+    if(b.dataset.dact==="e"){speak(clean(it.k.e),L.tts);bumpRep(it,j);}
+    if(b.dataset.dact==="l"){setLine(j,it,"show");speak(it.line.t,L.tts);}
+    if(b.dataset.dact==="q"){const dl=$("#dl"+j);if(dl.dataset.mode==="show"){setLine(j,it,"blank");b.textContent="👀 정답";}else{setLine(j,it,"show");b.textContent="🙈 빈칸";speak(it.line.t,L.tts);bumpRep(it,j);}}
+    if(b.dataset.dact==="s"){const t=it.line?it.line.t:clean(it.k.e);runPractice($("#dp"+j),j,{x:{t,rd:it.line?it.line.rd:it.k.rd,ko:it.line?it.line.ko:it.k.m,s:""},uid:it.id+"#d"});bumpRep(it,j);}
+  };
+}
+
 /* ---------- 장면 화면 ---------- */
 function curUnit(){return DATA[R.lang].find(u=>u.id===R.uid);}
 function Unit(){
   const l=R.lang,u=curUnit(),C=CATS[u.cat],idx=DATA[l].indexOf(u),d=S.done[u.id]||{};
-  const tabs=[["listen","🎧 듣기"],["dict","✍️ 받아쓰기"],["keys","📌 표현"],["test","📝 테스트"],["speak","🎤 발음"],...(u.cat==="S"?[["lyr","🎶 내 가사"]]:[])];
+  const tabs=[["listen","🎧 듣기"],["dict","✍️ 받아쓰기"],["keys","📌 표현"],["drill","🔁 반복"],["test","📝 테스트"],["speak","🎤 발음"],...(u.cat==="S"?[["lyr","🎶 내 가사"]]:[])];
   if(R.tab==="lyr"&&u.cat!=="S")R.tab="listen";
   const prev=DATA[l][idx-1],next=DATA[l][idx+1];
   let h=`<div class="top"><button class="iconbtn" onclick="go({view:'lang'})">←</button><h1>#${idx+1} ${esc(u.title)}</h1>
@@ -565,7 +677,7 @@ function Unit(){
   <div class="tabs">${tabs.map(t=>`<button class="${R.tab===t[0]?"on":""}" onclick="go({tab:'${t[0]}',keepScroll:true})">${t[1]}${d[t[0]]?'<span class="ok">✅</span>':""}</button>`).join("")}</div>`;
   if(R.tab!=="test") h+=`<div class="ctrl"><span class="muted">속도</span><div class="seg">${[.6,.75,.85,1].map(r=>`<button class="${S.rate===r?"on":""}" onclick="S.rate=${r};save();go({keepScroll:true})">${r}x</button>`).join("")}</div>
    ${l!=="en"?`<div class="seg"><button class="${S.showRd?"on":""}" onclick="S.showRd=!S.showRd;save();go({keepScroll:true})">${l==="zh"?"병음":"읽기"} ${S.showRd?"ON":"OFF"}</button></div>`:""}</div>`;
-  h+=`<div id="pane">${({listen:Listen,dict:Dict,keys:Keys,test:Test,speak:Speak,lyr:x=>LyricsPane(x.id)})[R.tab](u)}</div>`;
+  h+=`<div id="pane">${({listen:Listen,dict:Dict,keys:Keys,drill:x=>drillPanel(drillItems(x),false),test:Test,speak:Speak,lyr:x=>LyricsPane(x.id)})[R.tab](u)}</div>`;
   return h;
 }
 function ytId(url){if(!url)return "";const m=String(url).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/|\/live\/)([\w-]{11})/);return m?m[1]:(/^[\w-]{11}$/.test(url)?url:"");}
@@ -617,7 +729,7 @@ function Keys(u){
    <div class="key"><button class="fav" data-fav="${id}">${S.fav[id]?"⭐":"☆"}</button>
    <div style="display:flex;align-items:center;gap:8px"><div class="e">${esc(k.e)}</div><button class="play" data-k="${i}">🔊</button></div>
    ${rdHtml(k)}<div class="m">${esc(k.m)}</div>${k.n?`<div class="n">💡 ${esc(k.n)}</div>`:""}</div>`;}).join("")}</div>
-   <button class="btn wide" onclick="mark('${u.id}','keys');go({tab:'test'})">외웠어요 → 미니테스트 📝</button>`;
+   <div class="navrow"><button class="btn ghost" onclick="go({tab:'drill'})">🔁 반복 학습</button><button class="btn" onclick="mark('${u.id}','keys');go({tab:'test'})">외웠어요 → 미니테스트 📝</button></div>`;
 }
 
 /* ---------- 미니테스트 ---------- */
@@ -1074,6 +1186,7 @@ function bindUnit(){
   }
   if(R.tab==="test")drawTest();
   if(R.tab==="lyr")bindLyrics(u.id);
+  if(R.tab==="drill")bindDrill(drillItems(u));
   if(R.tab==="speak"){
     drawSpk();
     $("#sprev").onclick=()=>{stopRec();if(si>0){si--;drawSpk();}};
@@ -1130,9 +1243,7 @@ function Favs(){
   const M=META[R.lang];
   const items=Object.keys(S.fav).map(id=>{const[uid,i]=id.split("|");const u=DATA[R.lang].find(x=>x.id===uid);return u&&{u,k:u.keys[+i]};}).filter(Boolean);
   return `<div class="top"><button class="iconbtn" onclick="go({view:'lang'})">←</button><h1>⭐ ${M.ko} 단어장</h1></div>
-  ${items.length?`<div class="card">${items.map((o,j)=>`<div class="key"><div style="display:flex;align-items:center;gap:8px"><div class="e" style="flex:1">${esc(o.k.e)}</div>
-   <button class="play" onclick='speak(${JSON.stringify(clean(o.k.e)).replace(/'/g,"&#39;")},"${M.tts}")'>🔊</button></div>
-   ${rdHtml(o.k)}<div class="m">${esc(o.k.m)}</div><div class="muted" style="font-size:12px">${CATS[o.u.cat].ic} ${esc(o.u.title)}</div></div>`).join("")}</div>`
+  ${items.length?`<div class="ctrl"><span class="muted">속도</span><div class="seg">${[.6,.75,.85,1].map(r=>`<button class="${S.rate===r?"on":""}" onclick="S.rate=${r};save();go({keepScroll:true})">${r}x</button>`).join("")}</div></div>${drillPanel(favItems(),true)}`
    :`<div class="card empty"><div class="e">⭐</div>아직 저장한 표현이 없어요.<br>'핵심 표현' 탭에서 ☆를 눌러 저장하세요.</div>`}`;
 }
 
