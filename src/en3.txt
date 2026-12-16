@@ -90,15 +90,6 @@ A | Let's start by scaling back travel and freezing new hires. | 출장을 줄�
 * scale back | 축소하다 |
 * freeze hiring | 채용을 동결하다 |
 
-@S3 Amazing Grace | 노래 · 찬송가 (John Newton, 1779)
-♪ | Amazing grace, how sweet the sound | 놀라운 은혜, 그 얼마나 달콤한 소리인가
-♪ | That saved a wretch like me. | 나 같은 죄인을 구한
-♪ | I once was lost, but now am found, | 한때 길을 잃었으나 이제 찾았고
-♪ | Was blind, but now I see. | 눈멀었으나 이제는 보네
-* how sweet the sound | 얼마나 달콤한 소리인가 | 감탄 어순
-* wretch | 비참한 사람 | 옛 표현
-* I once was ~, but now ~ | 한때는 ~였으나 지금은 ~ | 대조 구문 — 연설에도 응용
-
 @D3 가족 상의 | 일상 · 가족
 A | We need to talk about where we're spending the holidays. | 연휴를 어디서 보낼지 얘기해야 해.
 B | Your parents again? We went there last year, too. | 또 너희 부모님 댁? 작년에도 갔잖아.
@@ -204,15 +195,6 @@ A | No harm done. Just wanted to give you a heads-up. | 괜찮아요. 그냥 미
 * I hate to be that guy, but ~ | 이런 말 하기 싫지만 | 불편한 말 쿠션어
 * My bad. | 내 실수 |
 * give (someone) a heads-up | 미리 알려 주다 |
-
-@S3 Auld Lang Syne | 노래 · 송년가 (Robert Burns, 1788)
-♪ | Should old acquaintance be forgot, | 옛 친구를 잊어야 할까
-♪ | And never brought to mind? | 그리고 다시는 떠올리지 않아야 할까?
-♪ | We'll take a cup of kindness yet, | 우리 아직 우정의 잔을 들자
-♪ | For auld lang syne. | 그리운 옛날을 위하여
-* acquaintance | 아는 사람, 지인 |
-* bring to mind | 떠올리다 |
-* auld lang syne | 그리운 옛날 (스코틀랜드어) | = old long since. 새해 카운트다운 노래
 
 @T3 국경 세관 신고 | 여행 · 입국
 A | Do you have anything to declare? | 신고할 물건 있으세요?

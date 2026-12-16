@@ -54,15 +54,6 @@ A | Perfect. I'll take it. | 좋아요. 그걸로 할게요.
 * an opening | 빈자리, 빈 시간 |
 * I'll take it. | 그걸로 할게요. | 쇼핑에도 만능
 
-@S2 Take Me Out to the Ball Game | 노래 · 야구장 응원가 (1908)
-♪ | Take me out to the ball game, | 야구장에 데려가 줘
-♪ | Take me out with the crowd. | 사람들 속으로 데려가 줘
-♪ | Buy me some peanuts and Cracker Jack, | 땅콩이랑 캐러멜 팝콘 사 줘
-♪ | I don't care if I never get back. | 다시 못 돌아와도 상관없어
-* take (someone) out | 데리고 나가다 | 데이트 신청에도: take you out
-* the crowd | 군중, 관중 |
-* I don't care if ~ | ~해도 상관없어 | 7회 말 미국 야구장 떼창곡
-
 @M2 법정 드라마: 증인 신문 | 드라마&영화 · 법정
 A | Where were you on the night of March third? | 3월 3일 밤에 어디 계셨습니까?
 B | I was at home, watching TV. | 집에서 TV 보고 있었어요.
@@ -184,14 +175,6 @@ A | Well... I'm asking you now. Will you go with me? | 음… 지금 내가 물�
 * prom | 졸업 무도회 | 미국 고교 드라마 필수
 * ask (someone) | 데이트 신청하다 | ask out = 사귀자고 하다
 * go with | ~와 같이 가다 |
-
-@S2 Oh! Susanna | 노래 · 미국 민요 (Stephen Foster, 1848)
-♪ | Oh! Susanna, oh, don't you cry for me, | 오 수잔나, 날 위해 울지 마오
-♪ | For I come from Alabama | 나는 앨라배마에서 왔다오
-♪ | With my banjo on my knee. | 무릎 위에 밴조를 얹고
-* Don't you cry | 울지 마 | don't you로 감정 강조
-* come from | ~에서 오다 |
-* on my knee | 무릎 위에 |
 
 @D2 반품하기 | 일상 · 쇼핑
 A | I'd like to return this shirt. It doesn't fit. | 이 셔츠 반품하고 싶어요. 안 맞아요.

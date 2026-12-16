@@ -180,15 +180,6 @@ A | That makes a real difference. Small changes add up over time. | 그게 정�
 * make a difference | 차이를 만들다 |
 * add up | 쌓이다, 앞뒤가 맞다 |
 
-@S4 Shenandoah | 노래 · 미국 민요 (19세기 전래)
-♪ | Oh Shenandoah, I long to see you, | 오 셰넌도어, 너를 보고 싶구나
-♪ | Away, you rolling river. | 멀리, 굽이치는 강이여
-♪ | Oh Shenandoah, I long to see you, | 오 셰넌도어, 너를 보고 싶구나
-♪ | Away, I'm bound away, across the wide Missouri. | 멀리, 넓은 미주리강 건너 나는 떠나네
-* long to ~ | ~하기를 갈망하다 |
-* rolling river | 굽이쳐 흐르는 강 |
-* bound away | 멀리 떠나는 | be bound for = ~행
-
 @S4 오리지널 팝 발라드: City Lights | 노래 · 팝 발라드 스타일 (오리지널 가사)
 ♪ | I've been chasing city lights since I was seventeen, | 열일곱 살 때부터 도시의 불빛을 쫓아왔어
 ♪ | Trading every quiet night for someone else's dream. | 고요한 밤들을 남의 꿈과 바꾸면서

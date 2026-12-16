@@ -185,15 +185,6 @@ B | Thanks, Mom. You didn't have to. | 고마워요, 엄마. 안 그래도 되�
 A | And call me more often. | 그리고 전화 좀 자주 해.
 B | I will. I promise. | 할게. 약속해.
 
-@+ My Bonnie Lies over the Ocean
-A | This song is from Scotland, isn't it? | 이 노래 스코틀랜드 노래지?
-B | Yes. "Bonnie" means beautiful there. | 맞아. 거기서 "bonnie"는 아름답다는 뜻이야.
-A | So she's singing about someone far away. | 그러니까 멀리 있는 사람에 대해 노래하는 거구나.
-B | Right. It's a song about missing someone. | 맞아. 누군가를 그리워하는 노래야.
-A | It's sad, but the melody is cheerful. | 슬픈데 멜로디는 밝네.
-B | That's what makes it easy to sing along. | 그래서 따라 부르기 쉬운 거야.
-A | Bring back, bring back... | 브링 백, 브링 백…
-
 @+ 동료에게 도움 요청
 B | Sure. Hmm, the font is a little small. | 그럼요. 음, 글씨가 좀 작네요.
 A | Really? Should I make it bigger? | 그래요? 더 크게 할까요?

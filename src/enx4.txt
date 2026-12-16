@@ -175,14 +175,6 @@ B | That sounds manageable. When should I come back? | 그 정도는 할 수 있
 A | Let's check again in six months. | 6개월 후에 다시 확인해요.
 B | Thank you, doctor. | 감사합니다, 선생님.
 
-@+ Shenandoah
-A | This song sounds like a river flowing slowly. | 이 노래는 강이 천천히 흐르는 것 같아.
-B | It was sung by sailors and river workers in the 1800s. | 1800년대 선원들과 강 일꾼들이 부르던 노래야.
-A | Is Shenandoah a person or a place? | 셰넌도어는 사람이야, 장소야?
-B | Both, in a way. It's a river in Virginia, named after a Native American chief. | 어떻게 보면 둘 다야. 버지니아의 강 이름인데, 아메리카 원주민 추장 이름에서 왔어.
-A | So the singer is longing for home as he travels west. | 그러니까 서쪽으로 떠나면서 고향을 그리워하는 거구나.
-B | Exactly. "I'm bound away" means "I'm heading far away." | 맞아. "I'm bound away"는 "멀리 떠난다"는 뜻이야.
-
 @+ 오리지널 팝 발라드: City Lights
 A | I wrote these lyrics thinking about my first year in Seoul. | 서울에서의 첫해를 생각하면서 이 가사를 썼어.
 B | "Trading every quiet night for someone else's dream" hits hard. | "고요한 밤들을 남의 꿈과 바꾸면서"가 확 와닿네.

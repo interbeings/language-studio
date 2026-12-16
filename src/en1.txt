@@ -154,14 +154,6 @@ A | That's what you always say. | 너는 맨날 그렇게 말하지.
 * Really. | 진짜로. | 강조
 * That's what you always say. | 넌 늘 그 말이야. | 미드 단골 대사
 
-@S1 My Bonnie Lies over the Ocean | 노래 · 민요 (스코틀랜드 전래)
-♪ | My Bonnie lies over the ocean, | 내 사랑은 바다 건너에 있네
-♪ | My Bonnie lies over the sea. | 내 사랑은 바다 저편에
-♪ | Oh, bring back my Bonnie to me. | 오, 내 사랑을 돌려 주오
-* bonnie | 아름다운 (사람), 연인 | 스코틀랜드 영어
-* lie over | 저편에 있다 | lie = 놓여 있다
-* bring back | 돌려주다, 데려오다 |
-
 @B1 동료에게 도움 요청 | 비즈니스 · 동료
 A | Got a minute? | 잠깐 시간 돼요?
 B | Sure, what's up? | 그럼요, 무슨 일이에요?

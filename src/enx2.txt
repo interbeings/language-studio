@@ -49,15 +49,6 @@ B | Then please come fifteen minutes early to fill out some forms. | 그럼 서�
 A | Sure. Should I bring my insurance card? | 네. 보험 카드 가져가야 하나요?
 B | Yes, and a photo ID. See you on Tuesday. | 네, 사진 있는 신분증도요. 화요일에 뵐게요.
 
-@+ Take Me Out to the Ball Game
-A | Everyone sings this at baseball games in America. | 미국 야구장에선 다들 이 노래를 불러.
-B | When do they sing it? | 언제 불러?
-A | During the seventh-inning stretch. | 7회 초 끝나고 몸 푸는 시간에.
-B | What's a "stretch"? | "스트레치"가 뭐야?
-A | People stand up and stretch their legs. | 사람들이 일어나서 다리를 쭉 펴는 거야.
-B | And what's Cracker Jack? | 그럼 크래커잭은 뭐야?
-A | Caramel popcorn with peanuts. It's a classic ballpark snack. | 땅콩 든 캐러멜 팝콘. 야구장 대표 간식이지.
-
 @+ 법정 드라마: 증인 신문
 A | So no one can confirm you were home? | 그러니까 집에 있었다고 확인해 줄 사람이 없다는 거죠?
 B | My neighbor might have seen my lights on. | 이웃이 우리 집 불 켜진 걸 봤을지도 몰라요.
@@ -191,15 +182,6 @@ A | I was scared you'd say no. | 거절할까 봐 무서웠어.
 B | Well, I say yes. | 음, 좋아.
 A | Really? Awesome! What color is your dress? | 진짜? 최고다! 드레스 무슨 색이야?
 B | Blue. Don't be late! | 파란색. 늦지 마!
-
-@+ Oh! Susanna
-A | This is one of the most famous American folk songs. | 이건 가장 유명한 미국 민요 중 하나야.
-B | Who wrote it? | 누가 썼어?
-A | Stephen Foster, back in 1848. | 스티븐 포스터가 1848년에 썼어.
-B | What's a banjo? | 밴조가 뭐야?
-A | A string instrument with a round body. It sounds bright and twangy. | 몸통이 둥근 현악기야. 밝고 튕기는 소리가 나.
-B | I can picture a cowboy playing it. | 카우보이가 연주하는 모습이 그려지네.
-A | Exactly. Let's sing the chorus together. | 바로 그거야. 후렴 같이 불러 보자.
 
 @+ 반품하기
 B | Sure. Let me check if we have it in stock. | 그럼요. 재고 있는지 확인해 볼게요.
