@@ -76,15 +76,6 @@ B | Yes. A police report will make the insurance claim much smoother. | 네. 경
 * insurance claim | 보험 청구 |
 * smooth | 순조로운 |
 
-@S4 Danny Boy | 노래 · 아일랜드 민요 (F. Weatherly, 1913)
-♪ | Oh Danny boy, the pipes, the pipes are calling | 오 대니 보이, 백파이프 소리가 부르네
-♪ | From glen to glen, and down the mountain side. | 골짜기에서 골짜기로, 산비탈 아래로
-♪ | The summer's gone, and all the roses falling, | 여름은 가고 장미는 모두 지는데
-♪ | It's you, it's you must go and I must bide. | 떠나야 하는 건 너, 남아야 하는 건 나
-* pipes | 백파이프 |
-* glen | 좁은 골짜기 (스코틀랜드·아일랜드) |
-* bide | 머무르다, 기다리다 | 옛 표현 = stay. abide의 어근
-
 @D4 이웃 갈등 중재 | 일상 · 커뮤니티
 A | I understand everyone's frustrated about the construction noise, but yelling at each other won't get us anywhere. | 공사 소음에 다들 화나신 건 알지만, 서로 소리 지른다고 해결되지 않아요.
 B | Easy for you to say. You're not the one living right next to it. | 말이야 쉽죠. 바로 옆에 사는 사람은 당신이 아니잖아요.

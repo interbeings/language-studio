@@ -67,14 +67,6 @@ B | Yes, right after the police. The number is on your key tag. | 네, 경찰 �
 A | Will I have to pay for the damage? | 수리비를 내야 하나요?
 B | Since you bought full coverage, you shouldn't have to pay anything. | 완전 보험에 드셨으니 따로 내실 건 없을 거예요.
 
-@+ Danny Boy
-A | This song makes my grandfather cry every time. | 우리 할아버지는 이 노래 들을 때마다 우셔.
-B | It's often sung at farewells and even funerals. | 이별이나 장례식에서도 자주 불리는 노래야.
-A | Who is singing to Danny? | 누가 대니에게 노래하는 거야?
-B | Probably a parent saying goodbye to a son going off to war. | 아마 전쟁에 나가는 아들을 보내는 부모일 거야.
-A | That explains why it's so heartbreaking. | 그래서 그렇게 가슴이 아픈 거구나.
-B | The melody is an old Irish tune called the "Londonderry Air." | 멜로디는 "런던데리 에어"라는 오래된 아일랜드 곡이야.
-
 @+ 이웃 갈등 중재
 B | And what if the developer ignores us? | 시공사가 우리를 무시하면요?
 A | Then we take it to the city council. They have noise limits for construction hours. | 그럼 시의회에 가져가요. 공사 시간 소음 기준이 있거든요.

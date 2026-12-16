@@ -469,12 +469,18 @@ function mySongsSection(l){
    <div class="no">내 노래 · ${lyrLines(x.id).length}줄</div><h4>${esc(x.title)}</h4><div class="tg">${esc(x.artist||"")}</div></div>`).join("")}
    <div class="unit" style="border-style:dashed" onclick="go({view:'addsong',editSid:null})"><div class="ic" style="background:#adb5bd">➕</div><div class="no">새 노래</div><h4>노래 추가하기</h4><div class="tg">제목 · 유튜브 주소 · 가사</div></div></div>`;
 }
+function lyrSearchUrl(key){
+  const sg=songOf(key),u=sg?null:unitOf(key);
+  let q=sg?(sg.title+" "+(sg.artist||"")):u?(u.film?u.film.work:u.title.replace(/\s*[(（].*?[)）]/g,"").replace(/[—-]\s*/g," ")):"";
+  const suf={ja:"歌詞",zh:"歌词",en:"lyrics"}[R.lang]||"lyrics";
+  return "https://www.google.com/search?q="+encodeURIComponent(q.trim()+" "+suf);
+}
 function LyricsPane(key){
   const ls=lyrLines(key),M=META[R.lang];
   if(!ls.length||R.lyEdit===key){
-    return `<div id="lyr"><div class="tip" style="border-left-color:#f59f00">🎶 <b>내 가사 붙여넣기</b><br>가사 사이트나 음반 속지에서 <b>직접 복사한 가사</b>를 아래에 붙여 넣으세요. 가사는 <b>이 기기의 브라우저에만</b> 저장되고, GitHub나 앱 파일에는 올라가지 않아요. 한 줄이 한 소절이 돼요.</div>
+    return `<div id="lyr"><div class="tip" style="border-left-color:#f59f00">🎶 <b>내 가사 붙여넣기</b><br><b>🔍 가사 찾기</b>를 누르면 이 곡의 가사 검색 결과가 새 탭으로 열려요. 가사 사이트에서 <b>직접 복사한 가사</b>를 아래에 붙여 넣으세요. 가사는 <b>이 기기의 브라우저에만</b> 저장되고, GitHub나 앱 파일에는 올라가지 않아요. 한 줄이 한 소절이 돼요.</div>
     <textarea class="in" id="lyTa" rows="12" style="font-size:16px;line-height:1.6;resize:vertical" placeholder="여기에 가사를 붙여 넣으세요">${esc(LY.lyr[key]||"")}</textarea>
-    <div class="ctrl" style="margin-top:10px"><button class="btn" data-ly="save">💾 저장하고 연습하기</button>${ls.length?`<button class="btn ghost" data-ly="cancel">취소</button>`:""}</div></div>`;
+    <div class="ctrl" style="margin-top:10px"><a class="btn ghost" style="text-decoration:none" href="${lyrSearchUrl(key)}" target="_blank" rel="noopener">🔍 가사 찾기</a><button class="btn" data-ly="save">💾 저장하고 연습하기</button>${ls.length?`<button class="btn ghost" data-ly="cancel">취소</button>`:""}</div></div>`;
   }
   let i=Math.min(LY.pos[key]||0,ls.length-1);
   return `<div id="lyr"><div class="kara">

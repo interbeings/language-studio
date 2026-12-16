@@ -95,14 +95,6 @@ B | 那火锅聚会你还来吗？ | nà huǒguō jùhuì nǐ hái lái ma? | �
 A | 来，我只吃青菜！ | lái, wǒ zhǐ chī qīngcài! | 갈 거야, 채소만 먹을게!
 B | 我赌你坚持不了十分钟。 | wǒ dǔ nǐ jiānchí bùliǎo shí fēnzhōng. | 10분도 못 버틴다에 건다.
 
-@+ 送别 (송별)
-A | 这首歌是一百多年前写的。 | zhè shǒu gē shì yìbǎi duō nián qián xiě de. | 이 노래는 100여 년 전에 쓰였어.
-B | 旋律好像是外国的？ | xuánlǜ hǎoxiàng shì wàiguó de? | 멜로디가 외국 곡 같은데?
-A | 对，作者用了一首美国歌曲的旋律，重新填了词。 | duì, zuòzhě yòng le yì shǒu Měiguó gēqǔ de xuánlǜ, chóngxīn tián le cí. | 맞아, 작가가 미국 노래 멜로디에 가사를 새로 붙였어.
-B | 毕业典礼上常常唱这首歌吧？ | bìyè diǎnlǐ shang chángcháng chàng zhè shǒu gē ba? | 졸업식에서 자주 부르지?
-A | 是的，每次唱都让人想哭。 | shì de, měi cì chàng dōu ràng rén xiǎng kū. | 응, 부를 때마다 눈물이 나.
-B | "夕阳山外山"这句，画面感真强。 | "xīyáng shān wài shān" zhè jù, huàmiàngǎn zhēn qiáng. | "夕阳山外山" 구절은 정말 그림 같다.
-
 @+ 기차 연착
 B | 可以，您到改签窗口办理，不收手续费。 | kěyǐ, nín dào gǎiqiān chuāngkǒu bànlǐ, bù shōu shǒuxùfèi. | 네, 변경 창구에서 처리하시면 수수료는 없어요.
 A | 改签窗口在哪儿？ | gǎiqiān chuāngkǒu zài nǎr? | 변경 창구는 어디예요?
